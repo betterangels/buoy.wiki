@@ -12,7 +12,11 @@ Buoy is still work in progress, and you can help us make it more awesome. Suppor
 
 ### Code
 
-This is a great time to contribute code to Buoy. We are working on a new Hoodie version which is all about making it a pleasure for contributors. We would love to hear how you like it!
+This is a great time to contribute code to Buoy. 
+
+IN PROGRESS/UNEDITED FROM THIS POINT DOWN ---->
+
+We are working on a new Hoodie version which is all about making it a pleasure for contributors. We would love to hear how you like it!
 
     Here are well–prepared starter issues for your coding pleasure
     Take the new Hoodie for a spin: Hoodie Tracker App
