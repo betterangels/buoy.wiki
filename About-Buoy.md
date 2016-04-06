@@ -2,7 +2,7 @@
 
 Buoy is a free and open source, decentralized tool designed to quickly connect users with trusted friends, family members, advocates, and other allies in times of need.
 
-<img src="http://i.imgur.com/cADD79P.png" alt="Buoy: Tell your friends where you are and what you need." align="right" width="300px" /> Buoy is a community-based crisis response system for any emergency in which someone needs help but might not want to (or can't) call 911.
+<img src="http://i.imgur.com/cADD79P.png" alt="Buoy: Tell your friends where you are and what you need." align="right" width="300px" /> Buoy is a community-based crisis response system for any emergency in which someone needs help but might not want to -- or can't -- call 911.
 
 Buoy allows users to pre-define a custom network of trusted friends and allies. In an emergency, the user's Response Team can be alerted with one touch. Each crisis alert provides Responders with a real-time map of the Alerter's and each others' locations, a chat room in which they can all coordinate a response, and media (photo, video, audio) sharing capabilities.
 
