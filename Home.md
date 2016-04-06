@@ -12,4 +12,4 @@ Every person who uses Buoy helps to make it better. Want to get involved?
 * Connect with us in our [CHAT ROOM](https://gitter.im/betterangels/buoy) or on [SOCIAL MEDIA]().
 * [DONATE](https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response) to support our team of dedicated volunteers.
 
-You can also take a peek at the [recent attention Buoy is getting in the media]() here.
+You can also take a peek at the [recent attention Buoy is getting in the media](https://github.com/betterangels/buoy/wiki/Buoy-in-the-Media) here.
