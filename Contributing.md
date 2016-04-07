@@ -28,45 +28,29 @@ We appreciate great design, good user interfaces, seamless user experiences, and
 
 ### Writing
 
-Creating good software requires people who can talk to computers (coders), but it also needs people who can talk to humans just as well. Because Buoy is a community-based, human-powered technology, we highly value contributors who can communicate about the tool in human languages. Writing documentation, writing content for a website or blog, editing, public relations, social media and much more.
+Creating good software requires people who can talk to computers, but it requires people who can talk to humans just as well. Because Buoy is a community-based, human-powered technology, we especially value contributors who can communicate about the tool in human languages. Writing documentation, creating content for a website or blog, editing our wiki, improving our video scripts, perfecting the language within the software itself, public relations, social media, storytelling, and much more -- all of these are necessary skills for getting Buoy up and running in the communities that need it most.
 
-- - - - -  PAUSED - - - - -
+### Translating
 
-Find out more about the editorial team, our work, and how you can get involved on our editorial GitHub repository
+[TK - languages Buoy has currently been translated into, active translation projects, high priority languages?]
 
+### Video Editing
+
+[TK - we already have some footage, editing help, shoot more video?]
 
 ## Share Buoy with others
 
 ### Events
 
-Do you like Hoodie and now want to tell other people about it? Wow, that’s amazing to hear! We know that preparing talks takes a lot of time. To support you and your efforts, we have prepared some talks about Hoodie for you (including presenter notes.) Just click on the format of your choice, download them, adjust them to your needs, and help us spread the word! Our currently available talks are (zip archive including fonts):
+Do you like Buoy and want to tell other people about it? Awesome! [TK - Types of organizations in your community you might reach out to to talk about Buoy.] You can see one example of a presentation that talks about Buoy here: [TK - R's talk at SFLOKRC] We know that preparing talks takes a lot of time. To support you and your efforts, we have made all our presentation slides available [TK - here. (ed. create this archive?)] Just click on the format of your choice, download them, adjust them to your needs, and help us spread the word!
 
-    "One million Cheesecakes — Getting started with Hoodie": Keynote
-    "Coding the Dream: Getting started with Hoodie and Offline First": Keynote
+### Testing Networks
 
-If you're interested in other talks or topics, you'll find all our past talks, usually with slides, in this list. If you then would like to present one of them yourself, please contact us.
-Start a Meetup in your town
+One of the best ways to support Buoy is to try it out with your friends! Buoy currently exists as a fully functional prototype, but it needs significant user testing before it's ready to deploy in real life crisis situations. If you can get a group of friends, co-workers, neighbors, members of your organization, other activists, etc. together to play with the tool, you can give us incredibly valuable feedback on how to make it better -- and you can help us build Buoy features that fit your community's unique needs. Start by checking out the [Buoy Administration Guide](https://github.com/meitar/better-angels/wiki/Buoy-Administration-Guide) and if you need further support, ping us, we’re happy to help! Depending on where you're located, we might even be able to visit your group in person to help get your Buoy network set up.
 
-Hoodie is both easy-to-learn for beginners and a great tool for experienced developers. So why not start a Hoodie Meetup in your town? Many of us have been organising meetups for a long time now and found these three pieces really helpful:
+### Crowdsourcing
 
-    How to organise your own meetup by Kate Kendall
-    A practical guide to organising a successful Meetup by Jordan Lewis
-    25 Best Practices for Meetup Organizers by Mike Schinkel
-
-If you want to give a Hoodie-talk at your meetup, check the “give talks”-section above, we have talks ready for you to adjust and use.
-Host a Hoodie Workshop
-
-Or maybe you want to host a Hoodie workshop? Then we’ve got something for you … We have prepared a document with prerequisites and a running order here, it's still work in progress but also has links to tutorials or content you may want to use and some useful tips. For your workshop participants, there's also a Hoodie Cheat Sheet, you can get it here: Web Version | Print Version.
-
-In case you need further support, ping us, we’re happy to help!
+Buoy's success depends on community collaboration at all levels -- from the very earliest flicker-of-an-idea development stages all the way down to when your best friend hits the "Crisis Alert" button on their phone. This means we can't make Buoy happen without a huge diversity of folks involved at every level: end users, administrators, testers, developers, dreamers and, yes, funders. Are you connected to an organization, group, or community that would be excited about contributing their skills, resources, and unique knowledge to Buoy? Please help us reach them! [TK - specific ways to help with crowdsourcing -- crowdfund? video? other?]
 
 ## Give Material Resources
-
-Hoodie matters to us, and we want it to have a good future and be a sustainable project. We also want to rethink the ways open source is built and funded, and we want to work towards a cultural change. Thus, we’re trying out different ways to fund it. Here are some ways you can help fuel the Hoodie movement:
-Wear Hoodie
-
-Cozy, warm, and oh-so-snuggly: this is Hoodie&mdashe;and this is what Hoodie textiles are like. You’ll find them all in our Hoodie merchandise shop. You’ll find an wide assortment of groovy Hoodie merch there, but don’t be a snoozing “loozer”—some special offers are available for a limited time only!
-
-Remember, investing in your own Hoodie-Shirt, Hoodie-Tote, or other Hoodie-Stuff will do more than keep you cozy . . . and it will do more than give you that warm feeling you get when you do something you know will make the world a little bit better . . . it will show the world you’e played a part in making the world better. It will ensure you’ll have even more Hoodie goodness in days to come.
-Sponsor Hoodie
 
