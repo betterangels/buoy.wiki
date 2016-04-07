@@ -14,31 +14,26 @@ Buoy is still work in progress, and you can help us make it more awesome. Suppor
 
 ### Code
 
-This is a great time to contribute code to Buoy. 
+This is a great time to contribute code to Buoy, no matter what level of programming experience you have. Our lead developer, Maymay, is a self-taught "jack of all languages" and a fabulous mentor. They enjoy working together with new programmers, helping them improve their skills, and empowering them to write code that changes the world.
 
-IN PROGRESS/UNEDITED FROM THIS POINT DOWN ---->
+Right now, we're working on a new Buoy version -- v. 0.2.0 -- which moves Buoy fully into the realm of free/libre software, replacing Google Maps with OpenStreetMap for real-time location tracking, and dramatically improving performance of the built-in incident chat by integrating Jitsi Meet. We would love to hear how you like it!
 
-We are working on a new Hoodie version which is all about making it a pleasure for contributors. We would love to hear how you like it!
-
-    Here are well–prepared starter issues for your coding pleasure
-    Take the new Hoodie for a spin: Hoodie Tracker App
-    Build something new based on our simple Hoodie Tracker App, and tell us about it :)
+[TK - Welcoming links here for new code-contributors i.e. low-hanging fruit issues, other ways to get started?]
 
 If you have any questions, don’t hesitate to get in touch.
 
 ### Design
 
-We love great design, good user interfaces and seamless user experiences, as much as we love beautiful logos and illustrations. We care a lot about all of them. Some examples of our currently open design tasks are creating graphics and designs for our Hoodie-Shop, helping with our graphical interfaces, making improvements on our content, and of course anything else you'd like to help us with. (You're the expert here and your feedback would help us a lot.) If you’re interested in helping us, please contact us. It would be lovely to hear from you.
+We appreciate great design, good user interfaces, seamless user experiences, and beautiful logos and illustrations. The Buoy team currently lacks a dedicated designer, so any contributions of this nature are especially valued! Some ways you might support Buoy are by creating graphics and designs for our social media presence, helping with Buoy's graphical interfaces, making improvements on our current UX flow, and of course anything else you'd like to help us with. (You're the expert here and your feedback would help us a lot.)
 
-### Tell stories
+### Writing
 
-The Hoodie Editorial Team exists to support Hoodie’s Initiatives (Offline First, noBackend, Dreamcode, tools, and products, and encouraging Non-Coding Contributors in Open Source) through writing documentation, writing content for a website or blog to design, editing, public relations, social media and much more.
+Creating good software requires people who can talk to computers (coders), but it also needs people who can talk to humans just as well. Because Buoy is a community-based, human-powered technology, we highly value contributors who can communicate about the tool in human languages. Writing documentation, writing content for a website or blog, editing, public relations, social media and much more.
+
+- - - - -  PAUSED - - - - -
 
 Find out more about the editorial team, our work, and how you can get involved on our editorial GitHub repository
 
-### Write documentation
-
-Heads up: we are currently working on a new Hoodie version. The documentation is being updated from the old Hoodie to the new version and might be confusing at times. It’s best to talk to us; we are more than happy to asset finding a good place for you to help with documentation.
 
 ## Share Buoy with others
 
