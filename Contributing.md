@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Contributing**
+
 # Contribute
 
 Buoy wouldn’t be where it is today without the people who support it by dedicating their time, skills, knowledge, by giving talks about it, and supporting the project with material resources.
