@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Home]] ▸ **Buoy Homepage**
+> [Wiki](Home) ▸ **Buoy Homepage**
 
 ## Welcome to the Buoy wiki!
 
