@@ -34,11 +34,13 @@ Creating good software requires people who can talk to computers, but it require
 
 ### Translating
 
+[TK - languages Buoy has currently been translated into, active translation projects, high priority languages?]
+
 Buoy is fully localized, which means all its on-screen text is ready to be displayed in any human language that you speak. But we still need humans to translate the English text into other languages. The chart below shows our project's current translation statistics:
 
 [![Translation statistics](https://www.transifex.com/projects/p/better-angels/resource/better-angelspot/chart/image_png)](https://www.transifex.com/cyberbusking/better-angels/)
 
-[TK - languages Buoy has currently been translated into, active translation projects, high priority languages?]
+To help translate Buoy, [join our team of translators](https://www.transifex.com/cyberbusking/better-angels/).
 
 ### Video Editing
 
