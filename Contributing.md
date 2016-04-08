@@ -14,11 +14,13 @@ Buoy is still work in progress, and you can help us make it more awesome. Suppor
 
 ### Code
 
-This is a great time to contribute code to Buoy, no matter what level of programming experience you have. Our lead developer, Maymay, is a self-taught "jack of all languages" and a fabulous mentor. They enjoy working together with new programmers, helping them improve their skills, and empowering them to write code that changes the world.
+This is a great time to contribute code to Buoy, no matter what level of programming experience you have. Our lead developer, [Maymay](https://maymay.net/), is a self-taught "jack of all languages" and a fabulous mentor. They enjoy working together with new programmers, helping them improve their skills, and empowering them to write code that changes the world.
 
-Right now, we're working on a new Buoy version -- v0.2.0 -- which moves Buoy fully into the realm of free/libre software, replacing Google Maps with OpenStreetMap for real-time location tracking, and dramatically improving performance of the built-in incident chat by integrating Jitsi Meet. We would love to hear how you like it!
+Right now, we're working on a new Buoy version&mdash;v0.2.0&mdash;which moves Buoy fully into the realm of free/libre software, replacing Google Maps with OpenStreetMap for real-time location tracking, and dramatically improving performance of the built-in incident chat by integrating Jitsi Meet. We would love to hear how you like it!
 
 [TK - Welcoming links here for new code-contributors i.e. low-hanging fruit issues, other ways to get started?]
+
+* Try tackling one of these [good first issues](https://github.com/betterangels/buoy/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22).
 
 If you have any questions, don’t hesitate to get in touch.
 
@@ -31,6 +33,10 @@ We appreciate great design, good user interfaces, seamless user experiences, and
 Creating good software requires people who can talk to computers, but it requires people who can talk to humans just as well. Because Buoy is a community-based, human-powered technology, we especially value contributors who can communicate about the tool in human languages. Writing documentation, creating content for a website or blog, editing our wiki, improving our video scripts, perfecting the language within the software itself, public relations, social media, storytelling, and much more -- all of these are necessary skills for getting Buoy up and running in the communities that need it most.
 
 ### Translating
+
+Buoy is fully localized, which means all its on-screen text is ready to be displayed in any human language that you speak. But we still need humans to translate the English text into other languages. The chart below shows our project's current translation statistics:
+
+[![Translation statistics](https://www.transifex.com/projects/p/better-angels/resource/better-angelspot/chart/image_png)](https://www.transifex.com/cyberbusking/better-angels/)
 
 [TK - languages Buoy has currently been translated into, active translation projects, high priority languages?]
 
@@ -46,11 +52,11 @@ Do you like Buoy and want to tell other people about it? Awesome! [TK - Types of
 
 ### Testing Networks
 
-One of the best ways to support Buoy is to try it out with your friends! Buoy currently exists as a fully functional prototype, but it needs significant user testing before it's ready to deploy in real life crisis situations. If you can get a group of friends, co-workers, neighbors, members of your organization, other activists, etc. together to play with the tool, you can give us incredibly valuable feedback on how to make it better -- and you can help us build Buoy features that fit your community's unique needs. Start by checking out the [Buoy Administration Guide](https://github.com/meitar/better-angels/wiki/Buoy-Administration-Guide) and if you need further support, ping us, we’re happy to help! Depending on where you're located, we might even be able to visit your group in person to help get your Buoy network set up.
+One of the best ways to support Buoy is to try it out with your friends! Buoy currently exists as a fully functional prototype, but it needs significant user testing before it's ready to deploy in real life crisis situations. If you can get a group of friends, co-workers, neighbors, members of your organization, other activists, etc. together to play with the tool, you can give us incredibly valuable feedback on how to make it better -- and you can help us build Buoy features that fit your community's unique needs. Start by checking out the [Buoy Administration Guide](https://github.com/betterangels/better-angels/wiki/Buoy-Administration-Guide) and if you need further support, ping us, we’re happy to help! Depending on where you're located, we might even be able to visit your group in person to help get your Buoy network set up.
 
 ### Crowdsourcing
 
-Buoy's success depends on community collaboration at all levels -- from the very earliest flicker-of-an-idea development stages all the way down to when your best friend hits the "Crisis Alert" button on their phone. This means we can't make Buoy happen without a huge diversity of folks involved at every level: end users, administrators, testers, developers, dreamers and, yes, funders. Are you connected to an organization, group, or community that would be excited about contributing their skills, resources, and unique knowledge to Buoy? Please help us reach them! [TK - specific ways to help with crowdsourcing -- crowdfund? video? other?]
+Buoy's success depends on community collaboration at all levels&mdash;from the very earliest flicker-of-an-idea development stages all the way down to when your best friend hits the "Crisis Alert" button on their phone. This means we can't make Buoy happen without a huge diversity of folks involved at every level: end users, administrators, testers, developers, dreamers and, yes, funders. Are you connected to an organization, group, or community that would be excited about contributing their skills, resources, and unique knowledge to Buoy? Please help us reach them! [TK - specific ways to help with crowdsourcing -- crowdfund? video? other?]
 
 ## Give Material Resources
 
