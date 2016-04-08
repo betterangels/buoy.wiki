@@ -16,7 +16,7 @@ Buoy is still work in progress, and you can help us make it more awesome. Suppor
 
 This is a great time to contribute code to Buoy, no matter what level of programming experience you have. Our lead developer, Maymay, is a self-taught "jack of all languages" and a fabulous mentor. They enjoy working together with new programmers, helping them improve their skills, and empowering them to write code that changes the world.
 
-Right now, we're working on a new Buoy version -- v. 0.2.0 -- which moves Buoy fully into the realm of free/libre software, replacing Google Maps with OpenStreetMap for real-time location tracking, and dramatically improving performance of the built-in incident chat by integrating Jitsi Meet. We would love to hear how you like it!
+Right now, we're working on a new Buoy version -- v0.2.0 -- which moves Buoy fully into the realm of free/libre software, replacing Google Maps with OpenStreetMap for real-time location tracking, and dramatically improving performance of the built-in incident chat by integrating Jitsi Meet. We would love to hear how you like it!
 
 [TK - Welcoming links here for new code-contributors i.e. low-hanging fruit issues, other ways to get started?]
 
