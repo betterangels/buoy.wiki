@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Public-facing website drafts]] ▸ **About Buoy**
+> [Wiki](Home) ▸ [[Public website]] ▸ **About Buoy**
 
 Buoy is a free and open source, decentralized tool designed to quickly connect users with trusted friends, family members, advocates, and other allies in times of need.
 
