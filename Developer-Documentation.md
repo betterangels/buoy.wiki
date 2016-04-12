@@ -4,4 +4,4 @@ An overview of pages geared for developers (coders/programmers).
 
 * [[Setting up a development environment]]
 
-See also: [[Translator documentation]], [[Administrator documentation]], [[User documentation]].
+See also: [[Translator instructions]], [[Administrator documentation]], [[User documentation]].
