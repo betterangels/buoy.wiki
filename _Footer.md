@@ -1,0 +1,1 @@
+Questions? Double-check the [[Frequently Asked Questions]]. Otherwise, if you want help from other users, try the [Buoy Support Forum](https://wordpress.org/support/plugin/buoy/). To contact the developers, open a [new issue](https://github.com/meitar/better-angels/issues/new).
