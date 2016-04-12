@@ -1,15 +1,39 @@
-> [Wiki](Home) ▸ **Buoy Homepage**
+> [Wiki](Home)
 
-## Welcome to the Buoy wiki!
+[![Join the project chat room](https://badges.gitter.im/betterangels/buoy.svg)](https://gitter.im/betterangels/buoy) [![Required WordPress version](https://img.shields.io/wordpress/v/buoy.svg)](https://wordpress.org/plugins/buoy/developers/)
 
-Buoy is a free and open source technology for connecting users with friends and allies in times of need. Buoy exists to empower YOU and your communities with a decentralized, customized, alternative crisis response system that does not rely on intervention by the police or other government services. 
+Welcome to the Buoy wiki!
+
+Buoy is a free and open source technology for connecting users with friends and allies in times of need. Buoy exists to empower YOU and your communities with a decentralized, customized, alternative crisis response system that does not rely on intervention by the police or other government services.
+
+Here are a few good starting points for folks who want to contribute to the project or talk with us about it:
+
+# The basics
+
+* Check out the [Buoy project homepage](https://betterangels.github.io/buoy/).
+* Read the [project description](https://wordpress.org/plugins/buoy/) and take a look at a few [screenshots](https://wordpress.org/plugins/buoy/screenshots/) on the WordPress plugin directory.
+* Watch some of our [conference presentations](https://maymay.net/blog/2015/11/16/prison-abolition-panel-direct-action-software-development-sflokrc-2015/) and [videos](https://www.youtube.com/watch?v=4JtIiCfGvco).
+
+# Contributing code, artwork, translations, and more
+
+* Look through [open issues](/betterangels/buoy/issues/) on our issue tracker. Feel free to tackle any open issue you feel up for. (Learn more about [[how we label issues|Issue labels]].)
+* [[Set up a local Buoy development environment|Setting up a development environment]].
+* Consult the rest of this wiki for more information.
+
+We also welcome [donations](https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response) to support our team of dedicated volunteers.
+
+# Talking with the team
+
+* Drop in to [our chat room](https://gitter.im/betterangels/buoy). This is a great place to go for help navigating the code or to ask questions about what issues to work on.
+* Tweet at the developers [@BetterAngelsCR](https://twitter.com/BetterAngelsCR), Like us on [Facebook](https://www.facebook.com/BetterAngelsCollective), ask us questions on [Tumblr](https://betterangelscollective.tumblr.com/ask), or message us on [Diaspora* at betterangelscollective@diaspora.permutationsofchaos.com](https://diaspora.permutationsofchaos.com/u/betterangelscollective). (We tend to talk politics as much as we talk tech on social media.)
+* Email us at BetterAngels@riseup.net
+ * For now, use the PGP key of the lead developer: `9306 0EA4 76F3 9C79 11CC  535D 5767 7A05 A8C1 A61D`
+ * Verifiable at https://maymay.net/#ftr at the bottom of the page.
+ 
+# Using Buoy 
 
 Every person who uses Buoy helps to make it better. Want to get involved? 
 
-* Learn how to [INSTALL](https://github.com/meitar/better-angels/wiki/Buoy-Administration-Guide) Buoy for your community.
-* Find out how you can [CONTRIBUTE](https://github.com/betterangels/buoy/wiki/Contributing) to Buoy's development.
-* Check out our [ISSUE TRACKER](https://github.com/betterangels/buoy/issues) to see what we've been up to lately.
-* Connect with us in our [CHAT ROOM](https://gitter.im/betterangels/buoy) or on [SOCIAL MEDIA](https://github.com/betterangels/buoy/wiki/Connect-with-Us).
-* [DONATE](https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response) to support our team of dedicated volunteers.
+* Learn how to [INSTALL & CONFIGURE](https://github.com/meitar/better-angels/wiki/Buoy-Administration-Guide) Buoy for your community.
 
 You can also take a peek at the [recent attention Buoy is getting in the media](https://github.com/betterangels/buoy/wiki/Buoy-in-the-Media) here.
