@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Connect with us**
+> [Wiki](Home) ▸ [[Public website]] ▸ **Connect with us**
 
 # Social media
 
