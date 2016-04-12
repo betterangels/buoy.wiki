@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Contributing**
+> [Wiki](Home) ▸ [[Public website]] ▸ **Contributing**
 
 # Contribute
 
