@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Public website**
 
-Organizing documents and drafts for Buoy's public-facing website.
+Organizing documents and drafts [for Buoy's public-facing website](https://betterangels.github.io/buoy/). We use [GitHub Pages](https://pages.github.com/) to make the project website, so [its code is here](https://github.com/betterangels/buoy/tree/gh-pages).
 
 # Outline
 
