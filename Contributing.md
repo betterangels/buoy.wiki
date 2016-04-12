@@ -57,7 +57,7 @@ One of the best ways to support Buoy is to try it out with your friends! Buoy cu
 
 ### Crowdsourcing
 
-Buoy's success depends on community collaboration at all levels&mdash;from the very earliest development stages all the way down to when your best friend hits the "Crisis Alert" button on their phone. This means we can't make Buoy happen without a huge diversity of folks involved at every level: end users, administrators, testers, developers, dreamers and, yes, funders. Are you connected to an organization, group, or community that would be excited about contributing their skills, resources, and unique knowledge to Buoy? Please help us reach them! 
+Buoy's success depends on community collaboration at all levels&mdash;from the very earliest development stages all the way down to when your best friend hits the "Crisis Alert" button on their phone. This means we can't make Buoy happen without a huge diversity of folks involved at every level: end users, administrators, testers, developers, dreamers and, yes, funders. Are you connected to an organization, group, or community that would be excited about contributing their skills, resources, and unique knowledge to Buoy? [Please help us reach them](https://github.com/betterangels/buoy/wiki/Connect-with-Us)! 
 
 ## Give Material Resources
 
