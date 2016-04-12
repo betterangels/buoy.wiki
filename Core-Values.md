@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Public website]] ▸ **Core Values**
+
 Buoy is built by amazing people and powered by strong core values.
 
 The reason why Buoy exists is that everyone involved in this project wants to help make the world a better place. We want to build community capacity for mutual aid, so that nobody is ever in a situation where they need help and feel like they have nowhere to turn except to people they don’t trust. 
