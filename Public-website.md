@@ -1,4 +1,4 @@
-[Wiki](Home) ▸ **Public website**
+> [Wiki](Home) ▸ **Public website**
 
 Organizing documents and drafts for Buoy's public-facing website.
 
