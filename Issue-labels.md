@@ -2,7 +2,7 @@
 
 We use the GitHub issue tracker to stay informed about most work being done on the Buoy project. Each issue can be labelled, like a tag. This page describes some key labels we use to help us work more effectively with GitHub issues.
 
-See a [full list of Buoy project labels](https://github.com/betterangels/buoy/labels).
+See a [full list of Buoy project labels](https://github.com/betterangels/buoy/labels). For help using GitHub's issue tracker generally, see [Managing projects](https://help.github.com/categories/managing-projects/).
 
 # `bug` label
 
