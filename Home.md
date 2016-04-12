@@ -29,7 +29,7 @@ We also welcome [donations](https://www.generosity.com/community-fundraising/buo
 * Drop in to [our chat room](https://gitter.im/betterangels/buoy). This is a great place to go for help navigating the code or to ask questions about what issues to work on.
 * Tweet at the developers [@BetterAngelsCR](https://twitter.com/BetterAngelsCR), Like us on [Facebook](https://www.facebook.com/BetterAngelsCollective), ask us questions on [Tumblr](https://betterangelscollective.tumblr.com/ask), or message us on [Diaspora* at betterangelscollective@diaspora.permutationsofchaos.com](https://diaspora.permutationsofchaos.com/u/betterangelscollective). (We tend to talk politics as much as we talk tech on social media.)
 * Email us at BetterAngels@riseup.net
- * For now, use the PGP key of the lead developer: `9306 0EA4 76F3 9C79 11CC  535D 5767 7A05 A8C1 A61D`
+ * Use the collective's PGP key: `6121 4D68 E0E3 54AA DE65  3B15 6FAE 063A 2F94 2A02`
  * Verifiable at https://maymay.net/#ftr at the bottom of the page.
  
 # Using Buoy 
