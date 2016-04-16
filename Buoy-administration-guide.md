@@ -100,7 +100,6 @@ One of Buoy's core features is a shared, private chat room where responders can 
 
 Currently, Buoy supports the following chat room providers in addition to its own built-in chat:
 
-* [Jitsi Meet](https://meet.jit.si/) - This chat system provides full-featured multi-user audio and video conferencing.
 * [Tlk.io](https://tlk.io/) - This chat system provides enhanced text-based chat.
 
 Plugin developers can also replace or modify the Buoy chat system by [[creating custom Buoy chat systems]].
