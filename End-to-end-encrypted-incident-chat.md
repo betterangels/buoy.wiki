@@ -47,8 +47,7 @@ Note: In this scenario, the attacker can still observe location movements on the
 This is my current proposal for accomplishing the objectives. Note especially that feasibility of this implementation in a timescale of "today" is a strong driving force. Additional resources contributed from the community would be more than welcome. :)
 
 1. When the "Respond" button is pressed on a review alert screen, the client:
- 1. Generates a new OpenPGP keypair (using OpenPGP.js) unique to that alert. The PGP identity shall be:
-  * "*WordPress username* <*WordPress email*> (*Buoy incident hash*)"
+ 1. Generates a new OpenPGP keypair (using OpenPGP.js) unique to that alert. The PGP identity shall be: `"{$WP_User->display_name} <{$WP_User->user_email}> ({$WP_Buoy_Alert->incident_hash})"`
  1. Stores this OpenPGP keypair in its [HTML5 LocalStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) or an equivalent client-side storage mechanism.
  1. Sends the public key to the Buoy server.
 1. The server stores the public key along with the alert data.
