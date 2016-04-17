@@ -63,4 +63,4 @@ This is my current proposal for accomplishing the objectives. Note especially th
  1. The client verifies that the signature of the message matches one of the public keys it has.
 
 * How do existing clients securely receive the public keys of responders who join later?
-* Is it better to have longer-lived keypairs, i.e., device+domain instead of alert to address late arrivals?
+* Is it better to have longer-lived keypairs, i.e., device+domain instead of alert to address late arrivals? This could also further protect clients in the event of a server compromise because they would be more likely to have cached a fellow responder's public key from before the intrusion.
