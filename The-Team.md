@@ -27,7 +27,7 @@ Want to join the team? Check out our [Contributing](https://github.com/betterang
  * [Website](http://www.videurgy.com/)
 * **Christy Leos** ([T4J](http://www.techforjustice.org/)) - Beta Test Program Coordinator, Translation Team Lead
  * [Transifex](https://www.transifex.com/cyberbusking/better-angels/)
-* You?
+* **You?**
 
 E-mail us at [betterangels@riseup.net](mailto:betterangels@riseup.net)  
 PGP/GPG Fingerprint: 6121 4D68 E0E3 54AA DE65  3B15 6FAE 063A 2F94 2A02
