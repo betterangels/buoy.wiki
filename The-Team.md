@@ -25,8 +25,9 @@ Want to join the team? Check out our [Contributing](https://github.com/betterang
  * [GitHub](https://github.com/hannahhubbard)
  * [Twitter](https://twitter.com/hannahhubb)
  * GPG/PGP key info: 0x0D53F06FBDDAD196
-* Christy Leos (T4J) - Beta Test Program Coordinator, Translation Team Lead
 * Corvinity - Videurgist
  * [Twitter](https://twitter.com/corvinity)
  * [Website](http://www.videurgy.com/)
+* Christy Leos (T4J) - Beta Test Program Coordinator, Translation Team Lead
+ * [Transifex](https://www.transifex.com/cyberbusking/better-angels/)
 * You?
