@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Public website]] ▸ **The Team**
 
-* Rebecca Crane - User Experience Lead, Community Manager
+* R. Foxtale - User Experience Lead, Community Manager
  * [GitHub](https://github.com/unquietpirate)
  * [Twitter](https://twitter.com/imnocowboy)
  * GPG/PGP key info: 0x9D34BA4A7E0021BA
