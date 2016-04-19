@@ -8,24 +8,24 @@ Want to join the team? Check out our [Contributing](https://github.com/betterang
 
 # Team Members
 
-* R. Foxtale - User Experience Lead, Community Manager
+* **R. Foxtale** - User Experience Lead, Community Manager
  * [GitHub](https://github.com/unquietpirate)
  * [Twitter](https://twitter.com/imnocowboy)
-* Maymay - Principal Software Architect, Lead Web Services Developer
+* **Maymay** - Principal Software Architect, Lead Web Services Developer
  * [GitHub](https://github.com/meitar)
  * [Twitter](https://twitter.com/maymaymx)
-* pnppl - Social Media Manager
+* **pnppl** - Social Media Manager
  * [Github](https://github.com/pnppl)
  * Twitter 
-* Nitish Narula - Creative Technologist and Developer
+* **Nitish Narula** - Creative Technologist and Developer
  * [GitHub](https://github.com/nitishnarula)
-* Hannah Hubbard (T4J) - Communications and Outreach Lead
+* **Hannah Hubbard (T4J)** - Communications and Outreach Lead
  * [GitHub](https://github.com/hannahhubbard)
  * [Twitter](https://twitter.com/hannahhubb)
-* Corvinity - Videurgist
+* **Corvinity** - Videurgist
  * [Twitter](https://twitter.com/corvinity)
  * [Website](http://www.videurgy.com/)
-* Christy Leos (T4J) - Beta Test Program Coordinator, Translation Team Lead
+* **Christy Leos** (T4J) - Beta Test Program Coordinator, Translation Team Lead
  * [Transifex](https://www.transifex.com/cyberbusking/better-angels/)
 * You?
 
