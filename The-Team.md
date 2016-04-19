@@ -1,11 +1,11 @@
 > [Wiki](Home) ▸ [[Public website]] ▸ **The Team**
 
-* Rebecca Crane - Founder, Community Manager
-* Maymay - Principal software architect, lead web services developer
+* Rebecca Crane - User Experience Lead, Community Manager
+* Maymay - Principal Software Architect, Lead Web Services Developer
 * Bobby Wakesleep - Social Media Manager
-* Nitish Narula - Creative technologist, storymaker developer
-* Hannah Hubbard - Director of operations, communications lead
-* Christy Leos - Beta test program coordinator, Translation team lead
-* Corvinity - Videurgist
-* Francesca Mariposa - Mascot design
-* Melissa Mullinax - Evangelist, alpha user extraordinaire
+* Nitish Narula - Creative Technologist and Developer
+* Hannah Hubbard (T4J) - Communications and Outreach Lead
+* Christy Leos (T4J) - Beta Test Program Coordinator, Translation Team Lead
+* Corvinity - Crowdsourcing Expert, Videurgist
+* Francesca Mariposa - Mascot Design
+* Melissa Mullinax - Logistics and Developer Support
