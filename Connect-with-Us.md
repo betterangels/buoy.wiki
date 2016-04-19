@@ -7,6 +7,10 @@
 * [Tumblr](https://BetterAngelsCollective.tumblr.com/)
 * [Diaspora](https://diaspora.permutationsofchaos.com/u/betterangelscollective) (betterangelscollective@diaspora.permutationsofchaos.com)
 
-# E-mail
+# Email
 
-* betterangels@riseup.net
+* [BetterAngels@riseup.net](mailto:BetterAngels@RiseUp.net)
+
+# Chat
+
+* [Better Angels' Buoy project chat room](https://gitter.im/betterangels/buoy/)
