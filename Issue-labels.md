@@ -25,3 +25,7 @@ Low-hanging fruit that we think might be easy for a novice coder or someone new 
 # `help wanted` label
 
 The opposite of the `good  first issue` issue. These are issues that we are having some difficulty with and could use the help of others experienced with the problem domain.
+
+# `meta:*` label
+
+We use the same project that we use for Buoy itself for managing Buoy's supporting projects, such as the website, this wiki, and other related efforts. When an issue relates to one of these additional projects, rather than Buoy's source code itself, it's usually has one of these labels, such as `meta:project website` (used for [the Buoy project website](https://betterangels.github.io/buoy/)).
