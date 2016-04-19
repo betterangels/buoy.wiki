@@ -8,6 +8,6 @@ Organizing documents and drafts [for Buoy's public-facing website](https://bette
  * [[About Buoy]] (about page)
  * [[Connect with us]] (contact page)
  * [[Buoy in the Media]]
- * [[Contributing]]
+ * [[Contribute]]
  * [[Core values]]
  * [[The Team]]
