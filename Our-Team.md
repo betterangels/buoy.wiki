@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Public website]] ▸ **The Team**
+> [Wiki](Home) ▸ [[Public website]] ▸ **Our Team**
 
 Buoy is a community-driven technology from top to bottom. Our team of core contributors are mostly based in the United States and care about a range of issues from alternative mental health and medical response, to domestic violence survivor support, to police and prison abolition. Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to support communities of people who the current system fails, regardless of whether that failure is deliberate or not. 
 
