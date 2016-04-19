@@ -19,13 +19,13 @@ Want to join the team? Check out our [Contributing](https://github.com/betterang
  * Twitter 
 * **Nitish Narula** - Creative Technologist and Developer
  * [GitHub](https://github.com/nitishnarula)
-* **Hannah Hubbard (T4J)** - Communications and Outreach Lead
+* **Hannah Hubbard ([T4J](http://www.techforjustice.org/))** - Communications and Outreach Lead
  * [GitHub](https://github.com/hannahhubbard)
  * [Twitter](https://twitter.com/hannahhubb)
 * **Corvinity** - Videurgist
  * [Twitter](https://twitter.com/corvinity)
  * [Website](http://www.videurgy.com/)
-* **Christy Leos** (T4J) - Beta Test Program Coordinator, Translation Team Lead
+* **Christy Leos ([T4J](http://www.techforjustice.org/))** - Beta Test Program Coordinator, Translation Team Lead
  * [Transifex](https://www.transifex.com/cyberbusking/better-angels/)
 * You?
 
