@@ -29,5 +29,5 @@ Want to join the team? Check out our [Contributing](https://github.com/betterang
  * [Transifex](https://www.transifex.com/cyberbusking/better-angels/)
 * You?
 
-E-mail us at [betterangels@riseup.net](mailto:betterangels@riseup.net)<p>
+E-mail us at [betterangels@riseup.net](mailto:betterangels@riseup.net)  
 PGP/GPG Fingerprint: 6121 4D68 E0E3 54AA DE65  3B15 6FAE 063A 2F94 2A02
