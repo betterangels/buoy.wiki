@@ -1,11 +1,27 @@
 > [Wiki](Home) ▸ [[Public website]] ▸ **The Team**
 
 * Rebecca Crane - User Experience Lead, Community Manager
+** Github
+** Twitter
+** GPG/PGP key info: 0x9D34BA4A7E0021BA
 * Maymay - Principal Software Architect, Lead Web Services Developer
+** Github
+** Twitter
+** GPG/PGP key info: 0x0900E4EB4DB88B59 
 * Bobby Wakesleep - Social Media Manager
+** Github
+** Twitter
+** GPG/PGP key info: 
 * Nitish Narula - Creative Technologist and Developer
+** Github
+** Twitter
+** GPG/PGP key info: 0xCF0158F96BC66E44
 * Hannah Hubbard (T4J) - Communications and Outreach Lead
-* Christy Leos (T4J) - Beta Test Program Coordinator, Translation Team Lead
+** Github
+** Twitter
+** GPG/PGP key info: 0x0D53F06FBDDAD196
 * Corvinity - Crowdsourcing Expert, Videurgist
+** Twitter
+* Christy Leos (T4J) - Beta Test Program Coordinator, Translation Team Lead
 * Francesca Mariposa - Mascot Design
 * Melissa Mullinax - Logistics and Developer Support
