@@ -10,4 +10,4 @@ Organizing documents and drafts [for Buoy's public-facing website](https://bette
  * [[Buoy in the Media]]
  * [[Contribute]]
  * [[Core values]]
- * [[The Team]]
+ * [[Our Team]]
