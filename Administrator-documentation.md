@@ -11,14 +11,14 @@ This guide will attempt to provide a useful resource for introducing Buoy to you
 
 This guide is for you if you:
 
-* already have a website, or are willing to make your own new website,
-* understand the basics of how to make at least minor changes to your website,
-* want to organize people in your community so you and your friends can help one another in the real world,
+* already administer your own website, or are willing to make and manage your own new website,
+* understand the basics of how to make at least minor changes to your website, and
+* want to organize people in your community so you and your friends can help one another in the real world.
 
 This guide is *not* for you if you:
 
 * do not already have a website, and are not able or willing to make a new one,
-* are unfamiliar with how to make at least minor changes to websites,
+* are unfamiliar with how to make at least minor changes to websites, or
 * are not yet part of a community of people who you trust to help one another in the real world.
 
 > :information_source: If you determine that this guide is not for you, try the [[User Documentation]] instead.
@@ -35,4 +35,8 @@ Buoy works with specific website software called [WordPress](https://wordpress.o
 
 After Buoy is installed (see [Installing Buoy](#installing-buoy)), the first thing you will want to do is configure Buoy so its behavior complies with your organization's policies or your community's expectations.
 
-Configuring Buoy is handled on the plugin's options page, accessible from the "Settings" menu in your WordPress Dashboard.
+Configuring Buoy is handled on the plugin's Settings page, accessible from the "Settings" menu in your WordPress Dashboard.
+
+# [[Inviting your community]]
+
+TK-todo
