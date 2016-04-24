@@ -23,5 +23,6 @@
 # Meta
 
 * [[Found a bug?|Submitting a bug report]]
+* [[Requesting new features/enhancements|Submitting-a-feature-request]]
 * [[Frequently Asked Questions]]
 * [[Glossary]]
