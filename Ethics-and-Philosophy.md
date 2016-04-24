@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Ethics and Philosophy**
 
-Buoy is a deeply politically motivated project rooted in specific ethical principles and philosophical beliefs. These greatly influence both what and how we work.
+Buoy is a deeply politically motivated project rooted in specific ethical principles and philosophical beliefs. These greatly influence both what we work on and how we work on it.
 
 # What we mean by "community-based"
 
