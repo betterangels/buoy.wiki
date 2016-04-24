@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Administrator Documentation]] ▸ **Getting or choosing a server**
+> [Wiki](Home) ▸ [[Documentation]] ▸ [[Administrator Documentation]] ▸ **Getting or choosing a server**
 
 Buoy is software that adds community-based crisis response tools to existing websites. That means you need an existing website to make use of Buoy. This guide discusses considerations for getting or choosing a server that can run the Buoy software.
 
