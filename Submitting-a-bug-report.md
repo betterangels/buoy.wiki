@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Submitting a bug report**
+
 First off, we're sorry you're here. We try to perform as many user tests as possible, but occasionally bugs do squeak through. **It's not your fault.** *You* did not create the bug. *You* did not break the system. You are not stupid.
 
 There exists a bug, the system broke. Now lets find it and fix it. It’s not about you, its about the bug.
