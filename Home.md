@@ -4,6 +4,8 @@
 
 # Welcome to the Buoy wiki!
 
+[[_TOC_]]
+
 Buoy is a free and open source technology for connecting users with friends and allies in times of need. Buoy exists to empower YOU and your communities with a decentralized, customized, alternative crisis response system that does not rely on intervention by the police, other government services, or corporations.
 
 Here are a few good starting points for folks who want to contribute to the project or talk with us about it:
