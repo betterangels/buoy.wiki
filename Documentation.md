@@ -15,13 +15,11 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
 <table>
 <thead>
     <tr>
-        <th>&nbsp;</th>
         <th>Community member</th>
         <th>Website admin</th>
         <th>Contributor (programmer, writer, artist, translator, etc.)</th>
     </tr>
     <tr>
-        <td>&nbsp;</td>
         <td>
             <img src="https://github.com/mcMMO-Dev/mcMMO/wiki/images/player-64x.png" alt="" align="left" />
             I (want to) use Buoy on a website that someone else made for me.
@@ -37,7 +35,6 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
 </thead>
 <tbody>
     <tr>
-        <th>Getting started</th>
         <td>
             Start at the [[Buoy User Guide]], or jump to a specific section:
             <ul>
