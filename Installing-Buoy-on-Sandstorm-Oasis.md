@@ -113,6 +113,8 @@ WordPress will receive, unzip, and install the plugin. If everything goes okay, 
 
 The next step is to install the Buoy plugin to add Buoy's crisis response features to your new website.
 
+Click on "Plugins" at the left-hand side of the WordPress Dashboard Menu. When you hover over this menu item, a fly-out will appear with options including "Installed plugins."
+
 ![Screenshot of "Plugins" fly-out menu on WordPress Dashboard.](http://i.imgur.com/QSApoV3.png)
 
 This will take you to the WordPress Admin Plugins screen. On a new Sandstorm Oasis install, your WordPress Plugins screen will look like this:
