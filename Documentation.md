@@ -29,7 +29,7 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
         </td>
         <td>
             <img src="https://github.com/mcMMO-Dev/mcMMO/wiki/images/admin-64x.png" alt="" align="left" />
-            I (want to) make a contribution to the Buoy project itself.
+            I (want to) make contributions to the Buoy project itself.
         </td>
     </tr>
 </thead>
