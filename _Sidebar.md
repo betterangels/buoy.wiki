@@ -1,5 +1,8 @@
 # [[Home]]
+
 # [About Buoy](//betterangels.github.io/buoy/)
+
+* [[Ethics and Philosophy]]
 
 # [[Documentation]]
 
