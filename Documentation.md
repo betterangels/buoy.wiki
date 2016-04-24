@@ -4,11 +4,13 @@
 
 <img src="https://ps.w.org/buoy/assets/icon-256x256.png?rev=1397119" alt="" align="right" />
 
-Welcome to the Buoy documentation area of our wiki! These pages are filled with **how-to guides, tutorials, and user manuals** to help you make the most of your Buoy. Have questions? See if it's answered in [[the FAQ|Frequently Asked Questions]]!
+Welcome to the Buoy documentation area of our wiki! These pages are filled with **how-to guides, tutorials, and user manuals** to help you make the most of your Buoy for your community. To learn more about Buoy, check out the [Buoy project homepage](//betterangels.github.io/buoy/).
 
-Found a bug? Read our helpful [[bug submission guidelines|Submitting a bug report]] first.
+Have **questions?** See if it's answered in [[the FAQ|Frequently Asked Questions]]!
 
-Have a feature request? Read our helpful [[feature request guidelines|Submitting a feature request]] first.
+Found **a bug?** Read our helpful [[bug submission guidelines|Submitting a bug report]] first.
+
+Have a **feature request?** Read our helpful [[feature request guidelines|Submitting a feature request]] first.
 
 # Hi! What kind of user are you?
 
@@ -39,6 +41,7 @@ Have a feature request? Read our helpful [[feature request guidelines|Submitting
     <tr>
         <th>Getting started</th>
         <td>
+            Start at the [[Buoy User Guide]], or jump to a specific section:
             <ul>
                 <li>[[Creating a Buoy account]]</li>
                 <li>[[Logging in to your Buoy]]</li>
@@ -47,6 +50,7 @@ Have a feature request? Read our helpful [[feature request guidelines|Submitting
             </ul>
         </td>
         <td>
+            Start at the [[Buoy administration guide]], or jump to a specific section:
             <ul>
                 <li>[[Getting or choosing a server]]</li>
                 <li>[[Installing Buoy]]</li>
@@ -55,10 +59,10 @@ Have a feature request? Read our helpful [[feature request guidelines|Submitting
             </ul>
         </td>
         <td>
+            First, check out our [[Contributor guidelines]]. Then:
             <ul>
-                <li>[[Contributor guidelines]]</li>
-                <li>[[Buoy developer fundamentals]]</li>
-                <li>[[Setting up a development environment]]</li>
+                <li>If you are a <strong>programmer</strong>, start at our [[Developer documentation]].</li>
+                <li>If you are a <strong>translator</strong>, start at our [[Translator instructions]].</li>
             </ul>
         </td>
     </tr>
