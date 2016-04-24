@@ -1,4 +1,4 @@
-> [[Wiki|Home]] ▸ [[Administrator documentation]] ▸ **Installing Buoy**
+> [[Wiki|Home]] ▸ [[Documentation]] ▸ [[Administrator documentation]] ▸ **Installing Buoy**
 
 # Installing Buoy
 
