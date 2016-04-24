@@ -153,7 +153,7 @@ If Buoy was activated successfully, you will be greeted with a "Plugin activated
 
 You have successfully installed Buoy to a new WordPress site on Sandstorm Oasis. What next?
 
-1. [[Configure Buoy]]
+1. [[Configure Buoy|Configure]]
 1. [[Invite your community]]
 1. [[Set up crisis response teams]]
 
