@@ -5,6 +5,8 @@
     * For [[website admins|Administrator documentation]]
         * [[Install]]
     * For [[project contributors|Contributor guidelines]]
+        * [[Developer documentation]]
+        * [[Translator instructions]]
 * [[Found a bug?|Submitting a bug report]]
 * [[Frequently Asked Questions]]
 * [[Glossary]]
