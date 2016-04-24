@@ -1,4 +1,4 @@
-> [[Wiki|Home]] ▸ [[Administrator documentation]] ▸ [[Install]] ▸ **Installing Buoy on Sandstorm Oasis**
+> [[Wiki|Home]] ▸ [[Documentation]] ▸ [[Administrator documentation]] ▸ [[Install]] ▸ **Installing Buoy on Sandstorm Oasis**
 
 This guide walks you through installing Buoy on a new [Sandstorm](https://github.com/sandstorm-io/sandstorm/#readme) grain hosted by Oasis. Sandstorm Oasis is a free service that makes it very easy to run "self-hosted" versions of free software (like Buoy).
 
