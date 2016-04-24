@@ -17,7 +17,7 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
     <tr>
         <th>Community member</th>
         <th>Website admin</th>
-        <th>Contributor (programmer, writer, artist, translator, etc.)</th>
+        <th>Project contributor</th>
     </tr>
     <tr>
         <td>
