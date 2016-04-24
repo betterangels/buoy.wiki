@@ -2,7 +2,7 @@
 
 [![Join the project chat room](https://badges.gitter.im/betterangels/buoy.svg)](https://gitter.im/betterangels/buoy) [![Required WordPress version](https://img.shields.io/wordpress/v/buoy.svg)](https://wordpress.org/plugins/buoy/developers/)
 
-Welcome to the Buoy wiki!
+# Welcome to the Buoy wiki!
 
 Buoy is a free and open source technology for connecting users with friends and allies in times of need. Buoy exists to empower YOU and your communities with a decentralized, customized, alternative crisis response system that does not rely on intervention by the police, other government services, or corporations.
 
