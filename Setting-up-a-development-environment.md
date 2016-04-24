@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Developer Documentation]] ▸ **Setting up a development environment**
+> [Wiki](Home) ▸ [[Documentation]] ▸ [[Developer Documentation]] ▸ **Setting up a development environment**
 
 Better Angels' Buoy is written as a [WordPress](https://wordpress.org/) plugin. This guide assumes you have at least some experience [writing WordPress plugins](https://developer.wordpress.org/plugins/) and are comfortable using the command line. It will explain the process of setting up a local installation of WordPress so that you can commit code to the Buoy plugin.
 
