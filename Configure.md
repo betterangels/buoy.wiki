@@ -1,6 +1,14 @@
 > [[Wiki|Home]] ▸ [[Documentation]] ▸ [[Administrator Documentation]] ▸ **Configure**
 
+Buoy has quite a few configuration options that allow you to configure the plugin just the way you like. This can be a little bit overwhelming at first, so this page describes what each option does.
+
+> :information_source: *Buoy configuration options* are only accessible to Buoy Administrators. These options control how Buoy works for everyone using the Buoy, and are distinct from your own *user options*. To learn more about the options you can configure for your own user account, see [[Making your Buoy profile|Profile]].
+
 # Configuring Buoy
+
+All of the options described here are accessed from the "Buoy" item under "Settings" in your WordPress Dashboard Menu (on the left-hand side of the screen). It looks like this:
+
+![Screenshot of "Settings" submenu fly-out of the WordPress Dashboard Menu.](http://i.imgur.com/OezKJi7.png)
 
 ## Providing safety information to your community
 
