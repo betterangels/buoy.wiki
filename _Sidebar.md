@@ -1,4 +1,5 @@
 * [[Home]]
+* [About Buoy](//betterangels.github.io/buoy/)
 * [[Documentation]]
  * For [[community members|User documentation]]
  * For [[website admins|Administrator documentation]]
