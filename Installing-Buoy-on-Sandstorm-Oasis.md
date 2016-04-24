@@ -1,4 +1,6 @@
-This guide walks you through installing Buoy on a new Sandstorm Oasis grain.
+This guide walks you through installing Buoy on a new [Sandstorm](https://github.com/sandstorm-io/sandstorm/#readme) grain hosted by Oasis.
+
+Sandstorm Oasis is a free service that makes it very easy to run "self-hosted" versions of free software (like Buoy).
 
 | Difficulty | Financial cost |
 | --- | --- |
@@ -151,3 +153,5 @@ You have successfully installed Buoy to a new WordPress site on Sandstorm Oasis.
 1. [[Configure Buoy]]
 1. [[Invite your community]]
 1. [[Set up crisis response teams]]
+
+If you're also new to Sandstorm in addition to Buoy, consider also reading the [Sandstorm Documentation](https://docs.sandstorm.io/).
