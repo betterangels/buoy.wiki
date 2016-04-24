@@ -35,8 +35,6 @@ Buoy works with specific website software called [WordPress](https://wordpress.o
 
 After Buoy is installed (see [Installing Buoy](#installing-buoy)), the first thing you will want to do is configure Buoy so its behavior complies with your organization's policies or your community's expectations.
 
-Configuring Buoy is handled on the plugin's Settings page, accessible from the "Settings" menu in your WordPress Dashboard.
-
 # [[Inviting your community]]
 
 TK-todo
