@@ -36,7 +36,7 @@ We also welcome [donations](https://www.generosity.com/community-fundraising/buo
 
 Every person who uses Buoy helps to make it better. Want to get involved? 
 
-* Learn how to [INSTALL & CONFIGURE](https://github.com/meitar/better-angels/wiki/Buoy-Administration-Guide) Buoy for your community.
+* Learn how to [[INSTALL & CONFIGURE|Administrator documentation]] Buoy for your community.
 * Get or give [TECHNICAL SUPPORT](https://wordpress.org/support/plugin/buoy/) from or to other users.
 
 You can also take a peek at the [recent attention Buoy is getting in the media](https://github.com/betterangels/buoy/wiki/Buoy-in-the-Media) here.
