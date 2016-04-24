@@ -36,6 +36,7 @@ We also welcome [donations](https://www.generosity.com/community-fundraising/buo
 
 Every person who uses Buoy helps to make it better. Want to get involved? 
 
+* Read the [[USER MANUAL|Documentation]].
 * Learn how to [[INSTALL & CONFIGURE|Administrator documentation]] Buoy for your community.
 * Get or give [TECHNICAL SUPPORT](https://wordpress.org/support/plugin/buoy/) from or to other users.
 
