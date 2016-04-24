@@ -8,6 +8,7 @@
 ## For [[website admins|Administrator documentation]]
 
 * [[Install]]
+* [[Configure]]
 
 ## For [[project contributors|Contributor guidelines]]
 
