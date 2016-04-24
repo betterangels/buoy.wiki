@@ -48,7 +48,7 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
             Start at the [[Buoy administration guide]], or jump to a specific section:
             <ul>
                 <li>[[Getting or choosing a server]]</li>
-                <li>[[Installing Buoy]]</li>
+                <li>[[Installing Buoy|Install]]</li>
                 <li>[[Configuring Buoy]]</li>
                 <li>Understanding [[Buoy user roles and capabilities]]</li>
             </ul>
