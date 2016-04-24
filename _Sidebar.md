@@ -3,6 +3,7 @@
 # [About Buoy](//betterangels.github.io/buoy/)
 
 * [[Ethics and Philosophy]]
+* [Core values](//buoy.maymay.net/core-values/)
 
 # [[Documentation]]
 
