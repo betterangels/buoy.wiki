@@ -1,3 +1,5 @@
+> [[Wiki|Home]] ▸ [[Documentation]] ▸ **Contributor guidelines**
+
 # Contribute your skills to the Buoy project!
 
 <img src="https://ps.w.org/buoy/assets/icon-256x256.png?rev=1397119" alt="" align="right" />
