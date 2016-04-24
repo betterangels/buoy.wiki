@@ -36,7 +36,7 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
 <tbody>
     <tr>
         <td>
-            Start at the [[Buoy User Guide]], or jump to a specific section:
+            Start at the [[Buoy User Guide|User documentation]], or jump to a specific section:
             <ul>
                 <li>[[Creating a Buoy account]]</li>
                 <li>[[Logging in to your Buoy]]</li>
@@ -45,11 +45,11 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
             </ul>
         </td>
         <td>
-            Start at the [[Buoy administration guide]], or jump to a specific section:
+            Start at the [[Buoy Administration Guide|Administrator documentation]], or jump to a specific section:
             <ul>
                 <li>[[Getting or choosing a server]]</li>
                 <li>[[Installing Buoy|Install]]</li>
-                <li>[[Configuring Buoy]]</li>
+                <li>[[Configuring Buoy|Configure]]</li>
                 <li>Understanding [[Buoy user roles and capabilities]]</li>
             </ul>
         </td>
