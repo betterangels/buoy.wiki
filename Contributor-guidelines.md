@@ -4,7 +4,9 @@
 
 First off, we're excited you're here! Buoy is a very ambitious project. To succeed, it needs a lot more than just computer code (although that's useful, too). Below, you'll find links to **information about how we work on Buoy itself.** This includes everything from lists of the free and open source software we use, conventions we use to name files or folders, even tips and tricks.
 
-There’s always a lot of work for everyone to do. We especially love collaborating with folks who want to try out and improve new skills by working on a real world project they care about. We welcome and encourage people of all skill levels to participate. Come [chat with us](//gitter.im/betterangels/buoy)!
+[![Chat with us on Gitter!](http://i.imgur.com/LRg7azb.png) Chat with us!](//gitter.im/betterangels/buoy)
+
+There’s always a lot of work for everyone to do. We especially love collaborating with folks who want to try out and improve new skills by working on a real world project they care about. We welcome and encourage people of all skill levels to participate.
 
 * Have **questions?** See if it's answered in [[the FAQ|Frequently Asked Questions]]!
 * Found **a bug?** Read our helpful [[bug submission guidelines|Submitting a bug report]] first.
