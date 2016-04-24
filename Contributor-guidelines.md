@@ -17,7 +17,6 @@ There’s always a lot of work for everyone to do. We especially love collaborat
 <table>
 <thead>
     <tr>
-        <th>&nbsp;</th>
         <th>Writer</th>
         <th>Translator</th>
         <th>QA Tester</th>
@@ -26,7 +25,6 @@ There’s always a lot of work for everyone to do. We especially love collaborat
         <th>Programmer</th>
     </tr>
     <tr>
-        <td>&nbsp;</td>
         <td>
             Write articles about Buoy or improve its documentation.
         </td>
@@ -49,7 +47,6 @@ There’s always a lot of work for everyone to do. We especially love collaborat
 </thead>
 <tbody>
     <tr>
-        <th>TK-TODO</th>
         <td>
             TK-TODO
         </td>
