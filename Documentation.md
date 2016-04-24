@@ -6,11 +6,9 @@
 
 Welcome to the Buoy documentation area of our wiki! These pages are filled with **how-to guides, tutorials, and user manuals** to help you make the most of your Buoy for your community. To learn more about Buoy, check out the [Buoy project homepage](//betterangels.github.io/buoy/).
 
-Have **questions?** See if it's answered in [[the FAQ|Frequently Asked Questions]]!
-
-Found **a bug?** Read our helpful [[bug submission guidelines|Submitting a bug report]] first.
-
-Have a **feature request?** Read our helpful [[feature request guidelines|Submitting a feature request]] first.
+* Have **questions?** See if it's answered in [[the FAQ|Frequently Asked Questions]]!
+* Found **a bug?** Read our helpful [[bug submission guidelines|Submitting a bug report]] first.
+* Have a **feature request?** Read our helpful [[feature request guidelines|Submitting a feature request]] first.
 
 # Hi! What kind of user are you?
 
