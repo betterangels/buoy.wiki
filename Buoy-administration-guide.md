@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Administrator Documentation]] ▸ **Buoy Administration Guide**
+> [Wiki](Home) ▸ [[Documentation]] ▸ [[Administrator Documentation]] ▸ **Buoy Administration Guide**
 
 This guide will attempt to provide a useful resource for introducing Buoy to your community.
 
@@ -41,65 +41,17 @@ This model is radically different from the mass social media model of apps today
 
 This guide is for the people who choose to manage a given Buoy; we call them Buoy administrators.
 
-# Installing Buoy on your WordPress-powered website
+# [[Installing Buoy|Install]]
 
 Buoy works with specific website software called [WordPress](https://wordpress.org/). To add a Buoy to your site, your site has to be using a recent version of the WordPress software. WordPress is free software and is built along the same principles of decentralization as Buoy.
 
-To install Buoy in your website (and become "a buoy on the Internet"), follow [these steps](http://www.wpbeginner.com/beginners-guide/step-by-step-guide-to-install-a-wordpress-plugin-for-beginners/), and type in "Buoy" for the plugin name.
+* If you already have a WordPress-powered website, follow [these steps](http://www.wpbeginner.com/beginners-guide/step-by-step-guide-to-install-a-wordpress-plugin-for-beginners/), and type in "Buoy" for the plugin name.
+* If you do not already have a WordPress-powered website, continue to:
+    * [[Getting or choosing a server]] or 
+    * [[Installing Buoy on Sandstorm Oasis]]
 
-# Configuring your Buoy
+# [[Configuring your Buoy|Configure]]
 
-After Buoy is installed (see [Installing Buoy on your WordPres-powered website](#installing-buoy-on-your-wordpress-powered-website)), the first thing you will want to do is configure Buoy so its behavior complies with your organization's policies or your community's expectations.
+After Buoy is installed (see [Installing Buoy](#installing-buoy)), the first thing you will want to do is configure Buoy so its behavior complies with your organization's policies or your community's expectations.
 
 Configuring Buoy is handled on the plugin's options page, accessible from the "Settings" menu in your WordPress Dashboard.
-
-## Providing safety information to your community
-
-When a user activates an alert on your Buoy, the first thing they'll see is the "Safety information" that you compose from Buoy's options screen. This setting allows you to inform people in your community about nearby services, relevant hotlines, or other resources that may be useful in a crisis. Exactly what you choose to put here will be up to you and may depend on a number of factors. For example:
-
-* What kind of crisis situation do you expect most people who use your Buoy will be in?
-* What resources for this kind of crisis exist in your region?
-* What are the most immediately useful resources or suggestions you can offer to people in such a crisis?
-
-Buoy ships with a default "Safety information" template designed for domestic, dating, and intimate partner violence survivors in the New Mexico, United States area. If the Buoy you are setting up is not intended for people in this area or facing this issue, **you should change the "Safety Information" setting immediately after installing Buoy** so that it is relevant to your community.
-
-To change the "Safety Information" in Buoy, do this:
-
-* Log in to your Buoy-enabled website with an administrator account.
-* Click on **Settings** in the left-hand menu bar. The menu bar will expand to reveal various groups of settings you can alter to customize your website.
-* Click on **Buoy** under the *Settings* sub-menu. This will take you to the Buoy Settings screen where you can customize various featuers of Buoy for your website.
-* Edit the "Safety information" post so it provides relevant information for your community.
-* Click **Save changes** at the bottom of the page.
-
-You can double-check that your edits have been saved by accessing the "Safety information" under the "My Team" group in the left-hand menu bar.
-
-### How to write useful "Safety information"
-
-The "Safety information" post is shown to every user who activates an alert on your Buoy, so it's important that what you write here is short and immediately helpful. Here are some suggestions for making sure your safety information post is useful to people in crisis:
-
-* Whenever you mention web addresses of organizations, make sure they are clickable links.
-* You can and should also [turn phone numbers into clickable links](http://www.wpbeginner.com/wp-tutorials/how-to-add-clickable-phone-numbers-for-smartphones-in-wordpress/).
-
-## Data retention policies
-
-You are able to configure Buoy to keep (or discard) users' information in a variety of ways. When Buoy is deployed by a small social group who use it solely for peer support, it may make sense to shorten Buoy's default retention policies so that the information about users' last known location, alert details, and uploaded media are treated as ephemeral communication and kept around only as long as is necessary to respond to a crisis. However, a social services organization may have different obligations or objectives that require them to retain some or all data about a crisis situation for a certain length of time.
-
-### Alert time to live
-
-The **Alert time to live** setting tells Buoy how long to keep alert data before removing it. The default is set to `2 days`, which means that alert information (an alerter's crisis message, team members' last known locations, etc.) are automatically deleted approximately 48 hours after the alert was activated.
-
-> :warning: Buoy's automatic task scheduler depends on the WP-Cron system, which can only guarantee that a task is executed *after* a certain time, not exactly *at* a certain time. This is why, on low-traffic sites, you may notice that a task (such as clearing old alert data) doesn't happen exactly when you set it to.
-
-### Delete attached incident media when deleting old alerts
-
-If this option is enabled, any media that was associated with a crisis alert will also be deleted when the [alert time to live](#alert-time-to-live) has expired.
-
-## Chat system options
-
-One of Buoy's core features is a shared, private chat room where responders can coordinate to prepare the most appropriate action. By default, Buoy provides its own rudimentary chat system out-of-the-box but, as a Buoy administrator, you can also choose to use an alternate chat room provider.
-
-Currently, Buoy supports the following chat room providers in addition to its own built-in chat:
-
-* [Tlk.io](https://tlk.io/) - This chat system provides enhanced text-based chat.
-
-Plugin developers can also replace or modify the Buoy chat system by [[creating custom Buoy chat systems]].
