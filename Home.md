@@ -8,6 +8,11 @@ Buoy is a free and open source technology for connecting users with friends and 
 
 Here are a few good starting points for folks who want to contribute to the project or talk with us about it:
 
+* [Basics](#the-basics)
+* [Contributing](#contributing-code-artwork-translations-and-more)
+* [Talking with the team](#talking-with-the-team)
+* [Using Buoy](#using-buoy)
+
 # The basics
 
 * Check out the [Buoy project homepage](https://betterangels.github.io/buoy/).
