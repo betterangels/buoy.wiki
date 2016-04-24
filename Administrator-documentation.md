@@ -25,7 +25,7 @@ This guide is *not* for you if you:
 
 # [[Ethics and Philosophy]]
 
-Buoy is a deeply politically motivated project rooted in specific ethical principles and philosophical beliefs. These greatly influence both what and how we work. Read our [[Ethics and Philosophy]] page to learn more.
+Buoy is a deeply politically motivated project rooted in specific ethical principles and philosophical beliefs. These greatly influence both what we work on and how we work on it. Read our [[Ethics and Philosophy]] page to learn more.
 
 # [[Installing Buoy|Install]]
 
