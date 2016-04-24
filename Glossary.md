@@ -22,4 +22,4 @@ The **Buoy glossary** defines terms used in the Buoy issue tracker, Buoy Wiki an
 * **Notified user:** In the context of an alert, a "notified user" is a Buoy user who is sent a notification of some kind (email, txt, Web push, etc.) of an alert but has not yet acted upon the notification they received.
 
 
-[[include:developer-documentation]]
+[[include:Developer-Documentation]]
