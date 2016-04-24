@@ -18,9 +18,10 @@ We also have a [[Frequently Asked Questions]] page that addresses common technic
 
 # Contributing code, artwork, translations, and more
 
-* Look through [open issues](/betterangels/buoy/issues/) on our issue tracker. Feel free to tackle any open issue you feel up for. (Learn more about [[how we label issues|Issue labels]].)
-* [[Set up a local Buoy development environment|Setting up a development environment]].
-* Consult the rest of this wiki for more information.
+1. Start by reading our [[Contributor guidelines]].
+1. Look through [open issues](/betterangels/buoy/issues/) on our issue tracker. Feel free to tackle any open issue you feel up for. (Learn more about [[how we label issues|Issue labels]].)
+1. [[Set up a local Buoy development environment|Setting up a development environment]].
+1. Consult the rest of this wiki for more information.
 
 We also welcome [donations](https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response) to support our team of dedicated volunteers.
 
