@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Developer Documentation]] ▸ **Creating custom Buoy chat systems**
+> [Wiki](Home) ▸ [[Documentation]] ▸ [[Developer Documentation]] ▸ **Creating custom Buoy chat systems**
 
 Buoy's chat system is "hookable," meaning that programmers familiar with the [PHP programming language](https://www.php.net/) and the [WordPress Plugin API](https://codex.wordpress.org/Plugin_API) can replace, modify, or extend Buoy's chat system by writing custom code. This page is intended to show how developers or ambitious Buoy site admins can write code to customize their users' Buoy chat room experience.
 
