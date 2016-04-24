@@ -8,7 +8,9 @@ This guide is perfect for users who want to try Buoy or offer Buoy's capabilitie
 | --- | --- | --- | --- |
 | Easy | Free | Moderate | Mostly free |
 
-> :warning: Sandstorm itself is still in *early beta*. How well Buoy and Sandstorm play together is still largely *untested*. Please **do not rely on this configuration for anything critical** at least until you have tested that all the specific Buoy features you need work reliably inside a Sandstorm grain!
+> :warning: **BETA SOFTWARE**
+> 
+> Sandstorm itself is still in *early beta*. How well Buoy and Sandstorm play together is still largely *untested*. Please **do not rely on this configuration for anything critical** at least until you have tested that all the specific Buoy features you need work reliably inside a Sandstorm grain!
 
 # Overview
 
