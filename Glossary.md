@@ -20,3 +20,6 @@ The **Buoy glossary** defines terms used in the Buoy issue tracker, Buoy Wiki an
 * **Alerter:** In the context of an alert, an "alerter" is the Buoy user who initiated the alert being sent.
 * **Responder:** In the context of an alert, a "responder" is a Buoy user who both received the alert and clicked the "Respond" button after having received said alert.
 * **Notified user:** In the context of an alert, a "notified user" is a Buoy user who is sent a notification of some kind (email, txt, Web push, etc.) of an alert but has not yet acted upon the notification they received.
+
+
+[[include:developer-documentation]]
