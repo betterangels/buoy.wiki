@@ -4,6 +4,7 @@
 
 * [[Ethics and Philosophy]]
 * [Core values](http://buoy.maymay.net/core-values/#main)
+* [Community support forum](https://wordpress.org/support/plugin/buoy/)
 
 # [[Documentation]]
 
