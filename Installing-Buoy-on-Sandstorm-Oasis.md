@@ -2,9 +2,10 @@ This guide walks you through installing Buoy on a new [Sandstorm](https://github
 
 Sandstorm Oasis is a free service that makes it very easy to run "self-hosted" versions of free software (like Buoy).
 
-| Difficulty | Financial cost |
-| --- | --- |
-| Easy | Free |
+| Difficulty | Financial cost | Privacy | Software freedom |
+| --- | --- | --- | --- |
+| Easy | Free | Moderate | Mostly free |
+
 
 # Overview
 
