@@ -1,6 +1,6 @@
 > [[Wiki|Home]] ▸ [[Documentation]] ▸ **Administrator Documentation**
 
-These pages provide some guidance for how can introduce Buoy to your community. ([[Help us make this guide better|Contributor guidelines]]!)
+These pages provide some guidance for how you can introduce Buoy to your community. ([[Help us make this guide better|Contributor guidelines]]!)
 
 1. [Who this guide is for](#who-this-guide-is-for)
 1. [Ethics and philosophy](#ethics-and-philosophy)
