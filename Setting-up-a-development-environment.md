@@ -94,6 +94,12 @@ We also maintain a mirror of the developer documentation at https://betterangels
 
 Buoy can be run as a "Network Active" plugin across a [WordPress Multisite network](https://codex.wordpress.org/Create_A_Network) of sites. This gives each site in the network its own Buoy. This section explains how to set up a Multisite development environment using [VVV's multisite configuration](https://github.com/Varying-Vagrant-Vagrants/vvv-multisite/).
 
+## Using VV
+
+[Landfall](https://github.com/meitar/landfall) is "an automated WordPress Multisite network deployment script for demoing the Buoy community-based crisis response system." It can be used to set up a Multisite development environmnet in one command line.
+
+## Manual Multisite setup
+
 1. Complete the "[Your first Buoy dev install](#your-first-buoy-dev-install)" procedure described above.
 1. Clone the `vvv-multisite` repository into your `vagrant-local/www` directory:
  * `cd vagrant-local/www && git clone https://github.com/Varying-Vagrant-Vagrants/vvv-multisite.git`
