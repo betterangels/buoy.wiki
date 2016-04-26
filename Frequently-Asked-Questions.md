@@ -61,7 +61,7 @@ The longer answer: Unfortunately, Buoy is likely *not secure* against State-leve
 
 Buoy's ultimate privacy guarantees depend in part on the security capabilities of the organization(s) who install the Buoy software. Since Buoy is free software and can be installed and administered in a wide variety of environments, we cannot make any claims as to the security or privacy of a specific Buoy server instance.
 
-That said, Buoy closely follows the [National Network to End Domestic Violence's technological safety guides](http://techsafety.org/) and implements many recognized best practices to ensure user safety and privacy. We also encourage you to follow the directions in the [[Buoy Walkthrough]] and our [[Security advice]], along with any on-screen instructions while using Buoy to ensure you have the best and safest experience.
+That said, Buoy closely follows the [National Network to End Domestic Violence's technological safety guides](http://techsafety.org/appdevelopers) and implements many recognized best practices to ensure user safety and privacy. We also encourage you to follow the directions in the [[Buoy Walkthrough]] and our [[Security advice]], along with any on-screen instructions while using Buoy to ensure you have the best and safest experience.
 
 ## If my abuser has access to my phone will they know I use Buoy?
 
