@@ -5,7 +5,7 @@ These pages provide some guidance for how you can introduce Buoy to your communi
 1. [Who this guide is for](#who-this-guide-is-for)
 1. [Ethics and philosophy](#ethics-and-philosophy)
 1. [Installing Buoy](#installing-buoy)
-1. [Configuring Buoy](#configuring-buoy)
+1. [Configuring your Buoy](#configuring-your-buoy)
 
 # Who this guide is for
 
