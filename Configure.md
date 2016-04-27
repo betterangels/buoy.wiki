@@ -37,6 +37,16 @@ The "Safety information" post is shown to every user who activates an alert on y
 * Whenever you mention web addresses of organizations, make sure they are clickable links.
 * You can and should also [turn phone numbers into clickable links](http://www.wpbeginner.com/wp-tutorials/how-to-add-clickable-phone-numbers-for-smartphones-in-wordpress/).
 
+## Optional features
+
+### Scheduled alerts ("safe calls")
+
+Buoy can optionally provide the ability to schedule a crisis alert for some time in the future, using a "Scheduled alert" (sometimes also called a "Safe call") feature. When enabled, a new crisis alert button appears on the Activate Alert screen with the icon of a clock. Pressing this button will ask the user for information about *when* they want to issue an automated alert in addition to who they want to send it to, and what call for help they want to send.
+
+This feature is particularly useful for situations where a user is preparing to do something a little scary, such as going on a blind date, crossing a national border, or travels away from Internet access.
+
+This feature is currently only available when Buoy is installed on a server running a POSIX-compatible operating system; i.e., it is *unavailable* on Windows servers.
+
 ## Data retention policies
 
 You are able to configure Buoy to keep (or discard) users' information in a variety of ways. When Buoy is deployed by a small social group who use it solely for peer support, it may make sense to shorten Buoy's default retention policies so that the information about users' last known location, alert details, and uploaded media are treated as ephemeral communication and kept around only as long as is necessary to respond to a crisis. However, a social services organization may have different obligations or objectives that require them to retain some or all data about a crisis situation for a certain length of time.
