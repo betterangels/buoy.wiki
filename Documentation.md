@@ -50,6 +50,7 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
                 <li>[[Getting or choosing a server]]</li>
                 <li>[[Installing Buoy|Install]]</li>
                 <li>[[Configuring Buoy|Configure]]</li>
+                <li>[[Securing Buoy|Administration security guide]]</li>
                 <li>Understanding [[Buoy user roles and capabilities]]</li>
             </ul>
         </td>
