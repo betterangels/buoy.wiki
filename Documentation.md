@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Documentation**
+> [[Wiki|Home]] ▸ **Documentation**
 
 # Buoy Documentation, Tutorials, and Reference Guides
 
