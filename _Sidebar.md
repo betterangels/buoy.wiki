@@ -14,6 +14,7 @@
 
 * [[Install]]
 * [[Configure]]
+* [[Security considerations|Administration security guide]]
 
 ## For [[project contributors|Contributor guidelines]]
 
