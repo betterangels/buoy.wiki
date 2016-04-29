@@ -18,7 +18,7 @@ Setting up your site for private Web browsing is *usually* a matter of pressing 
 
 For a complete list of Web hosting companies that allow you to use a free LetsEncrypt certificate, see [LetsEncrypt's Web Hosting Supporting LE wiki page](https://github.com/letsencrypt/letsencrypt/wiki/Web-Hosting-Supporting-LE#web-hosting-providers-with-lets-encrypt-support).
 
-Once you added a LetsEncrypt security certificate to your site, you should ensure all insecure connections a user might make to your site are redirected to secure connections. The easiest way to do this is to install the [Easy HTTPS Redirection](https://wordpress.org/plugins/https-redirection/) plugin for WordPress. You install this plugin in the same way you installed Buoy itself. Once installed, turn the plugin on from its settings page as shown in [its screenshots](https://wordpress.org/plugins/https-redirection/screenshots/).
+Once you added a LetsEncrypt security certificate to your site, you should ensure all insecure connections a user might make to your site are redirected to secure connections. The easiest way to do this is to install the [Easy HTTPS Redirection](https://wordpress.org/plugins/https-redirection/) or the [Really Simple SSL](https://wordpress.org/plugins/really-simple-ssl/) plugin for WordPress. You install this plugin in the same way you installed Buoy itself. Once installed, turn the plugin on from its settings page as shown in [its screenshots](https://wordpress.org/plugins/https-redirection/screenshots/).
 
 ## Protect against leaks from email notifications
 
