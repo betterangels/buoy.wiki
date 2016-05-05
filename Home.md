@@ -17,7 +17,7 @@ Here are a few good starting points for folks who want to contribute to the proj
 
 * Check out the [Buoy project homepage](https://betterangels.github.io/buoy/).
 * Read the [project description](https://wordpress.org/plugins/buoy/) and take a look at a few [screenshots](https://wordpress.org/plugins/buoy/screenshots/) on the WordPress plugin directory.
-* Watch some of our [conference presentations](https://maymay.net/blog/2015/11/16/prison-abolition-panel-direct-action-software-development-sflokrc-2015/) and [videos](https://www.youtube.com/watch?v=4JtIiCfGvco).
+* Watch some of our [conference presentations](https://maymay.net/blog/2015/11/16/prison-abolition-panel-direct-action-software-development-sflokrc-2015/), [videos](https://www.youtube.com/watch?v=4JtIiCfGvco), and [interviews](https://twit.tv/floss385).
 
 We also have a [[Frequently Asked Questions]] page that addresses common technical, privacy, and philosophical concerns.
 
