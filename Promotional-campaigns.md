@@ -1,4 +1,4 @@
-> [[Wiki|Home]] ▸ [[Promotional materials]] ▸ **Promotional campaigns**
+> [[Wiki|Home]] ▸ [[Outreach and promotion]] ▸ **Promotional campaigns**
 
 Buoy promotional campaigns are efforts to inform and educate the public about what Buoy is and how it works. Different promotional campaigns may focus on different audiences or different aspects of the tool. Of course, many of these campaigns will overlap with and reference aspects of other campaigns.
 
