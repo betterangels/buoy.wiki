@@ -20,6 +20,7 @@
 
 * [[Developer documentation]]
 * [[Translator instructions]]
+* [[Promotional materials]]
 
 # Meta
 
