@@ -1,6 +1,6 @@
 > [[Wiki|Home]] ▸ [[Documentation]] ▸ [[Developer Documentation]] ▸ **Repository structure**
 
-We try to maintain a repository structure that mimics [git-flow](http://nvie.com/posts/a-successful-git-branching-model/).
+Our project repository maintains a structure that mimics [git-flow](http://nvie.com/posts/a-successful-git-branching-model/). We encourage individual contributors to use the [fork-and-pull workflow (aka "forking workflow")](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) when working on patches or to suggest pull requests.
 
 * The `master` branch should always contain code that is "production-ready" (or as close to that as is reasonable before an official stable release is announced).
 * The `develop` branch contains the latest integrated code.
