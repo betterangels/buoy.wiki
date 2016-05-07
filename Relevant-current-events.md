@@ -20,4 +20,4 @@ These could include situations in which real peoples' interactions with state-ba
 
 These could also include situations in which communities come together to support each other successfully in crisis without the help of the state. (Recent natural disasters? What might Hurricane Katrina or Hurricane Sandy have been like if people had had a tool like Buoy?)
 
-See also: [[Promotional campaigns]] - ["Buoy: Call a Friend, Not the Cops"](https://github.com/meitar/better-angels/wiki/Buoy-Promotional-Campaigns#buoy-call-a-friend-not-the-cops)
+See also: [[Promotional campaigns]] - ["Buoy: Call a Friend, Not the Cops"](/betterangels/buoy/wiki/Buoy-Promotional-Campaigns#buoy-call-a-friend-not-the-cops)
