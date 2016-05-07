@@ -4,6 +4,7 @@ An overview of pages geared for developers (coders/programmers).
 
 * [[Setting up a development environment]]
 * [[Creating custom Buoy chat systems]]
+* [[Repository structure]]
 * [[Code structure]]
 
 See also: [[Translator instructions]], [[Administrator documentation]], [[User documentation]].
