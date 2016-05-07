@@ -6,5 +6,6 @@ An overview of pages geared for developers (coders/programmers).
 * [[Creating custom Buoy chat systems]]
 * [[Repository structure]]
 * [[Code structure]]
+* [Style guide](/betterangels/buoy/wiki/Style-guide)
 
 See also: [[Translator instructions]], [[Administrator documentation]], [[User documentation]].
