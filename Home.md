@@ -46,4 +46,4 @@ Every person who uses Buoy helps to make it better. Want to get involved?
 * Learn how to [[INSTALL & CONFIGURE|Administrator documentation]] Buoy for your community.
 * Get or give [TECHNICAL SUPPORT](https://wordpress.org/support/plugin/buoy/) from or to other users.
 
-You can also take a peek at the [recent attention Buoy is getting in the media](https://github.com/betterangels/buoy/wiki/Buoy-in-the-Media) here.
+You can also take a peek at the [recent attention Buoy is getting in the media](http://buoy.maymay.net/press/#media) here.
