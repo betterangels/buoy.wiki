@@ -4,7 +4,7 @@
 
 # Welcome to the Buoy wiki!
 
-Buoy is a free and open source technology for connecting users with friends and allies in times of need. Buoy exists to empower *you* and your communities with a decentralized, customized, alternative crisis response system that does not rely on intervention by the police, other government services, or corporations.
+Buoy is a free and open source technology for connecting users with friends and allies in times of need. It exists to empower *you* and your communities with a decentralized, customized, alternative crisis response system that does not rely on intervention by the police, other government services, or corporations.
 
 Here are a few good starting points for folks who want to contribute to the project or talk with us about it:
 
@@ -37,7 +37,9 @@ We also welcome [donations](https://www.generosity.com/community-fundraising/buo
 * Email us at BetterAngels@riseup.net
  * Use the collective's PGP key: `6121 4D68 E0E3 54AA DE65  3B15 6FAE 063A 2F94 2A02`
  * Verifiable at https://betterangels.github.io/ at the bottom of the page.
- 
+
+Visit the [Better Angels wiki](https://github.com/betterangels/better-angels/wiki/) to learn more about the developers' other projects.
+
 # Using Buoy 
 
 Every person who uses Buoy helps to make it better. Want to get involved? 
