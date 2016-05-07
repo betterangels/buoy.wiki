@@ -1,4 +1,4 @@
-> [[Wiki|Home]] ▸ [[Relevant current events]]
+> [[Wiki|Home]] ▸ **Relevant current events**
 
 Use this page to link to current events that illustrate a need for, or potential benefit from, the existence of Buoy.
 
