@@ -101,5 +101,5 @@ In a “real” emergency, it is possibly more likely to press the "immediate al
 
 Buoy offers additional features intended to further enhance the privacy and safety of its users. These features are described in detail in the following additional walkthroughs:
 
-* [[Fake team members]] (feature currently [removed](https://github.com/meitar/better-angels/issues/23#issuecomment-170440040))
+* [[Fake team members]] (feature currently [removed](https://github.com/betterangels/buoy/issues/5))
 * [[Sharing Media]] (coming soon)
