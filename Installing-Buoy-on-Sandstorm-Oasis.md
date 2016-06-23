@@ -96,7 +96,7 @@ Sandstorm Oasis's WordPress app will ask you to upload a plugin file:
 
 ![Screenshot of Sandstorm Oasis's WordPress app plugin upload screen.](http://i.imgur.com/7bCD9C6.png)
 
-[Click here to download the latest version of the WP REST API plugin](https://downloads.wordpress.org/plugin/rest-api.zip). When you've finished downloading the WP REST API plugin and saved its `.zip` file to your computer's hard disk drive, click on the "Browse…" button.
+[Click here to download the latest version of the WP REST API plugin](https://downloads.wordpress.org/plugin/rest-api.zip). When you've finished downloading the WP REST API plugin and saved its `.zip` file to your computer's hard disk drive, click on the "Choose File" button.
 
 ![Closeup screenshot of WordPress's "Upload plugin" form.](http://i.imgur.com/vBXpSBO.png)
 
