@@ -42,7 +42,7 @@ The easiest way to get started contributing code is to use the [Varying Vagrant 
 1. [Fork the Better Angels' Buoy project on GitHub](https://github.com/betterangels/buoy/fork) to make a copy of the project in your own GitHub account.
 1. In a command prompt, change into the default WordPress's plugins directory with `cd www/wordpress-default/wp-content/plugins`
 1. Clone the Betters Angels' Buoy project into the WordPress plugins directory:
- * `git clone git@github.com:YOUR_GITHUB_USER_NAME/buoy.git` (replacing `YOUR_GITHUB_USER_NAME` with your GitHub account name)
+ * `git clone https://github.com/YOUR_GITHUB_USER_NAME/buoy.git` (replacing `YOUR_GITHUB_USER_NAME` with your GitHub account name)
 1. Log in to your local default WordPress site in your browser: http://local.wordpress.dev/wp-login.php
  * Use the default admin user name: `admin`
  * Use the default admin password: `password`
