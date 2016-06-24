@@ -12,7 +12,7 @@ Bugs can be applied to the software's code itself, its documentation, or even wi
 
 # `component:*` label
 
-Labels that start with `component:` relate to a group of features in Buoy. We call these feature groups "components." Individual components are things like, for instance, the chat system (`component:chat`), the shared map (`component:map`, or the various notification adapters (`component:notifications`).
+Labels that start with `component:` relate to a group of features in Buoy. We call these feature groups "components." Individual components are things like, for instance, the chat system (`component:chat`), the shared map (`component:map`), or the various notification adapters (`component:notifications`).
 
 # `enhancement` label
 
