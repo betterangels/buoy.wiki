@@ -44,3 +44,5 @@ medical services and those that don’t yet exist. Focuses on the ignored spaces
 > Vertical infrastructure: Working with other groups to connect different services. Links ideas like alternatives  to the police, reformative/transformative justice, and environmental activism with healthcare.
 
 Buoy is one example of a new horizontal infrastructure for this exact purpose.
+
+See also: [What To Do Instead Of Calling The Police](https://docs.google.com/document/d/1_Y0LwX0uOz-P63FVhV0OFkDObbBXcy16YPOcsqnBqto/mobilebasic?pli=1)
