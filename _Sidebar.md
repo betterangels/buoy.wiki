@@ -10,6 +10,8 @@
 
 ## For [[community members|User documentation]]
 
+* [[Feature list]]
+
 ## For [[website admins|Administrator documentation]]
 
 * [[Install]]
