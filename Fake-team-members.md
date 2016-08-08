@@ -1,4 +1,4 @@
-> [[Wiki|Home]] ▸ [[Features]] ▸ **Fake team members**
+> [[Wiki|Home]] ▸ [[Documentation]] ▸ [[User Documentation]] ▸ **Fake team members**
 
 You can add "fake" team members as part of your personal emergency response team in Buoy. A fake team member never receives emergency alerts from you if you press the crisis button. Nevertheless, from their point of view, it appears that they have been added to your team.
 
