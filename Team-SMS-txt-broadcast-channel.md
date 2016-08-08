@@ -54,7 +54,7 @@ When finished, find the Publish box and click the Update, Save, or Publish butto
 
 # Troubleshooting
 
-Before you file a [bug report] related to this feature, please try the following remedies to various common issues.
+Before you file a [[bug report|Submitting a bug report]] related to this feature, please try the following remedies to various common issues.
 
 ## I get an error when I try to configure my Buoy Team's email address
 
