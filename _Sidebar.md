@@ -8,9 +8,9 @@
 
 # [[Documentation]]
 
-## For [[community members|User documentation]]
-
 * [[Feature list]]
+
+## For [[community members|User documentation]]
 
 ## For [[website admins|Administrator documentation]]
 
