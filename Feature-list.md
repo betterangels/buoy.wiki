@@ -2,6 +2,7 @@
 
 Here you will find a full list of all the features Buoy provides and links to that feature's documentation.
 
+* [[Alert]]
 * [[Fake team members]] (⚠️ not implemented in release versions of Buoy)
 * [[Incident chat room]]
 * [[Incident map]]
