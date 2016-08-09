@@ -10,7 +10,7 @@ The easiest way to get started contributing code is to use the [Varying Vagrant 
     * For Windows 8 or higher it is recommended that you run the `cmd` window as Administrator
 1. Install [`git`](https://git-scm.com/downloads).
  * To check if `git` is already installed, use `git --version` to check the version.
-1. Install [VirtualBox 5.0.x](https://www.virtualbox.org/wiki/Downloads)
+1. Install [VirtualBox 5.1.x](https://www.virtualbox.org/wiki/Downloads)
 1. Install [Vagrant 1.8.x](https://www.vagrantup.com/downloads.html)
     * `vagrant` will now be available as a command in your terminal, try it out.
     * ***Note:*** If Vagrant is already installed, use `vagrant -v` to check the version. You may want to consider upgrading if a much older version is in use.
