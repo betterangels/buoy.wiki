@@ -35,7 +35,7 @@ Then get in touch with the [Better Angels](About-Better-Angels) (that's us!) and
 
 ## Why did you make a WordPress plug-in?
 
-Because relatively non-technical people with extremely limited financial resources can easily install, use, and deploy WordPress-based software in the real world. Further, most existing small organizations such as domestic violence shelters, legal aid service sites, and other community-run online centers already use WordPress to provide a web presence. And finally, because Web-based technology delivered to users on-demand is harder for an abuser to detect; since the app needs no installation onto a survivor's phone, there is no app for an abuser who is rifling through the installed apps on their phone to find. (See also [Privacy concerns](#privacy-concerns) for more details.)
+Because many less-technical people with extremely limited financial resources can easily install, use, and deploy WordPress-based software in the real world. Further, most existing small organizations such as domestic violence shelters, legal aid service sites, and other community-run online centers already use WordPress to provide a web presence. And finally, because Web-based technology delivered to users on-demand is harder for an abuser to detect; since the app needs no installation onto a survivor's phone, there is no app for an abuser who is rifling through the installed apps on their phone to find. (See also [Privacy concerns](#privacy-concerns) for more details.)
 
 ### Won't scaling be a problem using WordPress?
 
