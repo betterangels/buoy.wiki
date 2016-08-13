@@ -82,12 +82,13 @@ Your development environment is a portable, self-contained WordPress and Buoy in
 Buoy's source code is fully commented using [phpDocumentor](http://phpdoc.org/)-compatible [docblocks](http://phpdoc.org/docs/latest/guides/docblocks.html). To generate the API documentation for Buoy:
 
 1. Log in to your development server with `vagrant ssh`
+1. Install PHP 5.6 and dependent modules if you have not already done so (because [phpDocumentor is incompatible with PHP 7](https://github.com/phpDocumentor/phpDocumentor2/issues/1701), still) with `sudo apt-get install php5.6 php5.6-xml`
 1. Install `phpdoc` if you have not already done so:
  1. Become root with `sudo su -`, then:
  1. `pear channel-discover pear.phpdoc.org`
  1. `pear install phpdoc/phpDocumentor`
 1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/buoy`
-1. Generate the documentation with `phpdoc`
+1. Generate the documentation with `phpdoc` (or `php5.6 /usr/bin/phpdoc` if your default PHP is version 7)
 
 If you set up your environment as described above, developer documentation should now be available to you at http://local.wordpress.dev/wp-content/plugins/buoy/docs/
 
