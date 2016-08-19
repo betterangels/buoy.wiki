@@ -9,7 +9,7 @@ The following screenshot shows an example of a complete Buoy preferences section
 
 ![Screenshot of example user information in a Buoy profile.](https://i.imgur.com/wnV5UXu.png)
 
-# Gender pronoun setting
+# Gender pronoun
 
 You can tell Buoy what gender pronoun to use when speaking about you to your Teammates and other users. If you do not enter a gender pronoun here, a gender-neutral default will be used.
 
