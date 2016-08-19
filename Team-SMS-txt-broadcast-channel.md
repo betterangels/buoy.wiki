@@ -63,5 +63,5 @@ Before you file a [[bug report|Submitting a bug report]] related to this feature
 
 ## I never get txts my team members send
 
-1. Double check that your mobile phone number and carrier information is correct on your profile page.
+1. Double check that your mobile phone number and carrier information is correct on your profile page. ([[How do I set my mobile phone information on my profile?|User profile#phone-number]])
 1. Ensure you are using a mobile phone that has SMS (txt) message service enabled on your telephone provider's plan.
