@@ -29,7 +29,7 @@ In the example above, the Buoy user entered the phone number of their primary em
 
 # Crisis response
 
-By default, creating an account on a Buoy does not let anyone else know that you have joined. This lets you use a "public" Buoy in relative obscurity. Other users will have to know your personal username or email address to add you to their times.
+By default, creating an account on a Buoy does not let anyone else know that you have joined. This lets you use a "public" Buoy in relative obscurity. Other users will have to know your personal username or email address to add you to their Team(s).
 
 However, if you would like to make it easier for other Buoy users to invite you to join their Team(s), make sure the **Crisis response** checkbox is checked. This will advertise your presence to other users, who will then be able to invite you to their teams without having to know your username or your email address ahead of time.
 
