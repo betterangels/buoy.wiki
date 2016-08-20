@@ -1,8 +1,62 @@
 > [[Wiki|Home]] ▸ [[Documentation]] ▸ **User documentation**
 
-# Who this guide is for
+Thank you for making your community stronger by using Buoy!
 
-TK- todo
+> ℹ️ This page provides an **overview and links to detailed information about using Buoy's [[features|feature list]]** and capabilities for end-users. For information about creating and hosting a Buoy instance for other people, please refer to the [[Administrator documentation]] instead.
+
+# What is Buoy?
+
+Buoy is a software-based communication and coordination tool used for improving community responses to distressing situations affecting one or more community members. It is built from the ground up to provide members of community groups with an alternative to State- and corporate-run emergency response infrastructures, such as making a 112 or 911 phone call in Europe or the Sates. It offers a flexible and customizable intake, dispatch, and field support toolkit for coordinating collective action in the event of crises, whether large or small.
+
+Using a smartphone or laptop computer, a community member can assemble one or more crisis support Teams, alert their support Team(s) of where they are and what they need by pressing a single button, and then communicate in real-time with their support Team using text, audio, or video. Importantly, Team members can also coordinate with one another, independent of any communication from the person in crisis.
+
+Rather than requiring organizations to create brand-new infrastructure, such groups can add Buoy as a layer atop their existing websites. So Buoy is not a traditional "app" that users download in the app store, but rather a means of adding crisis response, emergency dispatch, and coordination tools to the repertoire of any organization already providing care-giving support to their membership.
+
+# Who should read this guide
+
+This *Buoy User Guide* is written for community members belonging to a group or organization that uses Buoy. Since Buoy is a tool to aid with *group* coordination, it is of little use to an isolated individual. Many different kinds of organizations can [[make use of Buoy for a number of purposes|Use cases]], from legal aid organizations, independent or citizen journalist groups, activist collectives, and beyond.
+
+You should read this guide if you are a member of one or more such groups who use Buoy.
+
+# What's in this guide?
+
+This guide covers:
+
+1. [Finding a Buoy](#finding-a-buoy)
+1. [Creating a Buoy account](#creating-a-buoy-account)
+1. [Logging in to your Buoy](#logging-in-to-your-buoy)
+1. [Completing your account profile](#completing-your-account-profile)
+1. [Assembling a crisis response Team](#assembling-a-crisis-response-team)
+1. [Sending an alert with Buoy](#sending-an-alert-with-buoy)
+1. [Responding to Buoy alerts](#responding-to-buoy-alerts)
+1. [Coordinating with responders during an incident](#coordinating-with-responders-during-an-incident)
+1. [Using advanced Team features](#usaing-advanced-team-features)
+
+# Finding a Buoy
+
+If you are not already a member of an organization that uses Buoy, you will need to find a Buoy to use. Buoys are just websites with special features provided by the Buoy plug-in. It is not always possible to tell which websites offer Buoy features just by looking at them. In many cases, you will need to be a member of a local community group already before you can use Buoy yourself.
+
+Some groups publicly announce that they use Buoy software, often by posting an update on their website to that effect. Other groups do not, and the only way you will know if they provide Buoy features is by signing up as a member of that organization. The sign up process often differs from one organization to the next, but usually includes providing an email address and registering for an account.
+
+Ask your friends and colleagues to see if any of them belong to community groups using Buoy in their work and whether you can join. As a last resort, check the [[List of Buoy enabled websites]] page to see if any organizations have listed themselves there and will allow you sign up for an account with them.
+
+# Creating a Buoy account
+
+Once you have found a Buoy-enabled website, you will need to register an account with that website before you can make use of Buoy features.
+
+See [[Step 1 in the Buoy Walkthrough for detailed instructions|Buoy Walkthrough#step-1-make-a-new-user-account]] on creating an account.
+
+# Logging in to your Buoy
+
+After creating an account on a Buoy-enabled website, you will need to login with your account to use Buoy features.
+
+See [[Step 1 in the Buoy Walkthrough for detailed instructions|Buoy Walkthrough#step-1-make-a-new-user-account]] on logging in with a Buoy account.
+
+# [[Completing your account profile|User profile]]
+
+Once you have logged into your account, you will be able to personalize Buoy features by setting Buoy preferences to your liking on your profile page. Setting these preferences ensures you have the best experience using Buoy features. Completing your account profile also enables additional Buoy features such as free SMS/txt messages.
+
+See [[User profile]] for detailed information on completing your account profile.
 
 # Installing Buoy to your smartphone
 
