@@ -10,7 +10,9 @@
 1. [Accessing your Crisis Response Teams](#accessing-your-crisis-response-teams)
 1. [My Teams](#my-teams)
 1. [Adding a new Crisis Response Team](#adding-a-new-crisis-response-team)
+1. [Editing a Crisis Response Team](#editing-a-crisis-response-team)
 1. [Team membership](#team-membership)
+1. [Advanced Team features](#advanced-team-features)
 
 # Accessing your Crisis Response Teams
 
@@ -57,8 +59,42 @@ You can change whether a Team is marked as default at any time by editing the Te
 
 # Adding a new Crisis Response Team
 
+Each time you want to make a new Crisis Response Team, you need to access the Add New Team page. The Add New Team page is only accessible after you have already logged in to your account. Once logged in, there are several ways you can access the Add New Team page:
+
+* From New Content menu in the admin bar, tap or click the "Crisis Response Team" menu item: ![Screenshot of accessing "Crisis Response Teams" from the New Content admin bar menu item.](https://i.imgur.com/XoBpcK1.png)
+* From the [My Teams](#my-teams) page, press the "Add New" button: ![Closeup screenshot of "Add New" button on the "My Teams" page.](https://i.imgur.com/k8hbK0J.png)
+* From the Dashboard menu, tap on or hover over the "My Teams" menu item, then tap on or click the "Add New" menu item: ![Screenshot of accessing the "Add New" menu item from the "My Teams" Dashboard menu.](https://i.imgur.com/SXoJHRa.png)
+
+All three of these options leads you to the **Add New Team** page, where you can create a new Crisis Response Team. The following screenshot shows the initial state of the Add New Team screen. In addition to entering a Title and choosing publication options, different boxed areas of this screen enable you to invite (add) new Team members, view or remove existing members, and toggle whether or not this Team will be included in your default Teams list.
+
+![Screenshot of the Add New Team page.](https://i.imgur.com/2MJq5tP.png)
+
+## Enter team name here
+
+The **Enter team name here** text box allows you to type the name or title of your Team.
+
+## Add new member
+
+The **Add new member** box contains a single text field where you can type the username or email address of a person you want to invite to join this Team. If you don't know the username or email address of the person you want to invite, you can tap on or click inside of the field to reveal a drop-down list of options. The options that appear here are other users who have set their [[Buoy crisis response preference|User profile#crisis-response]] to publish their presence. You can still invite people who don't show up in this list to join your Team.
+
+## Current team members
+
+The **Current team members** box shows which users are on this Team, their total number, and their invitation status (either `confirmed` or `pending`). This box also lets you **remove team members** by checking the box next to the usernames you want to remove. Leaving one of these boxes unchecked retains that Team member (making no changes to their status).
+
+## Default Team?
+
+The **Default Team?** box contains a single you can use to toggle whether this Team is included in your default Teams list on the [My Teams](#my-teams) page. Checking this box will make this Team automatically pre-selected when sending an alert. Unchecking this box means that you will need to explicitly address alerts to this Team when you send new alerts.
+
+# Editing a Crisis Response Team
+
 > 🚧 TK-TODO
 
 # Team Membership
 
 > 🚧 TK-TODO
+
+# Advanced Team features
+
+If you have completed your [[User profile]], you will have access to additional Team features. These advanced, optional features are described elsewhere in this guide:
+
+* [[Team SMS/txt broadcast channel]]
