@@ -37,7 +37,7 @@ The **Members** column shows a count of the total number of other users who you 
 
 ## Confirmed Members
 
-The **Confirmed Members** column shows a count of *confirmed* Team members. These are other users who you have invited *and* who have accepted your invitation to join the Team. Only confirmed members can receive alerts that you send, so this among the most pieces of information about a Team.
+The **Confirmed Members** column shows a count of *confirmed* Team members. These are other users who you have invited *and* who have accepted your invitation to join the Team. Only confirmed members can receive alerts that you send, so this is among the most important pieces of information about a Team.
 
 ## Default Team?
 
