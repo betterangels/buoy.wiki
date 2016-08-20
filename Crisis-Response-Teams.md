@@ -5,6 +5,13 @@
 
 **Crisis Response Teams** (or just **Teams**, for short) are where [[alerts]] get sent and define the basic unit of organizing incident response actions. A Team is essentially a list or grouping of other users whom an individual can contact en-masse when they need to. It is a good idea to create different Teams for different purposes, and organize your Teams in a way that makes sense for you.
 
+# Overview
+
+1. [Accessing your Crisis Response Teams](#accessing-your-crisis-response-teams)
+1. [My Teams](#my-teams)
+1. [Adding a new Crisis Response Team](#adding-a-new-crisis-response-team)
+1. [Team membership](#team-membership)
+
 # Accessing your Crisis Response Teams
 
 To access your Teams page, first login to your account if you are not already logged in. (This process may differ slightly from one Buoy-enabled website to another.) Then, do this:
@@ -47,3 +54,11 @@ The **Default Team?** column shows a `Yes` or `No` depending on whether the give
 * If the Team is *not* a default Team (marked with `No`) in this column), then in order for its confirmed members to receive an alert, you must actively select the Team when you send a new alert.
 
 You can change whether a Team is marked as default at any time by editing the Team itself.
+
+# Adding a new Crisis Response Team
+
+> 🚧 TK-TODO
+
+# Team Membership
+
+> 🚧 TK-TODO
