@@ -36,8 +36,9 @@ This guide covers:
 1. [Assembling a crisis response Team](#assembling-a-crisis-response-team)
 1. [Sending an alert with Buoy](#sending-an-alert-with-buoy)
 1. [Responding to Buoy alerts](#responding-to-buoy-alerts)
-1. [Coordinating with responders during an incident](#coordinating-with-responders-during-an-incident)
-1. [Using advanced Team features](#usaing-advanced-team-features)
+1. [Using Buoy during an incident](#using-buoy-during-an-incident)
+1. [Using advanced Team features](#using-advanced-team-features)
+1. [Using Buoy on a smartphone or tablet](#using-buoy-on-a-smartphone-or-tablet)
 
 ## Finding a Buoy
 
@@ -65,13 +66,49 @@ Once you have logged into your account, you will be able to personalize Buoy fea
 
 See [[User profile]] for detailed information on completing your account profile.
 
-# Installing Buoy to your smartphone
+## [[Assembling a crisis response Team]]
+
+After creating an account and completing your profile, you are ready to [[assemble your crisis response Team(s)|Assembling a crisis response team]]. You can create as many Teams as you want, and you can place a given individual on more than one Team. This lets you organize your Teams in whatever way you like. It is a good idea to create different Teams for different purposes. Read [[Tips for creating useful Teams]] for more information about how to organize your Teams.
+
+## [[Sending an alert with Buoy]]
+
+Once you have created your Teams and at least one invitee has joined one of your Teams, you can send an Alert to those Team members. There are several different kinds of alerts you can send. These include:
+
+* [[Immediate alerts|Immediate alert]], for when you have only enough time to press a single button,
+* [[Contextual alerts|Contextual alert]], for when you can type a short description of the situation, and,
+* [[Timed alerts|Timed alert]], for when you want to send an alert sometime in the future as a "safety call" in case something you're planning to do goes badly.
+
+Follow the links above for more information about each kind of alert, or read [[Sending an alert with Buoy]] for a guided tour of each type.
+
+## [[Responding to Buoy alerts]]
+
+If you were invited to join someone else's crisis response Team(s), you may receive an alert from that person when they need your help. Depending on your [[Buoy preferences|User profile#buoy-preferences]], their call for help will be delivered to you in one of several ways, such as an email, via txt message, or some other channel. When you receive an alert, you can choose to ignore it or you can respond to it.
+
+Read [[Responding to Buoy alerts]] for more information about what to do when you receive an alert from a friend.
+
+## [[Using Buoy during an incident|Coordinating an incident response]]
+
+If you choose to respond to an alert, you will be able to communicate with the person in need as well as with other Teammates who responded to their alert by using one or more of Buoy's incident response and coordination tools. These include a [[group chat room|Incident chat room]], a [[map of the incident area|Incident map]], a [[video livestream|Jitsi videoconference#livestream]], and more. Executing a helpful response depends greatly on your ability to quickly assess the situation and communicate effectively with the person in crisis, fellow responders, or both.
+
+Read [[Coordinating an incident response]] for more information about how to respond effectively to alerts you receive.
+
+## Using advanced Team features
+
+Buoy Teams offer additional features beyond merely providing a list of friends and trusted community members for sending alerts to. As a Team owner, you can enable advanced optional features for your Team(s) that you and your teammates can make use of. These features include:
+
+* [[An always-on group SMS/txt broadcast channel|Team SMS/txt broadcast channel]]
+
+## Using Buoy on a smartphone or tablet
+
+> 🚧 TK-TODO
+
+### Installing Buoy to your smartphone
 
 Buoy can be installed as an app on your smartphone, tablet, or other mobile device.
 
 > :bulb: This step is **optional.** Some people may prefer to use Buoy as a website instead of an app. We also recommend that you do not install Buoy as an app on your device if you are in a situation where having Buoy on your phone could be dangerous for you, such as when you are not the only person who has access to your device. In these cases, it is safer to memorize your Buoy's web address and use your device's normal web browser to access Buoy in an on-demand fashion that leaves less evidence of its use.
 
-## Installing Buoy on your iPhone or iPad
+### Installing Buoy on your iPhone or iPad
 
 If you have an Apple iPhone or other iOS (like an iPad), you can install Buoy as an app so it behaves more like other apps on your phone.
 
@@ -81,14 +118,3 @@ Click the image below to watch a video showing how to install Buoy on your iOS d
 
 > :construction: TK-TODO: This video should have a voiceover or something.
 
-## Media sharing
-
-Using Buoy, you can share videos, audio recordings, or images with other crisis responders. This means, with just a few taps, you can now can record a video, audio, or take a picture of an incident and immediately send a copy of that recording to whatever Buoy server you’re using. Even if something bad happens to your phone—maybe a cop confiscates it—a copy of the video you recorded will exist on a different, remote computer for safe-keeping.
-
-Best of all, any file you upload is also immediately shared with other team members who have responded to the incident. This way, responders who arrive on-scene can document the incident, and also provide context in the form of video clips to responders who are still en-route, so they know what they’re getting into.
-
-> :information_source: This feature is similar to how the [ACLU Mobile Justice apps](https://www.aclu.org/feature/aclu-apps-record-police-conduct) work. However, unlike the ACLU Mobile Justice app, any recordings you make with Buoy are immediately available to any responders involved in the incident with which you associated the recording. This means more copies of the recording, which makes it that much harder for authorities to suppress the recording. Additionally, Buoy's peer-review model does not rely on *any* trusted authority, even one as trustworthy as the ACLU.
-
-Here is a screenshot showing that tapping the downwards-pointing arrow next to the “Upload media” button reveals any media attached to the incident that was previously uploaded by responders:
-
-![Screenshot showing example of Buoy's incident media drop-down menu.](https://i.imgur.com/3kbkh3x.png)
