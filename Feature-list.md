@@ -5,6 +5,7 @@ Here you will find a full list of all the features Buoy provides and links to th
 > ⚠️ This list is woefully incomplete. Help improve this page!
 
 * [[Alert]]
+* [[Crisis Response Teams]] ("Teams" for short)
 * [[Fake team members]] (⚠️ not implemented in release versions of Buoy)
 * [[Incident chat room]]
 * [[Incident map]]
