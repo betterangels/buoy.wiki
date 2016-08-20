@@ -99,7 +99,7 @@ If you choose to respond to an alert, you will be able to communicate with the p
 
 Read [[Coordinating an incident response]] for more information about how to respond effectively to alerts you receive.
 
-## Using advanced Team features
+## [[Using advanced Team features|Crisis Response Teams#advanced-team-features]]
 
 Buoy Teams offer additional features beyond merely providing a list of friends and trusted community members for sending alerts to. As a Team owner, you can enable advanced optional features for your Team(s) that you and your teammates can make use of. These features include:
 
