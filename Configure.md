@@ -2,7 +2,7 @@
 
 Buoy has quite a few configuration options that allow you to configure the plugin just the way you like. This can be a little bit overwhelming at first, so this page describes what each option does.
 
-> :information_source: *Buoy configuration options* are only accessible to Buoy Administrators. These options control how Buoy works for everyone using the Buoy, and are distinct from your own *user options*. To learn more about the options you can configure for your own user account, see [[Making your Buoy profile|Profile]].
+> ℹ️ *Buoy configuration options* are only accessible to Buoy Administrators. These options control how Buoy works for everyone using the Buoy, and are distinct from your own *user options*. To learn more about the options you can configure for your own user account, see [[User profile]].
 
 # Configuring Buoy
 
