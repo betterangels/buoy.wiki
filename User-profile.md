@@ -7,9 +7,8 @@ Every Buoy user has a **user profile** that provides a familiar way to update yo
 
 # Accessing your user profile
 
-To access your user profile page where you can update your Buoy preferences, do this:
+To access your user profile page where you can update your Buoy preferences, first login to your account if you are not already logged in. (This process may differ slightly from one Buoy-enabled website to another.) Then, do this:
 
-1. Login to your account if you are not already logged in. (This process may differ slightly from one Buoy-enabled website to another.)
 1. Tap on or hover your mouse cursor over your profile picture in the upper-right corner of the window.
 1. Tap on or click the "Edit My Profile" link that appears.
 
