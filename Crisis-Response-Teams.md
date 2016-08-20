@@ -77,6 +77,8 @@ The **Enter team name here** text box allows you to type the name or title of yo
 
 The **Add new member** box contains a single text field where you can type the username or email address of a person you want to invite to join this Team. If you don't know the username or email address of the person you want to invite, you can tap on or click inside of the field to reveal a drop-down list of options. The options that appear here are other users who have set their [[Buoy crisis response preference|User profile#crisis-response]] to publish their presence. You can still invite people who don't show up in this list to join your Team.
 
+See [[Assembling a crisis response Team]] for detailed instructions on inviting others to join your Team.
+
 ## Current team members
 
 The **Current team members** box shows which users are on this Team, their total number, and their invitation status (either `confirmed` or `pending`). This box also lets you **remove team members** by checking the box next to the usernames you want to remove. Leaving one of these boxes unchecked retains that Team member (making no changes to their status).
