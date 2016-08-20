@@ -8,5 +8,6 @@ Here you will find a full list of all the features Buoy provides and links to th
 * [[Fake team members]] (⚠️ not implemented in release versions of Buoy)
 * [[Incident chat room]]
 * [[Incident map]]
+* [[Incident media sharing|Media sharing]]
 * [[Team SMS/txt broadcast channel]]
 * [[User profile]]
