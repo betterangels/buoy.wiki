@@ -2,7 +2,7 @@
 
 [[Crisis Response Teams]] are essentially lists or groupings of other users whom you can contact en-masse when you need to. You can create different Teams for different purposes, organized in a way that makes sense for you. To send Buoy [[alerts]], you need to have at least one published Team with at least one [[confirmed member|Crisis Response Teams#confirmed-members]] on it, or there will be no one to receive your alert!
 
-This guide walks you through the process of assembling your first crisis response Team. It assumes you have already [[created an account|User documentation#creating-a-buoy-account]], are [[logged in to your account|User documentation#logging-in-to-your-buoy]], and know who you want on your Team.
+**This guide walks you through the process of assembling your first crisis response Team.** It assumes you have already [[created an account|User documentation#creating-a-buoy-account]], are [[logged in to your account|User documentation#logging-in-to-your-buoy]], and know who you want on your Team.
 
 # Overview
 
