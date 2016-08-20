@@ -75,7 +75,7 @@ After creating an account and completing your profile, you are ready to [[assemb
 
 In addition to creating your own Teams, you can also become a member of Teams that others created and invited you to join. Joining a crisis response Team enables you to respond to an alert sent by that Team's owner, but does not let you send your own alerts. To send alerts, you must first [[assemble your own Team|Assembling a crisis response Team]].
 
-Read [[Joining a crisis resposne Team]] for detailed instructions to responding to Team invitations.
+Read [[Joining a crisis response Team]] for detailed instructions to responding to Team invitations.
 
 ## [[Sending an alert with Buoy]]
 
