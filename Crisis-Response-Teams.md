@@ -85,7 +85,7 @@ The **Current team members** box shows which users are on this Team, their total
 
 ## Default Team?
 
-The **Default Team?** box contains a single you can use to toggle whether this Team is included in your default Teams list on the [My Teams](#my-teams) page. Checking this box will make this Team automatically pre-selected when sending an alert. Unchecking this box means that you will need to explicitly address alerts to this Team when you send new alerts.
+The **Default Team?** box contains a single control you can use to toggle whether this Team is included in your default Teams list on the [My Teams](#my-teams) page. Checking this box will make this Team automatically pre-selected when sending an alert. Unchecking this box means that you will need to explicitly address alerts to this Team when you send new alerts.
 
 # Editing a Crisis Response Team
 
