@@ -62,8 +62,6 @@ Before you file a [[bug report|Submitting a bug report]] related to this feature
 1. If you still cannot find the "SMS/txt Messages" box, check to make sure the box is marked visible (checked) under the Screen Options tab, as shown here: ![Screenshot showing the "SMS/txt Messages" screen option selected.](https://i.imgur.com/zLlLeFC.png)
 1. If the SMS/txt Messages box is visible but tells you that "You must set a phone number in your profile to use txt messages," then you should return to your [[User profile]] and enter your phone number and phone company, then return to this screen. ![Screenshot of error reading "You must set a phone number in your profile to use txt messages"](https://i.imgur.com/qdxafcX.png)
 
-If that box 
-
 ## I get an error when I try to configure my Buoy Team's email address
 
 1. Double-check the username and password for your email account.
