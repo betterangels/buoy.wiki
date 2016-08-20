@@ -45,7 +45,7 @@ If you are not already a member of an organization that uses Buoy, you will need
 
 Some groups publicly announce that they use Buoy software, often by posting an update on their website to that effect. Other groups do not, and the only way you will know if they provide Buoy features is by signing up as a member of that organization. The sign up process often differs from one organization to the next, but usually includes providing an email address and registering for an account.
 
-Ask your friends and colleagues to see if any of them belong to community groups using Buoy in their work and whether you can join. As a last resort, check the [[List of Buoy enabled websites]] page to see if any organizations have listed themselves there and will allow you sign up for an account with them.
+Ask your friends and colleagues to see if any of them belong to community groups using Buoy in their work and whether you can join. As a last resort, check the [[List of Buoy enabled websites]] page to see if any organizations have listed themselves there and will allow you to sign up for an account with them.
 
 ## Creating a Buoy account
 
