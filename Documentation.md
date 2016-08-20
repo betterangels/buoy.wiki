@@ -38,10 +38,10 @@ Welcome to the Buoy documentation area of our wiki! These pages are filled with 
         <td>
             Start at the [[Buoy User Guide|User documentation]], or jump to a specific section:
             <ul>
-                <li>[[Creating a Buoy account]]</li>
-                <li>[[Logging in to your Buoy]]</li>
-                <li>[[Setting up your crisis response teams]]</li>
-                <li>[[Sending a Buoy alert]]</li>
+                <li>[[Creating a Buoy account|User documentation#creating-a-buoy-account]]</li>
+                <li>[[Logging in to your Buoy|User-documentation#logging-in-to-your-buoy]]</li>
+                <li>[[Assembling a crisis response Team]]</li>
+                <li>[[Sending an alert with Buoy]]</li>
             </ul>
         </td>
         <td>
