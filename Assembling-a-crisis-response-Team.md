@@ -33,7 +33,7 @@ The next step after choosing a Team is to individually invite the people you tru
 
 This box has only one control labelled **Responder username or email**. This is where you type the username or email address belonging to the first person you want to add to your team. You can enter the email address of someone without a Buoy account; they will be invited both to register an account on the Buoy-enabled website *and* join your Team.
 
-After you've typed your friend's username or email address in this box, press the "Update" button in the *Publish* box, usually placed to the right or above of the "Add new member" box and shown in the screenshot below, to save your Team and send the invitation.
+After you've typed your friend's username or email address in this box, press the "Update" button in the *Publish* box, usually placed to the right or on top of the "Add new member" box and shown in the screenshot below, to save your Team and send the invitation.
 
 ![Screenshot of "Publish" post metabox with "Update" primary button.](https://i.imgur.com/vdMSkfW.png)
 
