@@ -34,6 +34,7 @@ This guide covers:
 1. [Logging in to your Buoy](#logging-in-to-your-buoy)
 1. [Completing your account profile](#completing-your-account-profile)
 1. [Assembling a crisis response Team](#assembling-a-crisis-response-team)
+1. [Joining a crisis response Team](#joining-a-crisis-response-team)
 1. [Sending an alert with Buoy](#sending-an-alert-with-buoy)
 1. [Responding to Buoy alerts](#responding-to-buoy-alerts)
 1. [Using Buoy during an incident](#using-buoy-during-an-incident)
@@ -69,6 +70,12 @@ See [[User profile]] for detailed information on completing your account profile
 ## [[Assembling a crisis response Team]]
 
 After creating an account and completing your profile, you are ready to [[assemble your crisis response Team(s)|Assembling a crisis response team]]. You can create as many Teams as you want, and you can place a given individual on more than one Team. This lets you organize your Teams in whatever way you like. It is a good idea to create different Teams for different purposes. Read [[Tips for creating useful Teams]] for more information about how to organize your Teams.
+
+## [[Joining a crisis response Team]]
+
+In addition to creating your own Teams, you can also become a member of Teams that others created and invited you to join. Joining a crisis response Team enables you to respond to an alert sent by that Team's owner, but does not let you send your own alerts. To send alerts, you must first [[assemble your own Team|Assembling a crisis response Team]].
+
+Read [[Joining a crisis resposne Team]] for detailed instructions to responding to Team invitations.
 
 ## [[Sending an alert with Buoy]]
 
