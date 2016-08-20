@@ -69,7 +69,7 @@ See [[User profile]] for detailed information on completing your account profile
 
 ## [[Assembling a crisis response Team]]
 
-After creating an account and completing your profile, you are ready to [[assemble your crisis response Team(s)|Assembling a crisis response team]]. You can create as many Teams as you want, and you can place a given individual on more than one Team. This lets you organize your Teams in whatever way you like. It is a good idea to create different Teams for different purposes. Read [[Tips for creating useful Teams]] for more information about how to organize your Teams.
+After creating an account and completing your profile, you are ready to [[assemble your crisis response Team(s)|Assembling a crisis response team]]. You can create as many [[Crisis Response Teams]] as you want, and you can place a given individual on more than one Team. This lets you organize your Teams in whatever way you like. It is a good idea to create different Teams for different purposes. Read [[Tips for creating useful Teams]] for more information about how to organize your Teams.
 
 ## [[Joining a crisis response Team]]
 
