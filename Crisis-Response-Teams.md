@@ -87,7 +87,7 @@ The **Current team members** box shows which users are on this Team, their total
 
 The **Default Team?** box contains a single control you can use to toggle whether this Team is included in your default Teams list on the [My Teams](#my-teams) page. Checking this box will make this Team automatically pre-selected when sending an alert. Unchecking this box means that you will need to explicitly address alerts to this Team when you send new alerts.
 
-# Publish
+## Publish
 
 The **Publish** box is where you confirm the changes changes you've made in your Team. It also displays the Team status (typically `Draft` or `Published`), and visibility (typically `Public` or `Private`). You can only actually send alerts to Teams that have been `Published` (not `Draft` Teams).
 
