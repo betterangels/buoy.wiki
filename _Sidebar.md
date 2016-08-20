@@ -12,6 +12,8 @@
 
 ## For [[community members|User documentation]]
 
+* [[Assembling a crisis response Team]]
+
 ## For [[website admins|Administrator documentation]]
 
 * [[Install]]
