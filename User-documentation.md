@@ -77,7 +77,7 @@ Once you have created your Teams and at least one invitee has joined one of your
 
 * [[Immediate alerts|Immediate alert]], for when you have only enough time to press a single button,
 * [[Contextual alerts|Contextual alert]], for when you can type a short description of the situation, and,
-* [[Timed alerts|Timed alert]], for when you want to send an alert sometime in the future as a "safety call" in case something you're planning to do goes badly.
+* [[Timed alerts|Timed alert]], for when you want to schedule an alert to be sent sometime in the future as a "safety call" in case something you're planning to do goes badly.
 
 Follow the links above for more information about each kind of alert, or read [[Sending an alert with Buoy]] for a guided tour of each type.
 
