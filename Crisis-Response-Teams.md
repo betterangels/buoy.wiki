@@ -28,7 +28,7 @@ The "My Teams" page shows all Teams you own, along with some basic information a
 
 ![Screenshot of "My Teams" page after registration.](https://i.imgur.com/ARD7W3K.png)
 
-When you first create your Buoy account, you will have three default Teams created for you, named `Friends`, `Family`, and `Neighbours`. You can use these Teams as-is, edit them to suit your needs, or delete them and create new Teams to replace them with. The following screenshot shows the initial state of the My Teams page, immediately after you first create your Buoy account.
+When you first create your Buoy account, you will have three default Teams created for you, named `Friends`, `Family`, and `Neighbours`. You can use these Teams as-is, edit them to suit your needs, or delete them and create new Teams to replace them with.
 
 ## Title
 
