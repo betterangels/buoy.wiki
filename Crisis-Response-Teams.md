@@ -101,7 +101,33 @@ To make changes to an existing Team, tap on or click the Team's title from the [
 
 # Team Membership
 
-> 🚧 TK-TODO
+The **Team Membership** page shows you the Teams you have been invited to join as well as the Teams whose invitations you accepted. It does not display Teams you own (use the [My Teams](#my-teams) page to see the Teams you created). On this page you can also accept Team invitations and remove yourself from Teams you previously joined.
+
+To access the Team Membership page, tap on or hover over the "My Teams" menu item of the Dashboard menu, then tap on or click the "Team membership" menu item, as shown here:
+
+![Screenshot showing "Team membership" menu item as a fly-out menu.](https://i.imgur.com/AXakURi.png)
+
+This item links to the Team Membership page, shown below:
+
+![Screenshot showing empty "Team membership" page.](https://i.imgur.com/TW5LNQ2.png)
+
+When you are invited to a join a Team, your invitation will be displayed as a row in a table on this page, as shown here:
+
+![Screenshot showing the "Team membership" page with one Team invitation.](https://i.imgur.com/u2mLOdv.png)
+
+After joining a Team, the "Join Team" link is replaced with a "Leave Team" link. Tapping or clicking on "Leave Team" will remove you from the Team.
+
+## Team Name
+
+The **Team Name** column displays the name of the Team you have been invited to join.
+
+## Alerter
+
+The **Alerter** column displays the name of the person whose Team this is. This is the person from whom you will receive alerts addressed to that Team.
+
+## Confirmed
+
+The **Confirmed** column displays `Pending` if you were invited but have not yet joined the Team, or `Confirmed` if you have accepted the invitation and are a confirmed Team member. You will only be receive alerts from Teams marked `Confirmed`.
 
 # Advanced Team features
 
