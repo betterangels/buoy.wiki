@@ -95,7 +95,7 @@ Don't forget to press the `Publish`, `Update`, or `Save` button in this Publish 
 
 # Editing a Crisis Response Team
 
-To make changes to an existing Team, tap on or click the Team's title from the [My Teams](#my-teams) page. This will take you to the **Edit Team**, which functions in the same way as the **Add New Team** page described in [Adding a new Crisis Response Team](#adding-a-new-crisis-response-team).
+To make changes to an existing Team, tap on or click the Team's title from the [My Teams](#my-teams) page. This will take you to the **Edit Team** page, which functions in the same way as the **Add New Team** page described in [Adding a new Crisis Response Team](#adding-a-new-crisis-response-team).
 
 ![Closeup screenshot of the "Edit" link for a Team on the "My Teams" page.](https://i.imgur.com/t5d2XKg.png)
 
