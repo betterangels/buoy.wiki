@@ -127,7 +127,7 @@ The **Alerter** column displays the name of the person whose Team this is. This 
 
 ## Confirmed
 
-The **Confirmed** column displays `Pending` if you were invited but have not yet joined the Team, or `Confirmed` if you have accepted the invitation and are a confirmed Team member. You will only be receive alerts from Teams marked `Confirmed`.
+The **Confirmed** column displays `Pending` if you were invited but have not yet joined the Team, or `Confirmed` if you have accepted the invitation and are a confirmed Team member. You will only receive alerts from Teams marked `Confirmed`.
 
 # Advanced Team features
 
