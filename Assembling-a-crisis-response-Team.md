@@ -45,7 +45,7 @@ You can enter the email address (or username, if you know it) of a second person
 
 # Wait for them to accept your invitation
 
-Adding people to your Team(s) does not immediately address alerts you send to them. Instead, adding Team members sends *invitations*. These invitations must be accepted by the invitees before you are able to actually send them any alerts.
+Adding people to your Team(s) does not immediately address alerts you send to them. Instead, adding Team members sends *invitations to join the Team*. These invitations must be accepted by the invitees before you are able to actually send them any alerts.
 
 Give your friends a few moments to receive their invitations. It shouldn't take longer than four or five minutes for them to receive and accept their invitations. (See [[Joining a crisis response Team]] for detailed instructions on how to accept Team invitations.) Once they have accepted your Team invitation, the **Current team members** box will display a `confirmed` mark next to their name, similar to the screenshot below:
 
