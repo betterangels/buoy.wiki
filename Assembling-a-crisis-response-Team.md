@@ -30,4 +30,4 @@ With your Team assembled, you may want to follow up by:
 * Creating another Team. Simply follow this guide again, but choose a different Team in [Step 1](#choose-a-team-to-assemble).
 * Helping your friend(s) create their own Teams! :)
 * [[Joining a crisis response Team]] that your friends make, so they can send alerts to you.
-* Explore [[advanced Team features|Crisis Response Teams#Advanced Team features]].
+* Explore [[advanced Team features|Crisis Response Teams#advanced-team-features]].
