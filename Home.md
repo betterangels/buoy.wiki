@@ -38,14 +38,14 @@ We also welcome [donations](https://www.generosity.com/community-fundraising/buo
  * Use the collective's PGP key: `6121 4D68 E0E3 54AA DE65  3B15 6FAE 063A 2F94 2A02`
  * Verifiable at https://betterangels.github.io/ at the bottom of the page.
 
-Visit the [Better Angels wiki](https://github.com/betterangels/better-angels/wiki/) to learn more about the developers' other projects.
+Visit the [Better Angels wiki](https://github.com/betterangels/better-angels/wiki/) to learn more about our other projects.
 
 # Using Buoy 
 
-Every person who uses Buoy helps to make it better. Want to get involved? 
+Every person who uses Buoy helps to make it better. Want to get involved?
 
 * Read the [[USER MANUAL|Documentation]].
 * Learn how to [[INSTALL & CONFIGURE|Administrator documentation]] Buoy for your community.
 * Get or give [TECHNICAL SUPPORT](https://wordpress.org/support/plugin/buoy/) from or to other users.
 
-You can also take a peek at the [recent attention Buoy is getting in the media](http://buoy.maymay.net/press/#media) here.
+You can also take a peek at the [attention Buoy is getting in the media](http://buoy.maymay.net/press/#media).
