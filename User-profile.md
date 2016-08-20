@@ -48,4 +48,4 @@ However, if you would like to make it easier for other Buoy users to invite you 
 
 # Saving your profile
 
-When you have finished making changes to any parts of your user profile or Buoy preferences, press the **Update profile** button at the bottom of the page to save your changes.
+When you have finished making changes to any parts of your user profile or Buoy preferences, press the **Update Profile** button at the bottom of the page to save your changes.
