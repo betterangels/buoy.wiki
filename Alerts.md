@@ -90,7 +90,13 @@ Each pending Timed Alert you schedule will be listed in the [Active Alerts](#act
 
 # Active Alerts
 
-> 🚧 TK-TODO
+> 🚧 TK-TODO: Finish documenting the Active Alerts menu's features.
+
+The **Active Alerts** menu shows a list of all alerts you're currently involved in. It groups:
+
+* Alerts you sent
+* Alerts you responded to
+* Alerts you scheduled
 
 # Troubleshooting
 
