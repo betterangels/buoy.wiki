@@ -10,9 +10,10 @@
 1. [Accessing the Activate Alert screen](#accessing-the-activate-alert-screen)
 1. [Activate Alert](#activate-alert)
 1. [Types of Alerts](#types-of-alerts)
- * [Immediate Alerts](#immediate-alerts)
- * [Contextual Alerts](#contextual-alerts)
- * [Timed Alerts](#timed-alerts)
+  * [Immediate Alerts](#immediate-alerts)
+  * [Contextual Alerts](#contextual-alerts)
+  * [Timed Alerts](#timed-alerts)
+    * [Canceling a Timed Alert](#canceling-a-timed-alert)
 1. [Active Alerts](#active-alerts)
 1. [Troubleshooting](#troubleshooting)
 
@@ -63,7 +64,7 @@ Use this button when you're facing a situation in which you only have enough tim
 
 A "contextual alert" gives you an opportunity to send a customized message to whatever Team(s) you choose. It is slower to activate than an [immediate alerts](#immediate-alerts) because it requires pressing at least two buttons instead of just one, but gives you an opportunity to contextualize your crisis so responders can better assist you.
 
-The **Contextual alert** button has an icon of a chat bubble on it, and is positioned near the top-right of the screen. Tapping on or clicking this button will display the **Message to my team** dialogue box, which asks you for a custom alert message and allows you to select which Team or Teams you want the alert sent to:
+The **Contextual alert** button has an icon of a chat bubble on it, and is positioned near the top-right of the Activate Alert screen. Tapping on or clicking this button will display the **Message to my team** dialogue box, which asks you for a custom alert message and allows you to select which Team or Teams you want the alert sent to:
 
 ![Closeup screenshot of the "Message to my team" dialogue box.](https://i.imgur.com/KQoIjCG.png)
 
@@ -71,9 +72,21 @@ Once you have typed your alert message and chosen which Teams you want to send t
 
 ## Timed Alerts
 
-A "timed alert" is similar to [Contextual Alerts](#contextual-alerts) but lets you schedule the alert to be delivered at a specific time in the future.
+> ℹ️ Some Buoys do not support Timed Alerts. If you do not see the Timed Alert button on the [Activate Alert](#activate-alert) screen, your Buoy may not support scheduling alerts. Consider asking the website administrator to explore [[what's required to enable Timed Alerts|Configure#scheduled-alerts-safe-calls]].
 
-> 🚧 TK-TODO
+A "timed alert" lets you schedule the alert to be sent at a specific time in the future. The Timed Alert button has an icon of a clock on it and is positioned near the top-left of the Activate Alert screen. Tapping on or clicking this button will display the **Schedule a timed alert** dialogue box, which asks you to enter details for the timed alert.
+
+Like [Contextual Alerts](#contextual-alerts), you can choose a custom alert message and one or more Teams to send the Alert to. To schedule a timed alert, you must also enter a date and time. You can either type the date, or tap into the **Send alert at** field to choose a date and time from a date picker, as shown below:
+
+![Closeup screenshot of the "Schedule a timed alert" dialogue box.](https://i.imgur.com/ASEjydK.png)
+
+Once you choose a time to send the alert, the message to send, and the Teams to send the alert to, press the **Schedule alert** button to create the Timed Alert. After it's scheduled, you can return to Buoy to [cancel the timed alert](#canceling-a-timed-alert) any time before the alert is scheduled to be sent. Use the timed alert button when you want to call your crisis support Teams for help in the event that you are unable to cancel the alert, such as when you're planning on crossing a border, going out on a date, or feel the need to have a safe call in case something goes wrong.
+
+### Canceling a Timed Alert
+
+Each pending Timed Alert you schedule will be listed in the [Active Alerts](#active-alerts) menu. To cancel a Timed Alert you previously scheduled, tap on or click the "Cancel scheduled alert for *DATE*" menu item. "*DATE*" will be the date and time for which the timed alert is scheduled.
+
+![Closeup screenshot of the Active Alerts admin bar menu item showing one Timed Alert scheduled.](https://i.imgur.com/XAbFKwn.png)
 
 # Active Alerts
 
