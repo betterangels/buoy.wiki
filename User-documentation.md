@@ -7,8 +7,7 @@ Thank you for making your community stronger by using Buoy!
 Overview:
 
 1. [What is Buoy?](#what-is-buoy)
-1. [Who should read this guide](#who-should-read-this-guide)
-1. [What's in this guide?](#whats-in-this-guide)
+1. [Who should read this guide?](#who-should-read-this-guide)
 1. [Finding a Buoy](#finding-a-buoy)
 1. [Creating a Buoy account](#creating-a-buoy-account)
 1. [Logging in to your Buoy](#logging-in-to-your-buoy)
