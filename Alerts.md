@@ -3,7 +3,7 @@
 * Released in version: 0.1
 * Also called: "Buoy Alerts"
 
-**Alerts** are calls for help you send to one or more of your [[Crisis Response Teams]]. Alerts are delivered to the [[confirmed members|Crisis Response Teams#confirmed-members]] of your support Team(s) through email, SMS/txt message, and/or other channels as defined by the recipients according to their [[Buoy preferences|User profile#buoy-preferences]]. When recipients respond to your Alert, you will be able to communicate with them, along with any other responders, directly using text, audio, and/or video.
+**Alerts** are calls for help you send to one or more of your [[Crisis Response Teams]]. Alerts are delivered to the [[confirmed members|Crisis Response Teams#confirmed-members]] of your support Team(s) through email, SMS/txt message, and/or other channels as defined by the recipients according to their [[Buoy preferences|User profile#buoy-preferences]]. When Team member responds to your Alert, you will be able to communicate with them and any other responders directly using text, audio, and/or video.
 
 # Overview
 
