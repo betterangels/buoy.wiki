@@ -13,6 +13,7 @@
 ## For [[community members|User documentation]]
 
 * [[Assembling a crisis response Team]]
+* [[Sending an alert with Buoy]]
 
 ## For [[website admins|Administrator documentation]]
 
