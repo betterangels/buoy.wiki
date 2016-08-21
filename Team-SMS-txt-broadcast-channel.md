@@ -47,6 +47,8 @@ On the "Edit Team" screen, scroll down to the "SMS/txt messages" box:
 
 Provide the IMAP settings given to you by your email provider.
 
+# Enable the SMS channel for your Team
+
 The **Enable team SMS/txt chat** option enables and disables the broadcast channel. When the box is checked, the broadcast channel is open and txts will be relayed to every confirm Team member.
 
 When finished, find the Publish box and click the Update, Save, or Publish button:
