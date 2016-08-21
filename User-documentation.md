@@ -66,17 +66,17 @@ After creating an account and completing your profile, you are ready to [[assemb
 
 # [[Joining a crisis response Team]]
 
-In addition to creating your own Teams, you can also become a member of Teams that others created and invited you to join. Joining a crisis response Team enables you to respond to an alert sent by that Team's owner, but does not let you send your own alerts. To send alerts, you must first [[assemble your own Team|Assembling a crisis response Team]].
+In addition to creating your own Teams, you can also become a member of Teams that others created and invited you to join. Joining a crisis response Team enables you to respond to an alert sent by that Team's owner, but does not let you send your own [[alerts]]. To send alerts, you must first [[assemble your own Team|Assembling a crisis response Team]].
 
 Read [[Joining a crisis response Team]] for detailed instructions to responding to Team invitations.
 
 # [[Sending an alert with Buoy]]
 
-Once you have created your Teams and at least one invitee has joined one of your Teams, you can send an Alert to those Team members. There are several different kinds of alerts you can send. These include:
+Once you have created your Teams and at least one invitee has joined one of your Teams, you can send [[Alerts]] to those Team members. There are several different kinds of alerts you can send. These include:
 
-* [[Immediate alerts|Immediate alert]], for when you have only enough time to press a single button,
-* [[Contextual alerts|Contextual alert]], for when you can type a short description of the situation, and,
-* [[Timed alerts|Timed alert]], for when you want to schedule an alert to be sent sometime in the future as a "safety call" in case something you're planning to do goes badly.
+* [[Immediate alerts|Alerts#immediate-alerts]], for when you have only enough time to press a single button,
+* [[Contextual alerts|Alerts#contextual-alerts]], for when you can type a short description of the situation, and,
+* [[Timed alerts|Alerts#timed-alerts]], for when you want to schedule an alert to be sent sometime in the future as a "safety call" in case something you're planning to do goes badly.
 
 Follow the links above for more information about each kind of alert, or read [[Sending an alert with Buoy]] for a guided tour of each type.
 
