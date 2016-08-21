@@ -7,7 +7,7 @@
 
 # Overview
 
-1. [Accessing the Activate Alert screen]
+1. [Accessing the Activate Alert screen](#accessing-the-activate-alert-screen)
 1. [Types of Alerts](#types-of-alerts)
  * [Immediate Alerts](#immediate-alerts)
  * [Contextual Alerts](#contextual-alerts)
