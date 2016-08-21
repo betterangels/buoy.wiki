@@ -3,7 +3,7 @@
 * Released in version: 0.1
 * Also called: "Teams"
 
-**Crisis Response Teams** (or just **Teams**, for short) are where [[alerts]] get sent and define the basic unit of organizing incident response actions. A Team is essentially a list or grouping of other users whom an individual can contact en-masse when they need to. It is a good idea to create different Teams for different purposes, and organize your Teams in a way that makes sense for you.
+**Crisis Response Teams** (or just **Teams**, for short) are where [[Alerts]] get sent and define the basic unit of organizing incident response actions. A Team is essentially a list or grouping of other users whom an individual can contact en-masse when they need to. It is a good idea to create different Teams for different purposes, and organize your Teams in a way that makes sense for you.
 
 # Overview
 
@@ -53,7 +53,7 @@ The **Confirmed Members** column shows a count of *confirmed* Team members. Thes
 The **Default Team?** column shows a `Yes` or `No` depending on whether the given Team is pre-selected to receive alerts you send.
 
 * If a team *is* a default Team (marked with `Yes` in this column), then the confirmed members of that Team will receive alerts unless you explicitly deselect the Team(s) they're on when sending an alert.
-* If the Team is *not* a default Team (marked with `No` in this column), then in order for its confirmed members to receive an alert, you must actively select the Team when you send a new alert.
+* If the Team is *not* a default Team (marked with `No` in this column), then in order for its confirmed members to receive an alert, you must send a [[contextual alert|Alerts#contextual-alerts]] and make sure this Team is selected.
 
 You can change whether a Team is marked as default at any time by editing the Team itself.
 
