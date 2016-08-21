@@ -5,6 +5,15 @@
 
 Every Buoy user has a **user profile** that provides a familiar way to update your account options, such as updating your email address, password, profile picture (avatar) and so on. In addition to these standard settings provided by WordPress core, your user profile page is also where you update your **Buoy preferences**. All of these settings are optional (so you can safely ignore them), but some Buoy features like [[free group txt messages|Team SMS/txt broadcast channel]] will not work if you have not entered correct or complete information in your profile.
 
+1. [Accessing your user profile](#accessing-your-user-profile)
+1. [Buoy preferences](#buoy-preferences)
+ * [Gender pronoun](#gender-pronoun)
+ * [Phone number](#phone-number)
+ * [Phone company](#phone-company)
+ * [Crisis message](#crisis-message)
+ * [Crisis response](#crisis-response)
+1. [Saving your profile](#saving-your-profile)
+
 # Accessing your user profile
 
 To access your user profile page where you can update your Buoy preferences, first login to your account if you are not already logged in. (This process may differ slightly from one Buoy-enabled website to another.) Then, do this:
