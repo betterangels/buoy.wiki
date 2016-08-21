@@ -17,6 +17,7 @@ As a Team owner, can use your Buoy Team(s) to send and receive txt messages to t
   1. [Enable IMAP support for your newly-created email account](#enable-imap-support-for-your-newly-created-email-account), if it is not already enabled.
 1. [Configure an existing Buoy Team with the dedicated email account](#configure-an-existing-buoy-team-with-the-dedicated-email-account)
 1. [Enable the SMS channel for your Team](#enable-the-sms-channel-for-your-team)
+1. [Troubleshooting](#troubleshooting)
 
 # Create a dedicated Team email address
 
