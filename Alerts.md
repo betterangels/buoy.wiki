@@ -62,7 +62,7 @@ Use this button when you're facing a situation in which you only have enough tim
 
 ## Contextual Alerts
 
-A "contextual alert" gives you an opportunity to send a customized message to whatever Team(s) you choose. It is slower to activate than an [immediate alerts](#immediate-alerts) because it requires pressing at least two buttons instead of just one, but gives you an opportunity to contextualize your crisis so responders can better assist you.
+A "contextual alert" gives you an opportunity to send a customized message to whatever Team(s) you choose. It is slower to activate than [immediate alerts](#immediate-alerts) because it requires pressing at least two buttons instead of just one, but gives you an opportunity to contextualize your crisis so responders can better assist you.
 
 The **Contextual alert** button has an icon of a chat bubble on it, and is positioned near the top-right of the Activate Alert screen. Tapping on or clicking this button will display the **Message to my team** dialogue box, which asks you for a custom alert message and allows you to select which Team or Teams you want the alert sent to:
 
@@ -74,7 +74,7 @@ Once you have typed your alert message and chosen which Teams you want to send t
 
 > ℹ️ Some Buoys do not support Timed Alerts. If you do not see the Timed Alert button on the [Activate Alert](#activate-alert) screen, your Buoy may not support scheduling alerts. Consider asking the website administrator to explore [[what's required to enable Timed Alerts|Configure#scheduled-alerts-safe-calls]].
 
-A "timed alert" lets you schedule the alert to be sent at a specific time in the future. The Timed Alert button has an icon of a clock on it and is positioned near the top-left of the Activate Alert screen. Tapping on or clicking this button will display the **Schedule a timed alert** dialogue box, which asks you to enter details for the timed alert.
+A "timed alert" lets you schedule the alert to be sent at a specific time in the future. The **Timed Alert** button has an icon of a clock on it and is positioned near the top-left of the Activate Alert screen. Tapping on or clicking this button will display the **Schedule a timed alert** dialogue box, which asks you to enter details for the timed alert.
 
 Like [Contextual Alerts](#contextual-alerts), you can choose a custom alert message and one or more Teams to send the Alert to. To schedule a timed alert, you must also enter a date and time. You can either type the date, or tap into the **Send alert at** field to choose a date and time from a date picker, as shown below:
 
