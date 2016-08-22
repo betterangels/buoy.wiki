@@ -8,7 +8,6 @@ As a [[confirmed Team member|Crisis Response Teams#confirmed-members]], you may 
   * [Receiving an alert by email](#receiving-an-alert-by-email)
   * [Receiving an alert by SMS/txt message](#receiving-an-alert-by-sms-txt-message)
 1. [Reviewing an alert](#reviewing-an-alert)
-1. [Responding to an alert](#responding-to-an-alert)
 1. [Next steps](#next-steps)
 
 # Receiving an alert
