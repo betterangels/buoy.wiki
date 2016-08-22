@@ -11,6 +11,7 @@ The **Buoy glossary** defines terms used in the Buoy issue tracker, Buoy Wiki an
   1. [C](#c)
   1. [I](#i)
   1. [N](#n)
+  1. [R](#r)
 
 # Contextually
 
@@ -78,3 +79,9 @@ The "incident link" is the link present in an [alert notification](#alert-notifi
 ### Notified user
 
 In the context of an alert, a "notified user" is a Buoy user who is sent a notification of some kind (email, txt, Web push, etc.) of an alert but has not yet acted upon the notification they received.
+
+## `R`
+
+### Responder
+
+In the context of an alert, a "responder" is a Buoy user who both received the alert and clicked the "Respond" button after having received said alert.
