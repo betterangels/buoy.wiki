@@ -19,10 +19,11 @@ Regardless of how you receive alerts, the alert itself will contain:
 
 * the display name of the person who sent the alert ("[[alerter|Glossary#alerter]]"),
 * the [[Buoy instance|Glossary#buoy-instance]] used,
-* the [[incident link|Glossary#incident-link]], and
-* the [[crisis message|Glossary#crisis-message]] (also called an "[[alert message|Glossary#alert-message]]").
+* the [[incident link|Glossary#incident-link]],
+* the alerter's [[crisis message|Glossary#crisis-message]] (also called an "[[alert message|Glossary#alert-message]]"), and
+* any additional metadata provided by the notification channel, such as when the alert was sent.
 
-See below for example screenshots of what receiving an alert might look like. Keep in mind that your own device may present Buoy alerts differently.
+In almost all cases, to actually respond to an alert you must tap or click the incident link. See below for example screenshots of what receiving an alert might look like. Keep in mind that your own device may present Buoy alerts differently.
 
 ## Receiving an alert by email
 
@@ -36,8 +37,20 @@ The following screenshot annotates an example of a Buoy alert received via SMS/t
 
 ![Annotated screenshot of a Buoy alert received by the Signal app on an Android smartphone.](https://i.imgur.com/6VWfcJU.png)
 
+Tap the incident link to begin responding to the alert.
+
 # Reviewing an alert
 
-# Responding to an alert
+Tapping on or clicking the alert notification's incident link will open the alert review screen.
+
+> 💡 When you click an incident link, an invisible and automatic authentication process takes place before you are allowed to access the Review Alert screen. If this process fails for any reason, you may be asked to enter your Buoy account's login credentials to continue.
+
+On the alert's review screen, you will be shown an interactive map of the incident area. The map pin displays the GPS coordinates of the alerter's location when they activated the alert. Your position is shown as your avatar.
+
+![Annotated screenshot of the "Review Alert" screen showing a nearby alert signal.](https://i.imgur.com/kzzkDCz.png)
+
+If you choose to take action, tap or click the **Respond** button to become an alert [[responder|Glossary#responder]].
 
 # Next steps
+
+Having responded to an alert, you will be presented with Buoy's field support toolkit. Read [[Using Buoy during an incident]] to learn more about how to use Buoy to help resolve incidents.
