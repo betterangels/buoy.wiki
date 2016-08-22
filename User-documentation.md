@@ -82,7 +82,7 @@ Follow the links above for more information about each kind of alert.
 
 # [[Responding to Buoy alerts]]
 
-If you were invited to join someone else's crisis response Team(s), you may receive an alert from that person when they need your help. Depending on your [[Buoy preferences|User profile#buoy-preferences]], their call for help will be delivered to you in one of several ways, such as an email, via txt message, or some other channel. When you receive an alert, you can choose to ignore it or you can respond to it.
+If you [[joined someone else's crisis response Team(s)|Joining a crisis response Team]], you may receive an alert from that person when they need your help. Depending on your [[Buoy preferences|User profile#buoy-preferences]], their call for help will be delivered to you in one of several ways, such as an email, via txt message, or some other channel. When you receive an alert, you can choose to ignore it or you can respond to it.
 
 Read [[Responding to Buoy alerts]] for more information about what to do when you receive an alert from a friend.
 
