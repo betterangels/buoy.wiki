@@ -16,14 +16,14 @@ When you need help, you can use Buoy to send [[Alerts]] to the confirmed members
 Before you send any alerts to your support Teams, you should:
 
 * Have a conversation with the people in your support network about what you might need when you call for help so that they know how to help support and calm you in an emergency.
-* Bookmark the [[Activate Alert|Alerts#activate-alert]] screen on your laptop or smartphone home screen so that you can access it in one tap, if you have one.
+* Bookmark the [[Activate Alert|Alerts#activate-alert]] screen on your laptop or smartphone home screen so that you can access it in one tap, if you have one. (Read [[Using Buoy on a smartphone or tablet]] to learn more about installing Buoy on a mobile device.)
 * Make a mental note of nearby locations offering you access to the Internet with a Web browser, so that you can use Buoy even if you do not have your personal smartphone or laptop with you.
 * Spend some time practicing responding to simulated crisis scenarios with your support Team(s), so that you develop better reflexes and poise in the event of a real emergency.
 * Practice using Buoy itself in non-emergency situations with your friends and fellow Teammates.
 
 # Launch Buoy
 
-You can use Buoy from any Internet-connected device, even public terminals or other people's smartphones. If you carry your own device with you, you can of course simply tap the Buoy icon on your smartphone or tablet's Home screen to launch Buoy and immediately access the [[Activate Alert|Alerts#activate-alert]] screen. (Read [[Using Buoy on a smartphone or tablet]] to learn more about installing Buoy on a mobile device.) However, you can also use Buoy from an Internet kiosk, public library computer, or any other device equipped with a standard Web browser and Internet connection. In those cases, "launching Buoy" means [[logging in to your Buoy account|User documentation#logging-in-to-your-buoy]].
+You can use Buoy from any Internet-connected device, even public terminals or other people's smartphones. If you carry your own device with you, you can of course simply tap the Buoy icon on your smartphone or tablet's Home screen to launch Buoy and immediately access the [[Activate Alert|Alerts#activate-alert]] screen. However, you can also use Buoy from an Internet kiosk, public library computer, or any other device equipped with a standard Web browser and Internet connection. In those cases, "launching Buoy" means [[logging in to your Buoy account|User documentation#logging-in-to-your-buoy]].
 
 # Activate the alert
 
