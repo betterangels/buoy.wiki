@@ -22,7 +22,7 @@ Overview:
 
 # What is Buoy?
 
-Buoy is a software-based communication and coordination tool used for improving community responses to distressing situations affecting one or more community members. It is built from the ground up to provide members of community groups with [[an alternative to State- and corporate-run emergency response infrastructures|Buoy as an alternative to police and EMS]], such as making a 112 or 911 phone call in Europe or the Sates. It offers a flexible and customizable intake, dispatch, and field support toolkit for coordinating collective action in the event of crises, whether large or small.
+Buoy is a software-based communication and coordination tool used for improving community responses to distressing situations affecting one or more community members. It is built from the ground up to provide members of community groups with [[an alternative to State- and corporate-run emergency response infrastructures|Buoy as an alternative to police and EMS]], such as making a 112 or 911 phone call in Europe or the States. It offers a flexible and customizable intake, dispatch, and field support toolkit for coordinating collective action in the event of crises, whether large or small.
 
 Using a smartphone or laptop computer, a community member can assemble one or more crisis support [[Teams|Crisis Response Teams]], alert their support Team(s) of where they are and what they need by [[pressing a single button|Alerts#immediate-alerts]], and then communicate in real-time with their support Team using text, audio, or video. Importantly, Team members can also coordinate with one another, independent of any communication from the person in crisis.
 
