@@ -9,6 +9,8 @@ The **Buoy glossary** defines terms used in the Buoy issue tracker, Buoy Wiki an
   1. [A](#a)
   1. [B](#b)
   1. [C](#c)
+  1. [I](#i)
+  1. [N](#n)
 
 # Contextually
 
