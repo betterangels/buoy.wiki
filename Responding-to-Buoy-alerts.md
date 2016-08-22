@@ -1,6 +1,6 @@
 > [[Wiki|Home]] ▸ [[Documentation]] ▸ [[User documentation]] ▸ **Responding to Buoy alerts**
 
-As a [[confirmed Team member|Crisis Response Teams#confirmed-members]], you may receive [[Alerts]] when one of your friends needs your help. **This guide walks you through the process of responding to an alert you've receive.** It assumes you have already [[created an account|User documentation#creating-a-buoy-account]] and [[joined someone else's crisis response Team|Joining a crisis response Team]].
+As a [[confirmed Team member|Crisis Response Teams#confirmed-members]], you may receive [[Alerts]] when one of your friends needs your help. **This guide walks you through the process of responding to an alert you've received.** It assumes you have already [[created an account|User documentation#creating-a-buoy-account]] and [[joined someone else's crisis response Team|Joining a crisis response Team]].
 
 # Overview
 
@@ -13,7 +13,7 @@ As a [[confirmed Team member|Crisis Response Teams#confirmed-members]], you may 
 
 # Receiving an alert
 
-Depending on your [[Buoy preferences|User profile#buoy-preferences]], you might receive Buoy alerts in a number of ways. The most common ways to get alerts from Buoy are through email and SMS/txt message notifications. These will arrive through your normal email or txt messaging clients, so it's a good idea to configure your clients to highlight Buoy alerts you receive differently than regular email or txt messages, such as by choosing special, recognizable ringtones. (Read [[Customizing Buoy alert notifications]] for more information on configuring your client apps.)
+Depending on your [[Buoy preferences|User profile#buoy-preferences]], you might receive Buoy alerts in a number of ways. The most common ways to get alerts from Buoy are through email and SMS/txt message notifications. These will arrive through your normal email or txt messaging clients, so it's a good idea to configure your clients to highlight Buoy alerts differently than regular email or txt messages, such as by choosing special ringtones. (Read [[Customizing Buoy alert notifications]] for more information on configuring your client apps.)
 
 Regardless of how you receive alerts, the alert itself will contain:
 
