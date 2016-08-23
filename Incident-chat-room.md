@@ -5,7 +5,7 @@
 
 For every [[Alert|Alerts]] sent, an **incident chat room** is created and associated with that alert. Only that alert's [[responders|Glossary#responder]] will be able to participate. The incident chat provides a private, real-time text communication channel for the [[alerter|Glossary#alerter]] and the incident's responders. Essentially, the incident chat room is a group chat channel for the people involved in or responding to the alert.
 
-By default, the incident chat room uses Buoy's built-in chat system. However, Buoy administrators can replace the built-in chat system with an alternative chat system. This page documents the built-in incident chat room functionality. See [[Configure#chat-system-options]] for a list of alternative options.
+By default, the incident chat room uses Buoy's built-in chat system. However, Buoy administrators can replace the built-in chat system with an alternative chat system. **This page documents the built-in incident chat room functionality.** See [[Configure#chat-system-options]] for a list of alternative options.
 
 # Overview
 
