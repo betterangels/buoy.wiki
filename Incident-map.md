@@ -52,7 +52,7 @@ The **alert location icon** is an unmoving pin on the [map area](#map-area) repr
 
 ![Closeup screenshot of a responder icon with info bubble open.](https://i.imgur.com/nZ2MWs1.png)
 
-The incident map area shows the locations of all responders as icons on the map. The icon for a given responder is a scaled-down version of the profile picture they uploaded in their [[user profile]]. To get more information about a given responder, tap or click their icon on the map to open their **responder info bubble**.
+The incident map area shows the locations of all responders as icons on the map. The icon for a given responder is a scaled-down version of the avatar they uploaded in their [[user profile]]. To get more information about a given responder, tap or click their icon on the map to open their **responder info bubble**.
 
 ### Responder name
 
