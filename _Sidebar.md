@@ -14,6 +14,7 @@
 
 * [[Assembling a crisis response Team]]
 * [[Sending an alert with Buoy]]
+* [[Using Buoy during an incident]]
 
 ## For [[website admins|Administrator documentation]]
 
