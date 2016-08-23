@@ -10,5 +10,6 @@ Here you will find a full list of all the features Buoy provides and links to th
 * [[Incident chat room]]
 * [[Incident map]]
 * [[Incident media sharing|Media sharing]]
+* [[Incident toolbar]]
 * [[Team SMS/txt broadcast channel]]
 * [[User profile]]
