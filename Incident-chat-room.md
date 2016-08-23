@@ -11,6 +11,9 @@ By default, the incident chat room uses Buoy's built-in chat system. However, Bu
 
 1. [Accessing the incident chat room](#accessing-the-incident-chat-room)
 1. [Built-in Incident chat room interface](#built-in-incident-chat-room-interface)
+  * [Chat area](#chat-area)
+  * [Chat message entry fields](#chat-message-entry-fields)
+  * [Crisis message](#crisis-message)
 1. [Sending a chat message](#sending-a-chat-message)
 1. [Built-in incident chat room features](#built-in-incident-chat-room-features)
 1. [Troubleshooting](#troubleshooting)
