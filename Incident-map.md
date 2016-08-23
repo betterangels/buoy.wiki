@@ -1,7 +1,9 @@
-> [[Wiki|Home]] ▸ [[Documentation]] ▸ [[User Documentation]] ▸ **Incident chat room**
+> [[Wiki|Home]] ▸ [[Documentation]] ▸ [[User Documentation]] ▸ **Incident map**
 
 * Released in version: 0.1
 * Also called: "Real-time map"
+
+After [[sending an alert with Buoy]] or [[responding to Buoy alerts]], you will be able to use Buoy's **incident map** to help [[coordinate an incident response|Coordinating an incident response]]. **This page documents the features and capabilities of the Buoy incident map.**
 
 # Overview
 
@@ -12,9 +14,15 @@
 
 # Accessing the incident map
 
-To view the incident map, press the **Map** button on the [[incident toolbar]].
+![Closeup screenshot of the "Map" button on the incident toolbar.](https://i.imgur.com/NL2NZuN.png)
+
+To show the incident map, press the **Map** button on the [[incident toolbar]]. To hide the incident map, press the **Map** button again.
 
 # Incident map interface
+
+The following screenshot annotates the interface of the incident toolbar's map buttons and map area:
+
+![Annotated screenshot of the incident map interface.](https://i.imgur.com/MUJbXxc.png)
 
 ## Map area
 
@@ -36,6 +44,10 @@ To zoom the map area, tap or click on one of the zoom buttons, or pinch the map 
 
 ## Alert location icon
 
+The **alert location icon** is an unmoving pin on the [map area](#map-area) representing the GPS coordinates of the alerter's location at the time they sent an [[alert]].
+
+> ℹ️ If Buoy could not determine an alerter's location when they create an alert, such as if the alert is a [[timed alert|Alerts#timed-alerts]], there will not be an alert location icon on the map.
+
 ## Responder icons
 
 ![Closeup screenshot of a responder icon with info bubble open.](https://i.imgur.com/nZ2MWs1.png)
@@ -52,7 +64,7 @@ To ask for directions to a given location, such as a responder's location or the
 
 ### One-click calling
 
-If Buoy knows the [[phone number|User profile#phone-number]] for a given responder, you can tap or click the **Call** link in their responder info bubble to make a standard telephone call to that responder using your device's default dialer. On a smartphone, this is usually the phone's calling app. On a laptop, this is usually [Skype](https://www.skype.com/), [Google Voice](https://www.google.com/voice), or whatever VoIP application you have installed.
+If Buoy knows the [[phone number|User profile#phone-number]] for a given responder, you can tap or click the **Call** link in their responder info bubble to make a standard telephone call to that responder using your device's default dialer. On a smartphone, this is usually the phone's calling app. On a laptop, this is usually [Skype](https://www.skype.com/), [Google Voice](https://www.google.com/voice), or whatever [VoIP](https://en.wikipedia.org/wiki/Voice_over_IP) application you have installed.
 
 # Incident map menu
 
