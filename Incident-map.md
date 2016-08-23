@@ -9,7 +9,18 @@ After [[sending an alert with Buoy]] or [[responding to Buoy alerts]], you will 
 
 1. [Accessing the incident map](#accessing-the-incident-map)
 1. [Incident map interface](#incident-map-interface)
+  * [Map area](#map-area)
+  * [Zoom controls](#zoom-controls)
+  * [Layer controls](#layer-controls)
 1. [Incident map features](#incident-map-features)
+  * [Alert location icon](#alert-location-icons)
+  * [Responder icons](#responder-icons)
+    * [Responder name](#responder-name)
+    * [Navigation directions](#navigation-directions)
+    * [One-click calling](#one-click-calling)
+1. [Incident map menu](#incident-map-menu)
+  * [Zoom to fit](#zoom-to-fit)
+  * [Go to my location](#go-to-my-location)
 1. [Troubleshooting](#troubleshooting)
 
 # Accessing the incident map
