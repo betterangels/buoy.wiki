@@ -44,7 +44,7 @@ Tapping on or clicking the alert notification's incident link will open the aler
 
 > 💡 When you click an incident link, an invisible and automatic authentication process takes place before you are allowed to access the Review Alert screen. If this process fails for any reason, you may be asked to enter your Buoy account's login credentials to continue.
 
-On the alert's review screen, you will be shown an interactive map of the incident area. The map pin displays the GPS coordinates of the alerter's location when they activated the alert. Your position is shown as your avatar.
+On the alert's review screen, you will be shown a simplified [[map of the incident area|Incident map]]. The map pin displays the GPS coordinates of the alerter's location when they activated the alert. Your position is shown as your avatar.
 
 ![Annotated screenshot of the "Review Alert" screen showing a nearby alert signal.](https://i.imgur.com/kzzkDCz.png)
 
