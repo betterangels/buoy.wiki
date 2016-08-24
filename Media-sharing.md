@@ -54,6 +54,12 @@ To view shared media, do this:
 1. When you or a fellow responder record and share media, the a preview of the media file will be displayed in its grouped section, as shown here: ![Closeup screenshot of an incident media panel showing one video and one still image.](https://i.imgur.com/YzK3Adm.png)
 1. To watch a video attachment or listen to an audio attachment, tap on or click the "Play" button in the video or audio file's playback controller bar.
 
+# Administrator capabilities
+
+> 🚧 TK-TODO
+
+See [[Configure#delete-attached-incident-media-when-deleting-old-alerts]].
+
 # Troubleshooting
 
 > 🚧 TK-TODO
