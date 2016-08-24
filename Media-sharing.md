@@ -11,10 +11,6 @@ Sharing recorded media also means the files are immediately available to other [
 
 **This page documents Buoy's incident media sharing interface, features, and capabilities.**
 
-Here is a screenshot showing that tapping the downwards-pointing arrow next to the “Upload media” button reveals any media attached to the incident that was previously uploaded by responders:
-
-![Screenshot showing example of Buoy's incident media drop-down menu.](https://i.imgur.com/3kbkh3x.png)
-
 # Overview
 
 1. [Accessing incident media and sharing tools](#accessing-incident-media-and-sharing-tools)
