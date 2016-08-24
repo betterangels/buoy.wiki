@@ -89,7 +89,7 @@ The **Default Team?** box contains a single control you can use to toggle whethe
 
 ## Publish
 
-The **Publish** box is where you confirm the changes changes you've made in your Team. It also displays the Team status (typically `Draft` or `Published`), and visibility (typically `Public` or `Private`). You can only actually send alerts to Teams that have been `Published` (not `Draft` Teams).
+The **Publish** box is where you confirm the changes you've made in your Team. It also displays the Team status (typically `Draft` or `Published`), and visibility (typically `Public` or `Private`). You can only actually send alerts to Teams that have been `Published` (not `Draft` Teams).
 
 Don't forget to press the `Publish`, `Update`, or `Save` button in this Publish box after you make any changes to your Team!
 
