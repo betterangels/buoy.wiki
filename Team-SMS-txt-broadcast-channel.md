@@ -3,7 +3,7 @@
 * Released in version: 0.3.0
 * Also called: "Team SMS/txt chat"
 
-Enabling the SMS/txt broadcast feature for a [[Team|Crisis Response Teams]] creates an always-on channel for confirmed team members to send txt messages to everyone else on the team. By sending a single txt message to a specially-configured email address, the txt will be automatically forwarded to every confirmed team member. Essentially, this feature is a free group txt thread for everyone on your Team.
+Enabling the SMS/txt broadcast feature for a [[Team|Crisis Response Teams]] creates an always-on channel for [[confirmed team members|Crisis Response Teams#confirmed-members]] to send txt messages to everyone else on the team. By sending a single txt message to a specially-configured email address, the txt will be automatically forwarded to every confirmed team member. Essentially, this feature is a free group txt thread for everyone on your Team.
 
 > ℹ️ A "txt message" is also called an SMS message. [SMS stands for Short Message Service](https://en.wikipedia.org/wiki/Short_Message_Service).
 
