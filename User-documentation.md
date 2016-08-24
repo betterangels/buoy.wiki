@@ -86,11 +86,11 @@ If you [[joined someone else's crisis response Team(s)|Joining a crisis response
 
 Read [[Responding to Buoy alerts]] for more information about what to do when you receive an alert from a friend.
 
-# [[Using Buoy during an incident|Coordinating an incident response]]
+# [[Using Buoy during an incident]]
 
 If you choose to respond to an alert, you will be able to communicate with the person in need as well as with other Teammates who responded to their alert by using Buoy's [[incident response and coordination tools|Incident toolbar]]. These include a [[group chat room|Incident chat room]], a [[map of the incident area|Incident map]], [[media sharing]] and [[video livestream|Jitsi videoconference#livestream]] capabilities, and more. Providing a helpful response depends greatly on your ability to quickly assess the situation and communicate effectively with the person in crisis, fellow responders, or both.
 
-Read [[Coordinating an incident response]] for more information about how to respond effectively to alerts you receive.
+Read [[Using Buoy during an incident]] for an overview of Buoy's field support toolkit and [[Coordinating an incident response]] for more information about how to respond effectively to alerts you receive.
 
 # [[Using advanced Team features|Crisis Response Teams#advanced-team-features]]
 
