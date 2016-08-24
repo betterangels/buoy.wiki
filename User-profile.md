@@ -5,6 +5,8 @@
 
 Every Buoy user has a **user profile** that provides a familiar way to update your account options, such as updating your email address, password, profile picture (avatar) and so on. In addition to these standard settings provided by WordPress core, your user profile page is also where you update your **Buoy preferences**. All of these settings are optional (so you can safely ignore them), but some Buoy features like [[free group txt messages|Team SMS/txt broadcast channel]] will not work if you have not entered correct or complete information in your profile.
 
+# Overview
+
 1. [Accessing your user profile](#accessing-your-user-profile)
 1. [Buoy preferences](#buoy-preferences)
  * [Gender pronoun](#gender-pronoun)
@@ -45,7 +47,7 @@ In addition to a phone number, Buoy needs to know which telephone service provid
 
 ## Crisis message
 
-When you use Buoy's one-touch emergency button to activate an [[Alert]] without providing any further context, the crisis message that you entered here will be delivered to the members of your crisis Team. If you leave this blank, a generic message (like `Please help!`) will be sent, instead. It's a good idea to make this as short and generically useful as possible.
+When you use Buoy's one-touch emergency button to activate an [[Alert]] without providing any further context, the crisis message that you entered here will be delivered to the members of your [[Crisis Response Teams]]. If you leave this blank, a generic message (like `Please help!`) will be sent, instead. It's a good idea to make this as short and generically useful as possible.
 
 In the example above, the Buoy user entered the phone number of their primary emergency contact person, and instructions to contact them if communicating through Buoy has failed. Depending on your situation and your specific use of Buoy, you may want to enter the number of your lawyer, the National Lawyer Guild's jail support hotline, or even a short link to a web page you've set up ahead of time that has more specific information.
 
