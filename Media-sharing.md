@@ -51,7 +51,7 @@ When the upload completes, your video, audio, or still image will be immediately
 To view shared media, do this:
 
 1. Tap on or click the incident media menu button. This will reveal the incident media panel, which groups shared incident media according to its type (videos, still images, and audio recordings), as shown here: ![Closeup screenshot of an empty incident media panel.](https://i.imgur.com/hPsNvhB.png)
-1. When you or a fellow responder record and share media, the a preview of the media file will be displayed in its grouped section, as shown here: ![Closeup screenshot of an incident media panel showing one video and one still image.](https://i.imgur.com/YzK3Adm.png)
+1. When you or a fellow responder record and share media, a preview of the media file will be displayed in its grouped section, as shown here: ![Closeup screenshot of an incident media panel showing one video and one still image.](https://i.imgur.com/YzK3Adm.png)
 1. To watch a video attachment or listen to an audio attachment, tap on or click the "Play" button in the video or audio file's playback controller bar.
 
 # Administrator capabilities
