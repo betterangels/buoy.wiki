@@ -19,6 +19,7 @@ These could include situations in which real peoples' interactions with state-ba
 * http://www.theguardian.com/us-news/2016/mar/21/death-by-gentrification-the-killing-that-shamed-san-francisco
 * http://www.nbcmiami.com/news/local/Miami-Beach-Cops-in-Gay-Bash-Flap-83466052.html
 * http://www.rawstory.com/2016/07/man-shot-multiple-times-after-state-troopers-sent-to-wrong-house-for-911-hang-up-call/
+* http://www.nydailynews.com/news/national/king-black-man-shot-cops-calling-report-robbery-article-1.2762748
 
 These could also include situations in which communities come together to support each other successfully in crisis without the help of the state. (Recent natural disasters? What might Hurricane Katrina or Hurricane Sandy have been like if people had had a tool like Buoy?)
 
