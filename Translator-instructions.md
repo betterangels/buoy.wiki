@@ -1,9 +1,5 @@
 # How to translate Buoy into your language
 
-TK-this is the page that our Transifex project links to. We should include or link to instructions for:
-
-* A brief overview of how multi-language support in Buoy works.
-* How to create a Transifex account.
-* How to join a Buoy translation team or request a new team for a new language.
-* How to use the Transifex editor.
-* How to review translations submitted by others.
+The Buoy project uses Transifex, a translation management website.
+To learn how to use Transifex, go to their [getting started as a translator page](http://docs.transifex.com/getting-started/translators/).
+Once you've signed up and know how to use the site, go to [the project's Transifex page](https://www.transifex.com/cyberbusking/better-angels/dashboard/).
