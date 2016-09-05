@@ -44,4 +44,15 @@ There are a couple of important things you should know before creating a new iss
 
 Please remember that **we may not help you until you provide all the info above**. If there's something in this checklist that you can't find out or don't know, then **explicitly write "I don't know"** rather than leaving that part of your bug report blank or omitting entirely.
 
+# Before you submit your report
+
+Before you submit a new issue ticket in our issue tracker, please read the following guidelines.
+
+* **Search before you post!** (No duplicates, please.)  
+  Please use the search function to search for similar issues. If you find something that resembles your issue, comment on that ticket and discuss your experience there. This keeps our issue tracker organized and helps us fix bugs more reliably and more quickly.
+* **One bug report per ticket!** (No separate bugs in a single ticket!)  
+  Please create separate issue tickets for separate issues. Combining different bugs into one ticket forces our volunteers to do unnecessary work to understand and re-categorize your issue, which slows us down and ensures your bug won't get addressed as quickly as it could be.
+* **Don't add tags in the issue title!** (No plaintext metadata in titles!)  
+  Please do not try to add tags like "[Bug]" or "Issue:" in your issue ticket's title. We read each and every single ticket and label them ourselves accordingly. Use the ticket title to describe what your ticket is about in as few words as you can. By being succinct and clear, you can help us triage your issue to the appropriate queue as quickly as possible.
+
 We do want to hear from you. Seriously we do. We want you to send bug reports in, we need you to bother us, and we know how hard it is for you to produce a bug report. A lot of people don’t report bugs because they do not want to bother the developer. That is the wrong attitude. Send us your bug reports and ideas. Barrage us with them if you can.
