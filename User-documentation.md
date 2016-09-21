@@ -56,7 +56,7 @@ See [[Step 1 in the Buoy Walkthrough for detailed instructions|Buoy Walkthrough#
 
 # [[Completing your account profile|User profile]]
 
-Once you have logged into your account, you will be able to personalize Buoy features by setting Buoy preferences to your liking on your profile page. Setting these preferences ensures you have the best experience using Buoy features. Completing your account profile also enables additional Buoy features such as free SMS/txt messages.
+Once you have logged into your account, you will be able to personalize Buoy features by setting Buoy preferences to your liking on your profile page. Setting these preferences ensures you have the best experience using Buoy features. Completing your account profile also enables additional Buoy features such as SMS/txt messages.
 
 See [[User profile]] for detailed information on completing your account profile.
 
