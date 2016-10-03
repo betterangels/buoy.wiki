@@ -6,6 +6,7 @@ Some common questions people have asked us about Better Angels/Buoy and our answ
 * [Implementation choices](#implementation-choices)
 * [Privacy concerns](#privacy-concerns)
 * [Concerns about misuse](#concerns-about-misuse)
+* [Concerns about liability](#concerns-about-liability)
 
 # General questions
 
@@ -92,3 +93,10 @@ In short, Buoy can be used independently from other tools, or in concert with ot
 No. Buoy works by enabling you to define who you trust, but not how to contact them. The people you trust must then tell Buoy how best to reach them in case of an emergency. In order for an alert to be sent, you must first invite a specific person to join your response team *and* they must confirm this invitation. We call this process "mutual-verification" because it means only the people you want to notify and who have also opted-in to receive emergency notifications from you will actually receive any messages you send.
 
 Additionally, you can tell Buoy to stop sending notifications to specific people (or to re-start sending specific people notifications) at any time even without removing them from your response team.
+
+# Concerns about liability
+
+## Who is held responsible if something goes wrong? 
+
+Individual organizations can create their own disclaimers as part of their user registration process. 
+
