@@ -4,9 +4,10 @@ Some common questions people have asked us about Better Angels/Buoy and our answ
 
 * [General questions](#general-questions)
 * [Implementation choices](#implementation-choices)
-* [Privacy concerns](#privacy-concerns)
-* [Concerns about misuse](#concerns-about-misuse)
-* [Concerns about liability](#concerns-about-liability)
+* [Concerns](#concerns)
+** [Privacy concerns](#privacy-concerns)
+** [Concerns about misuse](#concerns-about-misuse)
+** [Concerns about liability](#concerns-about-liability)
 
 # General questions
 
@@ -48,13 +49,15 @@ Maybe, but remember:
 
 In short, we believe WordPress's strict dedication to free software matches our philosophy, and its forward-thinking development roadmap gives us the right tools we need to meet our own development goals. But even barring that, there's no reason you can't port the server-side components of Buoy to a platform you like more than WordPress if you want to. (Please do!)
 
-# Privacy concerns
+# Concerns
 
-## If I use buoy, will other people be able to track my movements?
+## Privacy concerns
+
+### If I use buoy, will other people be able to track my movements?
 
 No. Buoy never records your location or movements without your explicit permission to do so. The only time Buoy knows where you are is when you press the emergency alert button. Buoy then sends this information only to the people you added to your emergency response team. Your last known location is stored for a maximum of 2 days before being automatically deleted. Buoy immediately ceases transmitting your location the moment you close it.
 
-## Can people I didn't invite see my notifications?
+### Can people I didn't invite see my notifications?
 
 The short answer: No. The emergency alerts Buoy sends are cryptographic hashes (long strings of letters and numbers), not location details or readable messages. When someone on your response team receives an alert, they must first authenticate to the Buoy server before receiving any information about the alert other than the fact that you were its sender.
 
@@ -64,7 +67,7 @@ Buoy's ultimate privacy guarantees depend in part on the security capabilities o
 
 That said, Buoy closely follows the [National Network to End Domestic Violence's technological safety guides](http://techsafety.org/appdevelopers) and implements many recognized best practices to ensure user safety and privacy. We also encourage you to follow the directions in the [[Buoy Walkthrough]] and our [[Security advice]], along with any on-screen instructions while using Buoy to ensure you have the best and safest experience.
 
-## If my abuser has access to my phone will they know I use Buoy?
+### If my abuser has access to my phone will they know I use Buoy?
 
 Buoy's design intentionally makes it difficult for people to know that you even have a Buoy account. However, no software can totally protect you from someone who has physical access to your phone and the knowledge of how to conduct forensic analysis on its contents. That said, there are numerous steps you can take to hide your use of Buoy from people who have physical access to your phone.
 
@@ -72,9 +75,9 @@ Buoy is unique among crisis response tools of its kind because it does not requi
 
 For even more thorough privacy tips, please see our [[Security advice]] page.
 
-# Concerns about misuse
+## Concerns about misuse
 
-## What if people send alerts in situations that aren't "real" emergencies?
+### What if people send alerts in situations that aren't "real" emergencies?
 
 Although Buoy is designed to be useful in even the most high-risk situations, users can use Buoy however they want. Rather than discourage this, we think Buoy can be useful even when someone may feel like their situation may not rise to the level of calling 9-1-1.
 
@@ -88,15 +91,14 @@ In many situations like these, calling 9-1-1 would actually be a crime, leaving 
 
 In short, Buoy can be used independently from other tools, or in concert with other resources. It can be useful in extremely dangerous situations, but it can also be useful in relatively mundane cases whenever you need to coordinate with a group of people in physical space. How you use Buoy is really up to you and your community, and we think that's great.
 
-## Will I start getting spam notifications if I use Buoy?
+### Will I start getting spam notifications if I use Buoy?
 
 No. Buoy works by enabling you to define who you trust, but not how to contact them. The people you trust must then tell Buoy how best to reach them in case of an emergency. In order for an alert to be sent, you must first invite a specific person to join your response team *and* they must confirm this invitation. We call this process "mutual-verification" because it means only the people you want to notify and who have also opted-in to receive emergency notifications from you will actually receive any messages you send.
 
 Additionally, you can tell Buoy to stop sending notifications to specific people (or to re-start sending specific people notifications) at any time even without removing them from your response team.
 
-# Concerns about liability
+## Concerns about liability
 
-## Who is held responsible if something goes wrong? 
+### Who is held responsible if something goes wrong?
 
-Individual organizations can create their own disclaimers as part of their user registration process. 
-
+This varies depending on the deployment. Organizations and community groups can create disclaimers and/or terms of use contracts as part of their user registration process. The Buoy software project itself does not participate, endorse, oversee, or address any concerns of liability beyond the free and open licensing of the Buoy software itself. If you are a Buoy user and have questions about liability, ask your Buoy's administrator or reach out to the contact person for the organization or community group hosting your Buoy. If you're a Buoy administrator or considering hosting your own Buoy, you may find it helpful to ask other Buoy admins how they deal with liability concerns.
