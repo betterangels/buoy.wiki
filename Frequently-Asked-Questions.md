@@ -5,9 +5,9 @@ Some common questions people have asked us about Better Angels/Buoy and our answ
 * [General questions](#general-questions)
 * [Implementation choices](#implementation-choices)
 * [Concerns](#concerns)
-** [Privacy concerns](#privacy-concerns)
-** [Concerns about misuse](#concerns-about-misuse)
-** [Concerns about liability](#concerns-about-liability)
+  * [Privacy concerns](#privacy-concerns)
+  * [Concerns about misuse](#concerns-about-misuse)
+  * [Concerns about liability](#concerns-about-liability)
 
 # General questions
 
