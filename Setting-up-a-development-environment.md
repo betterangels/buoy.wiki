@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ [[Developer Documentation]] ▸ **Setting up a development environment**
 
-Better Angels' Buoy is written as a [WordPress](https://wordpress.org/) plugin. This guide assumes you have at least some experience [writing WordPress plugins](https://developer.wordpress.org/plugins/) and are comfortable using the command line. It will explain the process of setting up a local installation of WordPress so that you can commit code to the Buoy plugin.
+Better Angels' Buoy is written as a [WordPress](https://wordpress.org/) plugin. This guide may make more sense if you have at least some experience [writing WordPress plugins](https://developer.wordpress.org/plugins/), but should be easy to walk through for anyone comfortable using the command line.
 
 The easiest way to get started contributing code is to use the [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV) ("VVV") project to make a local WordPress development environment. Then [fork the Buoy project on GitHub](https://github.com/betterangels/buoy/fork) and `git clone` your fork into your VVV's `wordpress-default/wp-content/plugins/` directory. The following instructions describe that process in more detail:
 
