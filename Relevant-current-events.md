@@ -4,6 +4,7 @@ Use this page to link to current events that illustrate a need for, or potential
 
 * http://motherboard.vice.com/read/the-fbi-says-hackers-are-targeting-emergency-services
 * http://www.wired.com/2016/04/humanitarian-aid-startups/
+* http://www.salon.com/2014/11/20/kentucky_fire_chief_refuses_to_help_black_family_after_traffic_accident_we_aint_taking_no_n_gers_here/
 
 These could include situations in which real peoples' interactions with state-based support services had a negative (unexpected, undesired, excessive, tragic, etc.) outcome. Real world scenarios in which a better outcome might've been possible if the person in crisis had access to a tool like Buoy.
 
