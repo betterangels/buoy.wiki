@@ -59,11 +59,14 @@ The **alert location icon** is an unmoving pin on the [map area](#map-area) repr
 
 > ℹ️ If Buoy could not determine an alerter's location when they create an alert, such as if the alert is a [[timed alert|Alerts#timed-alerts]], there will not be an alert location icon on the map.
 
+
 ## Responder icons
 
 ![Closeup screenshot of a responder icon with info bubble open.](https://i.imgur.com/nZ2MWs1.png)
 
 The incident map area shows the locations of all responders as icons on the map. The icon for a given responder is a scaled-down version of the avatar they uploaded in their [[user profile]]. To get more information about a given responder, tap or click their icon on the map to open their **responder info bubble**.
+
+> ℹ️ The positions of the icons are the last known locations of the respective accounts. If someone goes to point A, closes Buoy, and then goes to point B, then as far as Buoy knows, that person is still at point A.
 
 ### Responder name
 
