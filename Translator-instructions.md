@@ -9,5 +9,5 @@ The Buoy project uses Transifex, a translation management website. To learn how 
 1. Once logged in and on dashboard click on Languages.
 2. Click on the link with language name and new page will open (titled Languages -> name_of_the_language)
 3. After clicking on link (better-angels.pot) pop-up window will appear with several options including "Download file to translate".
-4. To edit file you'll need an editor Gettext translation editor (for example Poedit).
-5. After editing file click on the link from the #3 and in the pop-up window choose "Upload file"
+4. To edit file you'll need an Gettext translation editor (for example Poedit).
+5. After editing file locally, click on the link from the #3 and in the pop-up window choose "Upload file"
