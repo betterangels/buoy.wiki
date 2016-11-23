@@ -2,7 +2,7 @@
 
 First off, we're sorry you're here. We try to perform as many user tests as possible, but occasionally bugs do squeak through. **It's not your fault.** *You* did not create the bug. *You* did not break the system. You are not stupid.
 
-There exists a bug, the system broke. Now lets find it and fix it. It’s not about you, its about the bug.
+There exists a bug, the system broke. Now lets find it and fix it. It’s not about you, it's about the bug.
 
 That said, please be sure that you've read through the rest of the wiki to ensure that your issue is actually a bug and not a usage confusion. You can also **ask us questions in [our project chat room](//gitter.im/betterangels/buoy).** If we determine your issue there is actually a bug, we can help you with filing it.
 
