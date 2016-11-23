@@ -42,7 +42,7 @@ There are a couple of important things you should know before creating a new iss
 * [ ] Instructions for working around the bug (if you found a workaround)?
  * If you have found a way to continue using the software by working around the bug, explain it. We may fix the bug, but the workaround could be causing other problems.
 
-Please remember that **we may not help you until you provide all the info above**. If there's something in this checklist that you can't find out or don't know, then **explicitly write "I don't know"** rather than leaving that part of your bug report blank or omitting entirely.
+Please remember that **we may not help you until you provide all the info above**. If there's something in this checklist that you can't find out or don't know, then **explicitly write "I don't know"** rather than leaving that part of your bug report blank or omitting it entirely.
 
 # Before you submit your report
 
