@@ -1,5 +1,7 @@
 > [[Wiki|Home]] ▸ [[Documentation]] ▸ **Translator instructions**
 
+<img alt="Translation progress." src="https://www.transifex.com/projects/p/better-angels/resource/better-angelspot/chart/image_png" align="right" />
+
 Buoy's code is fully internationalized and is ready to be localized into many different human languages. This page provides guidance for Buoy project contributors who want to translate Buoy into their native language, or offer suggestions and improvements to other existing translations for the languages they speak.
 
 # Using Transifex
