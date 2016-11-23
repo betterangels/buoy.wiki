@@ -17,4 +17,4 @@ The Buoy project uses Transifex, a translation management website. To learn how 
 
 1. Often there is only one person handling the translation for a given language, so the Transifex roles of Translator and Reviewer are overkill. However, if working within Transifex, ideally each string should get two passes.
 1. After initial translation of a string, come back at a different time to review your work for typos or mistakes (or if you're so lucky, have another speaker of the language review it). Choose REVIEW as a confirmation of the translation. This will show on the language summary page as two blue lines, light blue for translation progress, dark blue for 'review' progress. It will show on the string by showing two checkmarks (confirmed) as opposed to one checkmark (translated).
-1. 
+
