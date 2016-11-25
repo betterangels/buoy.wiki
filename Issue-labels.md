@@ -16,7 +16,7 @@ Labels that start with `component:` relate to a group of features in Buoy. We ca
 
 # `enhancement` label
 
-For feature requests, suggestions for improving an existing feature, or anything else that doesn't currently exist but that would make Buoy even more awesome.
+For feature requests, suggestions for improving an existing feature, or anything else that doesn't currently exist in Buoy's functionality but that would make Buoy even more awesome.
 
 # `good first issue` label
 
@@ -26,6 +26,18 @@ Low-hanging fruit that we think might be easy for a novice coder or someone new 
 
 The opposite of the `good  first issue` issue. These are issues that we are having some difficulty with and could use the help of others experienced with the problem domain.
 
+# `integration` label
+
+For building interoperability with other platforms and tools that provide some or all of the features that Buoy provides. For instance, alternative chat protocols or different CMS platforms.
+
 # `meta:*` label
 
 We use the same project that we use for Buoy itself for managing Buoy's supporting projects, such as the website, this wiki, and other related efforts. When an issue relates to one of these additional projects, rather than Buoy's source code itself, it's usually has one of these labels, such as `meta:project website` (used for [the Buoy project website](https://betterangels.github.io/buoy/)).
+
+# `performance` label
+
+This refers to issues which aim to improve the speed or robustness of existing features.
+
+# `refactoring` label
+
+In programming, "refactoring" is a process where code is changed, rewritten, or reorganized to make it easier to work with without changing functionality for the user.
