@@ -28,11 +28,11 @@ The opposite of the `good  first issue` issue. These are issues that we are havi
 
 # `integration` label
 
-For building interoperability with other platforms and tools that provide some or all of the features that Buoy provides. For instance, alternative chat protocols or different CMS platforms.
+For building interoperability with other platforms and tools that provide some or all of the features that Buoy provides. For instance, alternative chat protocols or different Content Management System (CMS) platforms.
 
 # `meta:*` label
 
-We use the same project that we use for Buoy itself for managing Buoy's supporting projects, such as the website, this wiki, and other related efforts. When an issue relates to one of these additional projects, rather than Buoy's source code itself, it's usually has one of these labels, such as `meta:project website` (used for [the Buoy project website](https://betterangels.github.io/buoy/)).
+We use the same project that we use for Buoy itself for managing Buoy's supporting projects, such as the website, this wiki, and other related efforts. When an issue relates to one of these additional projects, rather than Buoy's source code itself, it usually has one of these labels, such as `meta:project website` (used for [the Buoy project website](https://betterangels.github.io/buoy/)).
 
 # `performance` label
 
