@@ -27,3 +27,12 @@ To learn how to use Transifex,
 # Finding terms in their appropriate context
 
 1. The translations for many terms will depend on their context within the plugin, so it's best to become familiar with account setup and plugin use prior to beginning translation work. If you have not used Buoy previously, review the links within this wiki for [Assembling a team](https://github.com/betterangels/buoy/wiki/Assembling-a-crisis-response-Team), [Sending an alert](https://github.com/betterangels/buoy/wiki/Sending-an-alert-with-Buoy) and [Using Buoy during an incident](https://github.com/betterangels/buoy/wiki/Using-Buoy-during-an-incident) first.
+
+# Committing translations to code
+
+1. Download the translation file from Transifex (from [a language dashboard](https://www.transifex.com/cyberbusking/better-angels/language/es_419/), click the resource, then click "Download for use" or "Download only reviewed translations" depending on your team's workflow)
+1. Copy the downloaded file(s) into Buoy's `/langauges/` directory.
+  * Ensure the downloaded file matches the format `buoy-$LANG.po`, where `$LANG` is the language code. For instance: `cd $PATH_TO_BUOY; cp ~/Downloads/for_use*-es.po languages/buoy-es.po` for Spanish.
+1. Compile the `.po` file(s) into a binary with [`msgfmt(1)`](https://linux.die.net/man/1/msgfmt). For instance, using Bash:
+  * `for i in buoy-*.po; do msgfmt -o ${i%%.po}.mo $i; done;`
+1. Commit the updated translations as per normal.
