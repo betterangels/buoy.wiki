@@ -26,7 +26,7 @@ To learn how to use Transifex,
 
 # Finding terms in their appropriate context
 
-1. The translations for many terms will depend on their context within the plugin, so it's best to become familiar with account setup and plugin use prior to beginning translation work. If you have not used Buoy previously, review the links within this wiki for [Assembling a team](https://github.com/betterangels/buoy/wiki/Assembling-a-crisis-response-Team), [Sending an alert](https://github.com/betterangels/buoy/wiki/Sending-an-alert-with-Buoy) and [Using Buoy during an incident](https://github.com/betterangels/buoy/wiki/Using-Buoy-during-an-incident) first.
+1. The translations for many terms will depend on their context within the plugin, so it's best to become familiar with account setup and plugin use prior to beginning translation work. If you have not used Buoy previously, review the links within this wiki for [Configuring Buoy](https://github.com/betterangels/buoy/wiki/Configure), [Assembling a team](https://github.com/betterangels/buoy/wiki/Assembling-a-crisis-response-Team), [Sending an alert](https://github.com/betterangels/buoy/wiki/Sending-an-alert-with-Buoy) and [Using Buoy during an incident](https://github.com/betterangels/buoy/wiki/Using-Buoy-during-an-incident) first.
 
 # Committing translations to code
 
