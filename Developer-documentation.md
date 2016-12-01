@@ -8,4 +8,4 @@ An overview of pages geared for developers (coders/programmers).
 * [[Code structure]]
 * [Style guide](/betterangels/better-angels/wiki/Style-guide)
 
-See also: [[Translator instructions]], [[Administrator documentation]], [[User documentation]].
+See also: [Buoy API docs](https://betterangels.github.io/buoy/docs/), [[Translator instructions]], [[Administrator documentation]], [[User documentation]].
