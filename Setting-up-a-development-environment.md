@@ -69,7 +69,7 @@ To run the tests:
  1. Install the plugin's JavaScript dependencies with `bower install`
  1. Install the plugin's Node.js test runner dependencies with `npm install`
  1. Install the Karma test runner with `npm install -g karma-cli` (note that you may need to use `sudo` to install packages globally).
- 1. Run the tests with `karma start my.conf.js --single-run`
+ 1. Run the tests with `karma start --single-run`
 
 Once you've completed [setting up your development environment](#your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/betterangels/buoy/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
 
