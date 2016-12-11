@@ -9,7 +9,7 @@ Enabling the SMS/txt broadcast feature for a [[Team|Crisis Response Teams]] crea
 
 Not all Teams have an SMS broadcast channel enabled. It is up to the Team owner to enable the feature for their Team. If you are not sure if the Team has an SMS broadcast channel configured, ask the Team owner.
 
-As a Team owner, can use your Buoy Team(s) to send and receive txt messages to the confirmed members of your Team at any time, even without activating an [[alert]]. Any txt message you send to your Team will be delivered to every confirmed team member. Likewise, any txt message that team members send will be delivered to all other team members.
+As a Team owner, you can use your Buoy Team(s) to send and receive txt messages to the confirmed members of your Team at any time, even without activating an [[alert]]. Any txt message you send to your Team will be delivered to every confirmed team member. Likewise, any txt message that team members send will be delivered to all other team members.
 
 # Overview
 
