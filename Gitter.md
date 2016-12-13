@@ -6,7 +6,7 @@ Gitter is a Web-based chat room service provider that integrates tightly with Gi
 
 # Welcome message
 
-Our Gitter chat room is configured to show the following "Welcome message" to users who join. Not all chatters can change the welcome message. If you can't, and you'd like to propose a change to it, you're welcome to edit the text below:
+Our Gitter chat room is configured to show the following "Welcome message" to users who join. ([It looks something like this](https://github.com/jupyter/jupyter/issues/175#issue-161476981).) Not all chatters can change the welcome message. If you can't, and you'd like to propose a change to it, you're welcome to edit the text below:
 
 > This is a chat room for the [Better Angels](https://betterangels.github.io/)'s [Buoy](https://betterangels.github.io/buoy/) project, a cop-free alternative to emergency response. This is a good place to ask questions about the software, get help setting it up, or just to lurk and watch (some of) how we work.
 > 
