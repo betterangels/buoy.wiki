@@ -41,3 +41,7 @@ This refers to issues which aim to improve the speed or robustness of existing f
 # `refactoring` label
 
 In programming, "refactoring" is a process where code is changed, rewritten, or reorganized to make it easier to work with without changing functionality for the user.
+
+# `reporter feedback needed` label
+
+Sometimes issues submitted by a reporter are incomplete, and in order to address them we need more information. Sometimes the reports are complete, but in the process of trying to fix the issue, we need to ask followup questions. In any of those cases, we assign the `reporter feedback needed` label to indicate that we're blocked on an issue and are waiting for more information from the issue's reporter.
