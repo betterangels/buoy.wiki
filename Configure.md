@@ -39,11 +39,13 @@ The "Safety information" post is shown to every user who activates an alert on y
 
 ## Optional features
 
-### Scheduled alerts ("safe calls")
+### Timed alerts
 
-> :warning: This feature is currently only available when Buoy is installed on a server running a POSIX-compatible operating system; i.e., it is *unavailable* on Windows servers.
+> ⚠️ This feature is currently only available when Buoy is installed on a server running a POSIX-compatible operating system with a programmatically accessible system `cron`; i.e., it is *unavailable* on Windows servers and some stricter hosting environments.
+> 
+> ℹ️ "Timed Alerts" are also sometimes called "Scheduled Alerts" or "Safe Calls."
 
-Buoy can optionally provide the ability to schedule a crisis alert for some time in the future, using a "[[Timed Alert|Alerts#timed-alerts]]" (sometimes also called a "Scheduled Alert" or "Safe call") feature. When enabled, a new crisis alert button appears on the Activate Alert screen with the icon of a clock. Pressing this button will ask the user for information about *when* they want to issue an automated alert in addition to who they want to send it to, and what call for help they want to send. The alert will be sent to the user's chosen crisis response teams at the given time *unless* the user returns to Buoy and cancels the alert manually.
+Buoy can optionally provide the ability to schedule a crisis alert for some time in the future, using a "[[Timed Alert|Alerts#timed-alerts]]" feature. When enabled, a new crisis alert button appears on the Activate Alert screen with the icon of a clock. Pressing this button will ask the user for information about *when* they want to issue an automated alert in addition to who they want to send it to, and what call for help they want to send. The alert will be sent to the user's chosen crisis response teams at the given time *unless* the user returns to Buoy and cancels the alert manually.
 
 This feature is particularly useful for situations where a user is preparing to do something a little scary, such as going on a blind date, crossing a national border, or travels away from Internet access.
 
