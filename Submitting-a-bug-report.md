@@ -56,3 +56,7 @@ Before you submit a new issue ticket in our issue tracker, please read the follo
   Please do not try to add tags like "[Bug]" or "Issue:" in your issue ticket's title. We read each and every single ticket and label them ourselves accordingly. Use the ticket title to describe what your ticket is about in as few words as you can. By being succinct and clear, you can help us triage your issue to the appropriate queue as quickly as possible.
 
 We do want to hear from you. Seriously we do. We want you to send bug reports in, we need you to bother us, and we know how hard it is for you to produce a bug report. A lot of people don’t report bugs because they do not want to bother the developer. That is the wrong attitude. Send us your bug reports and ideas. Barrage us with them if you can.
+
+# Submitting your bug report
+
+[Submit bug reports here](https://github.com/betterangels/buoy/issues/new).
