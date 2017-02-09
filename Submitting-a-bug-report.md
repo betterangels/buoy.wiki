@@ -38,7 +38,7 @@ There are a couple of important things you should know before creating a new iss
 * [ ] A description of the results you expected?
  * Describe what you expected to happen when the bug occurred. This section is especially useful if the program does not behave as you expect it to, or if you would like to change the way the program works because it’s annoying.
 * [ ] A description of what actually happened?
- * What did happen when the bug occurred. What was wrong, why is it wrong, or if an error was thrown, what was the error?
+ * What did happen when the bug occurred. What was wrong, why is it wrong, or if an error was thrown, what was the error? (Don't paraphrase errors yourself, copy and paste them so we can read them verbatim ourselves.)
 * [ ] Instructions for working around the bug (if you found a workaround)?
  * If you have found a way to continue using the software by working around the bug, explain it. We may fix the bug, but the workaround could be causing other problems.
 
