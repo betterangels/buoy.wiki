@@ -34,7 +34,7 @@ There are a couple of important things you should know before creating a new iss
 * [ ] Whether or not the issue is reproducible? (I.e., is it a one-off bug or does it happen every time?) 
  * Some of the most annoying bugs are intermittent and cannot be reproduced. We’d like to know up-front if we are dealing with an oddity or an every-time bug.
 * [ ] Specific steps to reproduce the bug?
- * If you can make this bug happen again, great. That’s a huge help. Describe step-by-step how to reproduce it, from as far back in the process as possible. And again, be specific. “I clicked on X” is different to “I double-clicked on X” is different to “I tabbed to X and pressed return”. All three trigger X, but what did you do?
+ * If you can make this bug happen again, great. That’s a huge help. Describe step-by-step how to reproduce it, from *as far back in the process as possible*. This means you should write out the steps you took *before* the problem presented itself; most good bug reports have at least three or four steps, not just one or two. And again, be specific at each step. “I clicked on X” is different to “I double-clicked on X” is different to “I tabbed to X and pressed return”. All three trigger X, but what did you do?
 * [ ] A description of the results you expected?
  * Describe what you expected to happen when the bug occurred. This section is especially useful if the program does not behave as you expect it to, or if you would like to change the way the program works because it’s annoying.
 * [ ] A description of what actually happened?
