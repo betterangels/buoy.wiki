@@ -9,7 +9,7 @@ The easiest way to get started contributing code is to use the [Varying Vagrant 
 1. Start with any local operating system such as Mac OS X, Linux, or Windows.
     * For Windows 8 or higher it is recommended that you run the `cmd` window as Administrator
 1. Install [`git`](https://git-scm.com/downloads).
- * To check if `git` is already installed, use `git --version` to check the version.
+    * To check if `git` is already installed, use `git --version` to check the version.
 1. Install [VirtualBox 5.1.x](https://www.virtualbox.org/wiki/Downloads)
 1. Install [Vagrant 1.8.x](https://www.vagrantup.com/downloads.html)
     * `vagrant` will now be available as a command in your terminal, try it out.
@@ -42,10 +42,10 @@ The easiest way to get started contributing code is to use the [Varying Vagrant 
 1. [Fork the Better Angels' Buoy project on GitHub](https://github.com/betterangels/buoy/fork) to make a copy of the project in your own GitHub account.
 1. In a command prompt, change into the default WordPress's plugins directory with `cd www/wordpress-default/wp-content/plugins`
 1. Clone the Betters Angels' Buoy project into the WordPress plugins directory:
- * `git clone https://github.com/YOUR_GITHUB_USER_NAME/buoy.git` (replacing `YOUR_GITHUB_USER_NAME` with your GitHub account name)
+    * `git clone https://github.com/YOUR_GITHUB_USER_NAME/buoy.git` (replacing `YOUR_GITHUB_USER_NAME` with your GitHub account name)
 1. Log in to your local default WordPress site in your browser: http://local.wordpress.dev/wp-login.php
- * Use the default admin user name: `admin`
- * Use the default admin password: `password`
+    * Use the default admin user name: `admin`
+    * Use the default admin password: `password`
 1. Activate the Buoy plugin from the plugins screen: http://local.wordpress.dev/wp-admin/plugins.php
 
 You are now running an instance of Buoy in an environment local to your development machine. Edit the files in `vagrant-local/www/wordpress-default/wp-content/plugins/buoy/` to make changes to the code base. Then `git add`, `git commit`, and `git push` those files to your fork of the Buoy project as you are comfortable.
@@ -59,17 +59,17 @@ Buoy has partial [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverag
 To run the tests:
 
 * PHPUnit:
- 1. Log in to your development server with `vagrant ssh`
- 1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/buoy`
- 1. Run the tests with `phpunit`
+    1. Log in to your development server with `vagrant ssh`
+    1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/buoy`
+    1. Run the tests with `phpunit`
 * Jasmine:
- 1. [Download and install Node.js](http://nodejs.org/download/) with the appropriate installer for your operating system. (Read this good [beginner's guide](http://www.sitepoint.com/beginners-guide-node-package-manager/) if you are unfamiliar with Node.js's package manager, `npm`.)
- 1. Install Bower with `npm install -g bower` (note that you may need to use `sudo` to install packages globally).
- 1. Change into the Buoy plugin directory with `cd vagrant-local/wordpress-default/wp-content/plugins/buoy`
- 1. Install the plugin's JavaScript dependencies with `bower install`
- 1. Install the plugin's Node.js test runner dependencies with `npm install`
- 1. Install the Karma test runner with `npm install -g karma-cli` (note that you may need to use `sudo` to install packages globally).
- 1. Run the tests with `karma start --single-run`
+    1. [Download and install Node.js](http://nodejs.org/download/) with the appropriate installer for your operating system. (Read this good [beginner's guide](http://www.sitepoint.com/beginners-guide-node-package-manager/) if you are unfamiliar with Node.js's package manager, `npm`.)
+    1. Install Bower with `npm install -g bower` (note that you may need to use `sudo` to install packages globally).
+    1. Change into the Buoy plugin directory with `cd vagrant-local/wordpress-default/wp-content/plugins/buoy`
+    1. Install the plugin's JavaScript dependencies with `bower install`
+    1. Install the plugin's Node.js test runner dependencies with `npm install`
+    1. Install the Karma test runner with `npm install -g karma-cli` (note that you may need to use `sudo` to install packages globally).
+    1. Run the tests with `karma start --single-run`
 
 Once you've completed [setting up your development environment](#your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/betterangels/buoy/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
 
@@ -84,9 +84,9 @@ Buoy's source code is fully commented using [phpDocumentor](http://phpdoc.org/)-
 1. Log in to your development server with `vagrant ssh`
 1. Install PHP 5.6 and dependent modules if you have not already done so (because [phpDocumentor is incompatible with PHP 7](https://github.com/phpDocumentor/phpDocumentor2/issues/1701), still) with `sudo apt-get install php5.6 php5.6-xml`
 1. Install `phpdoc` if you have not already done so:
- 1. Become root with `sudo su -`, then:
- 1. `pear channel-discover pear.phpdoc.org`
- 1. `pear install phpdoc/phpDocumentor`
+    1. Become root with `sudo su -`, then:
+    1. `pear channel-discover pear.phpdoc.org`
+    1. `pear install phpdoc/phpDocumentor`
 1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/buoy`
 1. Generate the documentation with `phpdoc` (or `php5.6 /usr/bin/phpdoc` if your default PHP is version 7)
 
@@ -106,9 +106,9 @@ Buoy can be run as a "Network Active" plugin across a [WordPress Multisite netwo
 
 1. Complete the "[Your first Buoy dev install](#your-first-buoy-dev-install)" procedure described above.
 1. Clone the `vvv-multisite` repository into your `vagrant-local/www` directory:
- * `cd vagrant-local/www && git clone https://github.com/Varying-Vagrant-Vagrants/vvv-multisite.git`
+    * `cd vagrant-local/www && git clone https://github.com/Varying-Vagrant-Vagrants/vvv-multisite.git`
 1. Re-provision your VVV install with `vagrant reload --provision`
 1. Log into your development server with `vagrant ssh`
 1. Create a symbolic link between the Buoy plugin's directory that you already created and the new WordPress Multisite installations:
- * Link the domain-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/buoy /srv/www/wpmu-subdomain/wp-content/plugins/buoy`
- * Link the path-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/buoy /srv/www/wpmu-subdirectory/wp-content/plugins/buoy`
+    * Link the domain-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/buoy /srv/www/wpmu-subdomain/wp-content/plugins/buoy`
+    * Link the path-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/buoy /srv/www/wpmu-subdirectory/wp-content/plugins/buoy`
