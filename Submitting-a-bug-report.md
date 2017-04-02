@@ -32,15 +32,15 @@ There are a couple of important things you should know before creating a new iss
 * [ ] Web browser make, model, and version number?
 * [ ] Web address (URL) where the issue presents itself?
 * [ ] Whether or not the issue is reproducible? (I.e., is it a one-off bug or does it happen every time?) 
- * Some of the most annoying bugs are intermittent and cannot be reproduced. We’d like to know up-front if we are dealing with an oddity or an every-time bug.
+    * Some of the most annoying bugs are intermittent and cannot be reproduced. We’d like to know up-front if we are dealing with an oddity or an every-time bug.
 * [ ] Specific steps to reproduce the bug?
- * If you can make this bug happen again, great. That’s a huge help. Describe step-by-step how to reproduce it, from *as far back in the process as possible*. This means you should write out the steps you took *before* the problem presented itself; most good bug reports have at least three or four steps, not just one or two. And again, be specific at each step. “I clicked on X” is different to “I double-clicked on X” is different to “I tabbed to X and pressed return.” All three trigger X, but what did you do?
+    * If you can make this bug happen again, great. That’s a huge help. Describe step-by-step how to reproduce it, from *as far back in the process as possible*. This means you should write out the steps you took *before* the problem presented itself; most good bug reports have at least three or four steps, not just one or two. And again, be specific at each step. “I clicked on X” is different to “I double-clicked on X” is different to “I tabbed to X and pressed return.” All three trigger X, but what did you do?
 * [ ] A description of the results you expected?
- * Describe what you expected to happen when the bug occurred. This section is especially useful if the program does not behave as you expect it to, or if you would like to change the way the program works because it’s annoying.
+    * Describe what you expected to happen when the bug occurred. This section is especially useful if the program does not behave as you expect it to, or if you would like to change the way the program works because it’s annoying.
 * [ ] A description of what actually happened?
- * What did happen when the bug occurred. What was wrong, why is it wrong, or if an error was thrown, what was the error? (Don't paraphrase errors yourself, copy and paste them so we can read them verbatim ourselves.)
+    * What did happen when the bug occurred. What was wrong, why is it wrong, or if an error was thrown, what was the error? (Don't paraphrase errors yourself, copy and paste them so we can read them verbatim ourselves.)
 * [ ] Instructions for working around the bug (if you found a workaround)?
- * If you have found a way to continue using the software by working around the bug, explain it. We may fix the bug, but the workaround could be causing other problems.
+    * If you have found a way to continue using the software by working around the bug, explain it. We may fix the bug, but the workaround could be causing other problems.
 
 Please remember that **we may not help you until you provide all the info above**. If there's something in this checklist that you can't find out or don't know, then **explicitly write "I don't know"** rather than leaving that part of your bug report blank or omitting it entirely.
 
